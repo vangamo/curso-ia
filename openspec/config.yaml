@@ -9,6 +9,9 @@ schema: spec-driven
 #     Designs and tasks must cover Windows, macOS, and Linux
 #     Write all artifacts in Spanish
 
+context: |
+  Todos los artefactos en castellano
+
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
 # Example:

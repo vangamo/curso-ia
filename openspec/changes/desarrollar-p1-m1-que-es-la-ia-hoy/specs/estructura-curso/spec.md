@@ -16,3 +16,54 @@ Los materiales comunes de cada proyecto conductor SHALL vivir en la carpeta `pro
 #### Scenario: Ampliación del canon por un change
 - **WHEN** un change de contenido necesita material nuevo del proyecto conductor que usarán otras lecciones
 - **THEN** lo añade en la carpeta del proyecto dentro de `proyectos/` y actualiza su `README.md`
+
+### Requirement: Imágenes y diagramas
+Las imágenes de las lecciones SHALL guardarse en una carpeta `img/` dentro de la carpeta del módulo, SHALL llevar texto alternativo y SHALL ser editables: los diagramas de estructura y flujo, como Mermaid dentro de la lección, y las ilustraciones conceptuales, como ficheros `.excalidraw.svg` con la escena incluida. Cuando una tabla, una lista o un texto marcado basten, no SHALL usarse una imagen.
+
+#### Scenario: Ilustración conceptual
+- **WHEN** una lección necesita una ilustración conceptual, como una metáfora espacial
+- **THEN** usa un fichero `img/LL-slug.excalidraw.svg`, donde `LL` es el número de la lección, exportado con la escena incluida y con fondo transparente
+
+#### Scenario: Diagrama de estructura o flujo
+- **WHEN** una lección necesita un diagrama de cajas, flechas o pasos
+- **THEN** el diagrama se escribe en Mermaid dentro de la propia lección
+
+#### Scenario: Recurso resoluble con Markdown
+- **WHEN** una línea temporal, una comparación o un ejemplo troceado se pueden mostrar con una tabla, una lista o texto marcado
+- **THEN** la lección no usa una imagen
+
+#### Scenario: Texto alternativo
+- **WHEN** una lección incluye una imagen
+- **THEN** la imagen lleva un texto alternativo que describe lo que muestra y la idea que transmite
+
+## MODIFIED Requirements
+
+### Requirement: Identificador estable de lección
+Cada lección SHALL tener un identificador con formato `PP-MM-LL` (parte, módulo y lección), que se usa para referenciar prerrequisitos y enlaces entre lecciones. Los prerrequisitos de una lección SHALL ser las lecciones que explican los conceptos que hay que conocer antes de leerla, y no las que simplemente la preceden en el orden de lectura.
+
+#### Scenario: Referenciar un prerrequisito
+- **WHEN** una lección depende de otra
+- **THEN** la referencia mediante su identificador `PP-MM-LL` en los metadatos
+
+#### Scenario: Concepto necesario explicado en otra lección
+- **WHEN** una lección usa un concepto que se explica en otra lección y no lo vuelve a explicar
+- **THEN** incluye esa otra lección en su campo `prerrequisitos`
+
+#### Scenario: Lección anterior sin dependencia conceptual
+- **WHEN** otra lección solo precede a la lección en el orden de lectura y su concepto no hace falta para entenderla
+- **THEN** no se incluye en el campo `prerrequisitos`
+
+### Requirement: Nomenclatura de carpetas y ficheros
+El contenido SHALL vivir bajo la carpeta `curso/` con la ruta `curso/NN-parte/NN-modulo/NN-leccion.md`, donde `NN` es un número de dos dígitos que fija el orden y el resto es un *slug* en castellano, en minúsculas, sin tildes y separado por guiones. Una lección SHALL usar la extensión `.mdx` en lugar de `.md` solo cuando necesite un componente interactivo.
+
+#### Scenario: Ruta de una lección
+- **WHEN** se crea la segunda lección del módulo de agentes de la Parte VI, sobre la planificación del agente
+- **THEN** su ruta sigue el patrón `curso/06-construir-aplicaciones/10-agentes/02-planificacion-del-agente.md`
+
+#### Scenario: Índice de parte y de módulo
+- **WHEN** existe una carpeta de parte o de módulo
+- **THEN** contiene un fichero `README.md` que la presenta y enumera su contenido en orden
+
+#### Scenario: Lección con componente interactivo
+- **WHEN** una lección necesita un componente interactivo que Markdown no puede expresar
+- **THEN** usa la extensión `.mdx` y mantiene la misma ruta, número y *slug* que tendría como `.md`

@@ -91,7 +91,7 @@ El módulo SHALL cubrir casos de uso, restricciones y regulación específicos d
 - **THEN** adapta la arquitectura de *El Detective* a un caso de su sector
 
 ### Requirement: Módulo Estrategia y valor de negocio
-El módulo SHALL cubrir la identificación y priorización de casos de uso, el cálculo de ROI y métricas de impacto, los modelos de negocio basados en IA, la visualización de datos y el *data storytelling* para presentar resultados a dirección.
+El módulo SHALL cubrir la identificación y priorización de casos de uso, el cálculo de ROI y métricas de impacto, los modelos de negocio basados en IA, la monetización de datos, la visualización de datos (por ejemplo, con Plotly) y el *data storytelling* para presentar resultados a dirección.
 
 #### Scenario: Objetivo del módulo
 - **WHEN** el alumno termina el módulo

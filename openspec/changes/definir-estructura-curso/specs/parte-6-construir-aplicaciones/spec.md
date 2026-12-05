@@ -21,7 +21,7 @@ Cada módulo de la Parte VI SHALL incluir un bloque breve sobre al menos uno de 
 - **THEN** ha visto el coste y la latencia de su sistema además de su calidad
 
 ### Requirement: Módulo Diseño conversacional
-El módulo SHALL cubrir el paso del árbol de diálogo al asistente basado en LLM, flujos, turnos e intenciones, la gestión de la ambigüedad y de lo que queda fuera de alcance, el *fallback*, la UX de la incertidumbre, la accesibilidad y los canales (texto, voz, interfaz).
+El módulo SHALL cubrir el paso del árbol de diálogo al asistente basado en LLM, flujos, turnos e intenciones, la personalidad y el tono del asistente, la gestión de la ambigüedad y de lo que queda fuera de alcance, el *fallback*, la UX de la incertidumbre, la accesibilidad y los canales (texto, voz, interfaz).
 
 #### Scenario: Objetivo del módulo
 - **WHEN** el alumno termina el módulo
@@ -87,7 +87,7 @@ El módulo SHALL cubrir la anatomía del RAG básico, patrones avanzados (descom
 - **THEN** el asistente de *El Detective* responde con citas a los relatos y su calidad está medida
 
 ### Requirement: Módulo Frameworks de orquestación
-El módulo SHALL cubrir los principales frameworks de orquestación de LLM, sus abstracciones (componentes, cadenas, grafos de estado, índices) y el criterio para usar un framework o código propio.
+El módulo SHALL cubrir los principales frameworks de orquestación de LLM (por ejemplo, LangChain, LangGraph y LlamaIndex), sus abstracciones (componentes, cadenas, grafos de estado, índices) y el criterio para usar un framework o código propio.
 
 #### Scenario: Objetivo del módulo
 - **WHEN** el alumno termina el módulo
@@ -98,7 +98,7 @@ El módulo SHALL cubrir los principales frameworks de orquestación de LLM, sus 
 - **THEN** ha reimplementado una parte de *El Detective* con un framework y la compara con su versión en código propio
 
 ### Requirement: Módulo Representación del conocimiento y grafos
-El módulo SHALL cubrir taxonomías, tesauros y ontologías, RDF, OWL y SKOS, grafos de propiedades, lenguajes de consulta de grafos, y la construcción de grafos asistida por LLM con resolución de entidades.
+El módulo SHALL cubrir las bases de conocimiento, las taxonomías, los tesauros y las ontologías, RDF, OWL y SKOS, grafos de propiedades, lenguajes de consulta de grafos, y la construcción de grafos asistida por LLM con resolución de entidades.
 
 #### Scenario: Objetivo del módulo
 - **WHEN** el alumno termina el módulo

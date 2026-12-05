@@ -8,7 +8,7 @@ Al terminar este módulo, trabajas con un flujo profesional de control de versio
 
 ## Temas
 
-En este módulo verás la línea de comandos, Git y GitHub (ramas, *pull requests*, colaboración), el editor y la depuración, notebooks frente a scripts, HTTP, REST y JSON, SDKs, gestión de secretos y variables de entorno, y el desarrollo asistido por IA.
+En este módulo verás la línea de comandos, Git y GitHub (ramas, *pull requests*, colaboración), el editor (por ejemplo, VS Code) y la depuración, notebooks frente a scripts, HTTP, REST y JSON, SDKs, gestión de secretos y variables de entorno, y el desarrollo asistido por IA.
 
 ## Práctica
 

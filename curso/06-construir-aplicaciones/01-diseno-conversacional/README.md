@@ -8,7 +8,7 @@ Al terminar este módulo, diseñas la experiencia conversacional de un asistente
 
 ## Temas
 
-En este módulo verás el paso del árbol de diálogo al asistente basado en LLM, flujos, turnos e intenciones, la gestión de la ambigüedad y de lo que queda fuera de alcance, el *fallback*, la UX de la incertidumbre, la accesibilidad y los canales (texto, voz, interfaz).
+En este módulo verás el paso del árbol de diálogo al asistente basado en LLM, flujos, turnos e intenciones, la personalidad y el tono del asistente, la gestión de la ambigüedad y de lo que queda fuera de alcance, el *fallback*, la UX de la incertidumbre, la accesibilidad y los canales (texto, voz, interfaz).
 
 ## Práctica
 

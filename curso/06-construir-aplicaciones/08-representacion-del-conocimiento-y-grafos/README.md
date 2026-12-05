@@ -8,7 +8,7 @@ Al terminar este módulo, modelas un dominio como grafo de conocimiento y lo con
 
 ## Temas
 
-En este módulo verás taxonomías, tesauros y ontologías, RDF, OWL y SKOS, grafos de propiedades, lenguajes de consulta de grafos, y la construcción de grafos asistida por LLM con resolución de entidades.
+En este módulo verás las bases de conocimiento, las taxonomías, los tesauros y las ontologías, RDF, OWL y SKOS, grafos de propiedades, lenguajes de consulta de grafos, y la construcción de grafos asistida por LLM con resolución de entidades.
 
 ## Práctica
 

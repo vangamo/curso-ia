@@ -8,7 +8,7 @@ Al terminar este módulo, defiendes un proyecto de IA ante un comité de direcci
 
 ## Temas
 
-En este módulo verás la identificación y priorización de casos de uso, el cálculo de ROI y métricas de impacto, los modelos de negocio basados en IA, la visualización de datos y el *data storytelling* para presentar resultados a dirección.
+En este módulo verás la identificación y priorización de casos de uso, el cálculo de ROI y métricas de impacto, los modelos de negocio basados en IA, la monetización de datos, la visualización de datos (por ejemplo, con Plotly) y el *data storytelling* para presentar resultados a dirección.
 
 ## Práctica
 

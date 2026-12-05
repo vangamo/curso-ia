@@ -40,7 +40,7 @@ El módulo SHALL cubrir de forma intuitiva el álgebra lineal (vectores, matrice
 - **THEN** calcula qué criaturas de *El Bestiario* se parecen más representándolas como vectores
 
 ### Requirement: Módulo Entorno de desarrollo
-El módulo SHALL cubrir la línea de comandos, Git y GitHub (ramas, *pull requests*, colaboración), el editor y la depuración, notebooks frente a scripts, HTTP, REST y JSON, SDKs, gestión de secretos y variables de entorno, y el desarrollo asistido por IA.
+El módulo SHALL cubrir la línea de comandos, Git y GitHub (ramas, *pull requests*, colaboración), el editor (por ejemplo, VS Code) y la depuración, notebooks frente a scripts, HTTP, REST y JSON, SDKs, gestión de secretos y variables de entorno, y el desarrollo asistido por IA.
 
 #### Scenario: Objetivo del módulo
 - **WHEN** el alumno termina el módulo

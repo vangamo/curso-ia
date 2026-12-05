@@ -1,0 +1,57 @@
+# Índice de contenidos base
+
+- Módulo 1 Arquitectura Hadware, Software y entornos reproducibles
+  - Arquitecturas Hardware especializadas para Inteligencia Artificial
+  - Arquitecturas software enfocadas en Inteligencia Artificial
+  - Introducción a Docker y entornos reproducibles
+  - Entornos de desarrollo y productividad (VSCode, APIs y SDKs)
+- Módulo 2 Ingenieria, Cloud Computing, Gobierno y Ética
+  - Ingeniería de Datos y Cloud Computing para IA (Procesamiento distribuido y Arquitecturas escalables)
+    (Hadoop y Spark no entran q ya se ve en el otro máster, sería más bien Kafka)
+  - Gobierno del Dato, data lineage y catalogación
+  - Seguridad y Leyes. Ética de la IA y sesgos algorítmicos
+- Módulo 3 Deep Learning, Computer Vision y NLP
+  - Fundamentos de ML y Tecnicas de IA Explicable (feature engineering, explicatividad vs predictivilidad)
+  - Deep Learning
+  - Visión por computador (classificación, segmentatción)
+  - Procesamiento del Lenguaje Natural (NLP)
+- Módulo 4 IA Multimodal
+  - Modelos multimodales
+  - CLIP
+  - Vision Language Models
+  - Audio + Texto
+  - Imagen + Texto
+- Módulo 5 IA Generativa y Prompt Engineering
+  - IA Generativa (LLMs, Transformers, Tokens, …)
+  - Prompt Engineering
+  - Fine-tuning de LLMs (LoRA, QLoRA) y Modelos Open Source
+  - Modelos Locales
+- Módulo 6 Diseño Conversacional
+  - Diseño de Conversaciones
+  - Gestión del Contexto
+  - Memoria y Personalidad
+  - Guardrails
+  - Evaluación de prompts
+- Módulo 7 RAG y Frameworks
+  - Embeddings, Chunking y recuperación semántica
+  - Vector Databases
+  - RAG y GraphRAG (introducción)
+  - LangChain y LangGraph
+  - LlamaIndex
+- Módulo 8 Sistemas con Conocimiento
+  - Knowledge Graphs
+  - Ontologías
+  - Bases de conocimiento
+  - Sistemas híbridos
+- Módulo 9 Agentes IA y Automatización Inteligente
+  - Desarrollo de Agentes con IA y Arquitecturas de agentes
+  - APIs y Tool Calling
+  - MCP
+  - Multiagentes
+  - Automatización inteligente
+- Módulo 10 Productivización (MLOps, LLMOps)
+  - MLOps y LLMOps ( cómo llevar modelos a producción)
+  - Evaluación y observabilidad de LLMs (cómo medir y monitorizar esos sistemas)
+  - Docker avanzado, Kubernetes y Orquestación (infraestructura de despliegue)
+  - Gestión de Proyectos IA ( cómo gestionar el desarrollo de estos proyectos)
+  - Estrategia Empresarial: Data Monetization, Data Visualization (Ploty) & Storytelling (cómo generar valor de negocio con la IA y comunicar los resultados)

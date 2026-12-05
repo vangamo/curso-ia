@@ -8,7 +8,7 @@ Al terminar este módulo, justificas si un proyecto necesita un framework de orq
 
 ## Temas
 
-En este módulo verás los principales frameworks de orquestación de LLM, sus abstracciones (componentes, cadenas, grafos de estado, índices) y el criterio para usar un framework o código propio.
+En este módulo verás los principales frameworks de orquestación de LLM (por ejemplo, LangChain, LangGraph y LlamaIndex), sus abstracciones (componentes, cadenas, grafos de estado, índices) y el criterio para usar un framework o código propio.
 
 ## Práctica
 

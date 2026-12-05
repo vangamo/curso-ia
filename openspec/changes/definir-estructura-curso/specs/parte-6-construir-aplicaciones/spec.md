@@ -120,11 +120,15 @@ El módulo SHALL cubrir GraphRAG, texto a SQL y capas semánticas sobre datos es
 - **THEN** *El Detective* responde preguntas de relación entre personajes que el RAG vectorial no resolvía
 
 ### Requirement: Módulo Agentes
-El módulo SHALL cubrir la frontera entre agente y flujo determinista, el bucle observación-razonamiento-acción, ReAct, la planificación, el *tool calling* y el diseño de herramientas, la ejecución de código aislada, el estado del agente, la supervisión humana, los criterios de terminación y los agentes de navegador y uso del ordenador.
+El módulo SHALL retomar los bucles interno y externo de la Parte I y profundizar en técnicas avanzadas para soluciones complejas: la frontera entre agente y flujo determinista, ReAct, la planificación y replanificación, el *tool calling* y el diseño de herramientas, la ejecución de código aislada, el estado del agente, la verificación en el bucle externo, la supervisión humana, los criterios de terminación y los agentes de navegador y uso del ordenador.
 
 #### Scenario: Objetivo del módulo
 - **WHEN** el alumno termina el módulo
 - **THEN** construye un agente con herramientas y control de bucles
+
+#### Scenario: Continuidad con la Parte I
+- **WHEN** el alumno empieza el módulo
+- **THEN** parte de la visión general de los bucles interno y externo de la Parte I, sin repetirla, y la usa como base de las técnicas avanzadas
 
 #### Scenario: Gancho práctico
 - **WHEN** el alumno completa la práctica del módulo

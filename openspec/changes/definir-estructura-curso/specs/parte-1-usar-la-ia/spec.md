@@ -47,11 +47,15 @@ El módulo SHALL cubrir la anatomía de un buen *prompt* (rol, tarea, contexto, 
 - **THEN** dispone de una biblioteca de *prompts* reutilizables, incluidos los que generan fichas de criaturas de *El Bestiario*
 
 ### Requirement: Módulo Agentes desde el usuario
-El módulo SHALL cubrir la diferencia entre chat y agente, el bucle observar-razonar-actuar, las herramientas, la autonomía frente al control, los agentes de navegador y de uso del ordenador, los agentes de código, la orquestación, los subagentes, los bucles y sus fallos, y las tareas largas, todo desde la perspectiva del usuario.
+El módulo SHALL cubrir la diferencia entre chat y agente y una visión general de cómo funciona un agente: el bucle interno (*inner loop*), que observa, razona y actúa con herramientas, y el bucle externo (*outer loop*), que planifica, revisa el resultado y decide si repetir. Incluye la autonomía frente al control, los agentes de navegador, de uso del ordenador y de código, la orquestación, los subagentes, los fallos de los bucles y las tareas largas, desde la perspectiva del usuario.
 
 #### Scenario: Objetivo del módulo
 - **WHEN** el alumno termina el módulo
 - **THEN** distingue un chat de un agente y reconoce cuándo un agente se ha atascado en un bucle
+
+#### Scenario: Bucle interno y externo
+- **WHEN** el alumno observa a un agente resolver una tarea
+- **THEN** distingue las acciones del bucle interno (cada llamada a una herramienta) de las iteraciones del bucle externo (revisar el resultado y volver a intentarlo)
 
 #### Scenario: Gancho práctico
 - **WHEN** el alumno completa la práctica del módulo

@@ -46,8 +46,8 @@ Cada lección SHALL ser un fichero Markdown independiente que desarrolla un úni
 El contenido SHALL vivir bajo la carpeta `curso/` con la ruta `curso/NN-parte/NN-modulo/NN-leccion.md`, donde `NN` es un número de dos dígitos que fija el orden y el resto es un *slug* en castellano, en minúsculas, sin tildes y separado por guiones.
 
 #### Scenario: Ruta de una lección
-- **WHEN** se crea la segunda lección del tercer módulo de la Parte VI sobre el bucle de un agente
-- **THEN** su ruta sigue el patrón `curso/06-construir-aplicaciones/03-<modulo>/02-el-bucle-de-un-agente.md`
+- **WHEN** se crea la segunda lección del módulo de agentes de la Parte VI, sobre la planificación del agente
+- **THEN** su ruta sigue el patrón `curso/06-construir-aplicaciones/10-agentes/02-planificacion-del-agente.md`
 
 #### Scenario: Índice de parte y de módulo
 - **WHEN** existe una carpeta de parte o de módulo

@@ -33,7 +33,7 @@ Las capacidades son `estructura-curso`, `estilo-editorial` y una spec por parte.
 Tres niveles bastan cuando los módulos son temáticos y pequeños. Si un módulo crece demasiado, se divide en dos. Así las rutas son cortas y se evita la ambigüedad entre "capítulo" y "módulo".
 
 ### 3. Orden de dificultad progresiva con valor desde el primer día
-La Parte I, sin código, va antes que Python. Así el alumno obtiene valor inmediato y conoce de forma intuitiva los conceptos que construirá después, siguiendo la espiral usar → programar → orquestar → diseñar. Cada módulo define un gancho práctico, y en las partes menos "generativas" (II a IV) ese gancho conecta con la IA generativa para reducir el abandono.
+La Parte I, sin código, va antes que Python. Así el alumno obtiene valor inmediato y conoce de forma intuitiva los conceptos que construirá después, siguiendo la espiral usar → programar → orquestar → diseñar. Por ejemplo, el bucle del agente aparece como visión general de los bucles interno y externo en la Parte I, como bucle mínimo programado en la Parte II y con técnicas avanzadas en la Parte VI. Cada módulo define un gancho práctico, y en las partes menos "generativas" (II a IV) ese gancho conecta con la IA generativa para reducir el abandono.
 
 - *Alternativa descartada:* un orden totalmente de arriba abajo (aplicaciones primero, fundamentos después). Ya hay gancho con la Parte I, y mantener los fundamentos antes de lo aplicado conserva la coherencia del Transformer como cierre de la Parte IV.
 

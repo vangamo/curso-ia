@@ -6,7 +6,7 @@ Puedes completar esta parte sin saber programar, y desde el primer módulo obtie
 
 ## Proyecto conductor
 
-*El Bestiario*, un mundo de rol de fantasía construido con el SRD de rol (CC BY 4.0) y con mitologías de dominio público. Aporta datos tabulares, volumen y eventos para practicar con datos y Machine Learning.
+*El Bestiario*, el compendio de criaturas de Confluencia, un mundo de rol de fantasía construido a partir de varias mitologías de dominio público. Su canon está en [`proyectos/el-bestiario/`](../../proyectos/el-bestiario/README.md). Aporta datos tabulares, volumen y eventos para practicar con datos y Machine Learning.
 
 ## Módulos
 

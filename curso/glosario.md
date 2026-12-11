@@ -19,7 +19,7 @@ añade en la misma revisión.
 Formato de cada letra. Añade la sección cuando aparezca el primer término que empiece por esa
 letra, en orden alfabético con las demás:
 
-## A
+### A
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
@@ -28,7 +28,64 @@ letra, en orden alfabético con las demás:
 
 ## Términos
 
-Todavía no hay términos. Se irán añadiendo a medida que se escriban las lecciones.
+### A
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Aprendizaje automático | *Machine learning* | Enfoque de la IA en el que la máquina aprende patrones a partir de ejemplos, en lugar de seguir reglas escritas por personas. |
+| Aprendizaje profundo | *Deep learning* | Tipo de aprendizaje automático que usa redes neuronales de muchas capas. |
+
+### C
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| *Chatbot* | *Chatbot* | Programa con el que conversas por escrito o por voz. Los actuales funcionan con un LLM. |
+| Contexto | *Context* | Información que recibe el modelo junto a tu pregunta, como la conversación anterior o un documento que has pegado, y en la que se apoya para responder. |
+
+### E
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Entrenamiento | *Training* | Proceso en el que un modelo ajusta su funcionamiento a partir de muchos ejemplos. Un LLM se entrena para predecir la siguiente palabra de enormes cantidades de texto. |
+
+### I
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| IA generativa | *Generative AI* | Sistemas de IA que crean contenido nuevo, como texto, imágenes, música o código. |
+| IA simbólica | *Symbolic AI* | Enfoque de la IA basado en reglas y símbolos escritos por personas. Dominó desde los años 50 hasta los 80. |
+| Inteligencia artificial (IA) | *Artificial intelligence (AI)* | Campo que busca que las máquinas hagan tareas que asociamos a la inteligencia humana. |
+| Invierno de la IA | *AI winter* | Periodo de desencanto y menor financiación de la investigación en IA, tras unas expectativas que no se cumplieron. |
+
+### L
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| LLM (modelo de lenguaje grande) | *Large language model* | Modelo de lenguaje entrenado con cantidades enormes de texto. Es el tipo de modelo que hay detrás de los *chatbots* actuales. |
+
+### M
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Modelo de lenguaje | *Language model* | Modelo que calcula qué palabra es probable que venga a continuación de un texto y lo usa para generar texto, palabra a palabra. |
+
+### R
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Red neuronal | *Neural network* | Modelo formado por muchas unidades sencillas conectadas en capas, que ajustan sus conexiones a partir de ejemplos. Se inspira de forma libre en el cerebro. |
+
+### S
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Sistema experto | *Expert system* | Programa de IA simbólica que aplica cientos o miles de reglas escritas por especialistas para resolver tareas acotadas, como un diagnóstico. |
+
+### T
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| *Transformer* | *Transformer* | Arquitectura de red neuronal presentada en 2017, muy eficaz con texto, sobre la que se construyen los LLM. |
 
 ---
 

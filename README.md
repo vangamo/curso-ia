@@ -54,9 +54,10 @@ cortas, de 5 a 15 minutos de lectura, con un solo concepto por lección.
 Las prácticas no son ejercicios sueltos: se apoyan en dos proyectos que crecen contigo a lo largo
 del curso.
 
-- **El Bestiario** (Partes I a IV): un mundo de rol de fantasía con criaturas, atributos, partidas
-  y combates. Te da datos tabulares, volumen y eventos con los que practicar datos y Machine
-  Learning.
+- **El Bestiario** (Partes I a IV): el compendio de criaturas de Confluencia, un mundo de rol de
+  fantasía construido a partir de varias mitologías de dominio público, con criaturas, atributos,
+  partidas y combates. Te da datos tabulares, volumen y eventos con los que practicar datos y
+  Machine Learning.
 - **El Detective** (Partes V a VII): el universo de Sherlock Holmes, con los relatos completos de
   Arthur Conan Doyle. Te da texto y razonamiento con los que construir un asistente con RAG, un
   grafo de conocimiento y agentes que investigan casos.
@@ -64,6 +65,12 @@ del curso.
 Cada práctica incluye un recuadro "En tu empresa, esto es..." que traduce el ejercicio a un caso
 profesional equivalente. Por ejemplo, clasificar criaturas es lo mismo que clasificar los productos
 de un catálogo.
+
+Los materiales comunes de cada proyecto están en la carpeta [`proyectos/`](proyectos/). Por
+ejemplo, el mundo canónico de _El Bestiario_ está en
+[`proyectos/el-bestiario/`](proyectos/el-bestiario/README.md). Las lecciones de `curso/` enlazan
+estos materiales en lugar de copiarlos. El material que solo usa una práctica concreta está en
+`codigo/`, junto al resto del código de esa lección.
 
 ## Hilos transversales
 
@@ -80,15 +87,15 @@ Cuatro temas recorren el curso y se retoman en varias partes hasta consolidarse 
   definición.
 - [Código de las prácticas](codigo/README.md): los programas completos, con la misma estructura
   que las lecciones.
+- [Materiales de los proyectos conductores](proyectos/el-bestiario/README.md): por ahora, el mundo
+  canónico de _El Bestiario_.
 - [Guía de estilo para redactores](editorial/guia-de-estilo.md), con las plantillas de
   [lección](editorial/plantilla-leccion.md) y de [repaso](editorial/plantilla-repaso.md).
 
 ## Licencias y atribución
 
-_El Bestiario_ incluye material del System Reference Document (SRD) de Wizards of the Coast LLC,
-publicado bajo la licencia
-[Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode).
-Las lecciones que usan ese material incluyen la atribución completa, con la versión del SRD
-utilizada. El resto del mundo de _El Bestiario_ se basa en mitologías de dominio público.
+_El Bestiario_ se basa en mitologías y tradiciones folclóricas de dominio público, a partir de
+textos antiguos y de fuentes abiertas como [Wikidata](https://www.wikidata.org/) (CC0). No usa
+traducciones, ilustraciones ni adaptaciones modernas protegidas, ni criaturas de franquicias.
 
 _El Detective_ se basa en las obras de Arthur Conan Doyle, que están en dominio público.

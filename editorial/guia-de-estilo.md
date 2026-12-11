@@ -24,6 +24,8 @@ Recursos relacionados:
 - [ ] Tiene las secciones de la plantilla y "Pruébalo" si es de tipo `practica`.
 - [ ] Hay varios ejemplos: del proyecto conductor, del mundo real y, si ayuda, un contraejemplo.
 - [ ] Las prácticas de proyecto conductor incluyen el recuadro "En tu empresa, esto es...".
+- [ ] Las prácticas que usan contenido concreto del canon incluyen el aviso "Si trabajas con tu propio mundo...".
+- [ ] Las imágenes están en `img/`, llevan texto alternativo y son editables.
 - [ ] Todo el material externo tiene licencia limpia y su atribución.
 
 ## Tratamiento y variante lingüística
@@ -138,8 +140,63 @@ Además:
 - **Extensión.** Entre 5 y 15 minutos de lectura.
 - **Ruta.** `curso/NN-parte/NN-modulo/NN-leccion.md`, con *slugs* en castellano, en minúsculas, sin
   tildes y separados por guiones.
+- **Markdown o MDX.** Las lecciones son `.md`. Usa `.mdx` solo si la lección necesita un componente
+  interactivo que Markdown no puede expresar, y mantén la misma ruta, número y *slug* que tendría
+  como `.md`.
 - **Identificador.** `PP-MM-LL`, el mismo que la ruta. Los prerrequisitos se indican con estos
   identificadores.
+
+### Prerrequisitos conceptuales
+
+El campo `prerrequisitos` recoge las lecciones que explican conceptos que hay que conocer antes de
+leer la tuya, no las que simplemente la preceden. Así los itinerarios que se generen a partir de los
+metadatos pueden saltarse lecciones sin romper la comprensión.
+
+- Si tu lección usa un concepto que se explica en otra lección y no lo vuelve a explicar, incluye esa
+  lección en `prerrequisitos`.
+- Si otra lección solo va antes en el orden de lectura y su concepto no hace falta para entender la
+  tuya, no la incluyas.
+
+Por ejemplo, "La ventana de contexto" depende de "Tokens: cómo lee un LLM", porque mide la ventana en
+*tokens*. En cambio, "Tipos de IA" no depende de "De los sistemas simbólicos a la IA generativa",
+aunque vaya después.
+
+## Imágenes y diagramas
+
+Usa una imagen solo cuando una tabla, una lista o un texto marcado no basten. Una línea temporal, una
+comparación o un ejemplo troceado se resuelven con Markdown.
+
+Este reparto de formatos es **provisional**: se prueba con los dibujos del Módulo 1 de la Parte I y
+se confirma o se cambia en la revisión de ese módulo.
+
+| Recurso | Formato |
+| --- | --- |
+| Estructura y flujo: cajas, flechas o pasos | Mermaid, escrito dentro de la propia lección |
+| Ilustración conceptual, como una metáfora espacial | Excalidraw, como `img/LL-slug.excalidraw.svg` |
+| Datos y gráficas | Generadas desde código |
+| Tabla o texto | Markdown |
+| Interacción | Componente MDX, en una lección `.mdx` |
+
+- **Ubicación.** Las imágenes van en la carpeta `img/` del módulo. `LL` es el número de la lección
+  que usa la imagen.
+- **Texto alternativo.** Toda imagen lleva un texto alternativo que describe lo que muestra y la idea
+  que transmite, no solo su título.
+- **Formatos editables.** El `.excalidraw.svg` se muestra como imagen y Excalidraw lo vuelve a abrir
+  para editarlo, así que no hace falta guardar un fichero fuente aparte. No uses PNG para dibujos ni
+  diagramas.
+
+### Convenciones de los dibujos de Excalidraw
+
+- **Colores por función**, con la paleta por defecto de Excalidraw: violeta para el concepto
+  principal, azul para la entrada o el usuario, verde para la salida o el modelo, naranja para *El
+  Bestiario* y gris para lo descartado o lo que queda fuera.
+- **Todo el texto dentro de formas con relleno.** El relleno pastel se lee igual en fondo claro y en
+  fondo oscuro, mientras que un texto suelto sobre fondo transparente desaparece en modo oscuro.
+- **Tipografía.** Excalifont para los títulos y una tipografía legible para las frases largas. Poco
+  trazo a mano en las formas.
+- **Exportación.** Fondo transparente y la opción de incluir la escena activada.
+- **Coherencia con el texto.** Las fechas y los ejemplos del dibujo coinciden con los de la lección.
+  Si la lección cambia, el dibujo también.
 
 ## Varios ejemplos por lección
 
@@ -161,40 +218,53 @@ Las prácticas se apoyan en dos proyectos conductores:
 
 | Proyecto | Partes | Base | Aporta |
 | --- | --- | --- | --- |
-| *El Bestiario* | I a IV | Un mundo de rol de fantasía construido con el SRD de rol (CC BY 4.0) y con mitologías de dominio público | Datos tabulares, volumen y eventos para datos y Machine Learning |
+| *El Bestiario* | I a IV | Confluencia, un mundo de rol de fantasía construido a partir de varias mitologías de dominio público | Datos tabulares, volumen y eventos para datos y Machine Learning |
 | *El Detective* | V a VII | Las obras de Sherlock Holmes de Arthur Conan Doyle, en dominio público | Texto completo y razonamiento para RAG, grafos y agentes |
 
 Usa el proyecto de la parte en la que escribes: una práctica de la Parte III usa datos de *El
 Bestiario*, y una práctica de la Parte VI que construye un RAG o un agente trabaja sobre *El
 Detective*.
 
+### El canon de *El Bestiario*
+
+*El Bestiario* tiene un mundo canónico mínimo, fijado por el curso, en
+[`proyectos/el-bestiario/`](../proyectos/el-bestiario/README.md). Allí están la premisa corta, las
+regiones con sus criaturas y las indicaciones para que el alumno amplíe el canon o cree su propio
+mundo con IA.
+
+- **Enlaza el canon, no lo copies.** Si una lección necesita la premisa o una criatura, enlaza el
+  material de `proyectos/el-bestiario/`. Si tu lección necesita material nuevo que usarán otras
+  lecciones, añádelo a esa carpeta y actualiza su `README.md`. El material de una sola práctica va
+  en `codigo/`.
+- **Todas las prácticas funcionan con el canon.** Escribe cada práctica para el canon. Si el alumno
+  lo amplía o lo sustituye por un mundo propio, adaptar la práctica es responsabilidad suya, y el
+  curso no ofrece versiones alternativas de ninguna práctica.
+- **Aviso en las prácticas ligadas al canon.** Si una práctica usa contenido concreto del canon,
+  como nombres, fichas o datos de criaturas, incluye dentro de "Pruébalo" este recuadro, con el
+  mismo formato que "En tu empresa, esto es...":
+
+  ```markdown
+  > **Si trabajas con tu propio mundo...**
+  > Esta práctica usa criaturas y datos concretos del canon. Tendrás que adaptarla a tu versión.
+  ```
+
+  Si la práctica funciona con cualquier mundo de fantasía, no lleva ningún aviso.
+
 ## Licencia limpia de los materiales
 
 Todo material externo debe permitir uso comercial. **Ante la duda, el material no se incorpora.**
 
-**SRD de rol (CC BY 4.0).**
+**Mitologías y folclore.** *El Bestiario* se basa solo en mitologías y tradiciones folclóricas de
+dominio público y en fuentes abiertas. No incorpores contenido de reglamentos ni documentos de
+referencia de juegos de rol, aunque tengan una licencia abierta.
 
-- Toda lección que use contenido del SRD incluye su atribución.
-- Usa solo lo que está en el SRD. Algunas criaturas y nombres emblemáticos del juego original no
-  están en el SRD y no pueden usarse.
-- No uses la marca comercial del juego original ni sugieras que su editor respalda el curso. La
-  atribución nombra al titular de los derechos, como exige la licencia, y nada más.
-- La versión de referencia (5.1 o 5.2) se decide al desarrollar la Parte III. Usa el texto de
-  atribución de esa versión tal como figura en el propio documento. Verifícalo en la fuente antes de
-  publicar:
-  - SRD 5.1: *This work includes material taken from the System Reference Document 5.1 ("SRD 5.1")
-    by Wizards of the Coast LLC and available at
-    https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the
-    Creative Commons Attribution 4.0 International License available at
-    https://creativecommons.org/licenses/by/4.0/legalcode.*
-  - SRD 5.2: *This work includes material from the System Reference Document 5.2 ("SRD 5.2") by
-    Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed
-    under the Creative Commons Attribution 4.0 International License, available at
-    https://creativecommons.org/licenses/by/4.0/legalcode.*
-
-**Mitologías.** Los mitos son de dominio público, pero no lo son necesariamente sus versiones
-modernas: traducciones, recopilaciones, ilustraciones o adaptaciones recientes pueden estar
-protegidas. Usa fuentes antiguas o abiertas.
+- **Versiones modernas.** Los mitos son de dominio público, pero no lo son necesariamente sus
+  versiones modernas: traducciones, recopilaciones, ilustraciones o adaptaciones recientes pueden
+  estar protegidas. Básate en fuentes antiguas o abiertas.
+- **Criaturas de franquicias.** Si una criatura procede de un juego, una película o una saga moderna,
+  y no de la tradición mitológica o folclórica, no entra en el canon.
+- **Religiones vivas.** Las criaturas y los seres del canon proceden del folclore o de mitologías
+  históricas. No presentes como criaturas o monstruos figuras sagradas de religiones vivas.
 
 **Sherlock Holmes.** Las obras de Arthur Conan Doyle están en dominio público. No lo están las
 adaptaciones modernas (series, películas, novelas de otros autores) ni sus elementos propios. Las

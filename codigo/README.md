@@ -8,6 +8,10 @@ Esta carpeta contiene el código de las prácticas del curso. Su estructura repl
 
 La lección muestra solo los fragmentos necesarios y enlaza aquí el programa completo, que puedes ejecutar y probar de forma independiente.
 
+## Relación con `proyectos/`
+
+Aquí solo está el material que usa una práctica concreta, como su programa o sus datos de ejemplo. Los materiales comunes de un proyecto conductor, que usan varias lecciones, están en [`proyectos/`](../proyectos/). Por ejemplo, el mundo canónico de *El Bestiario* está en [`proyectos/el-bestiario/`](../proyectos/el-bestiario/README.md).
+
 ## Partes
 
 - [Parte I. Usar la IA](01-usar-la-ia/)

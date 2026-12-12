@@ -340,7 +340,7 @@ En todos los casos se eligió el valor más prudente. Conviene revisarlos con el
 ### Solapes
 
 - **Módulo 4 (agentes desde el usuario):** la biblioteca de *prompts* (01-03-08) y la ampliación del
-  canon (01-03-09) son el punto de partida de la "biblia" del mundo que escribe un agente. El Módulo 4
+  canon (01-03-09) son el punto de partida de la guía del mundo que escribe un agente. El Módulo 4
   debe enlazarlas y partir de la plantilla de ficha, sin volver a explicarlas.
 - **Parte V, Módulo 4 (*prompt engineering* programático):** las lecciones 05 y 08 lo enlazan para
   las salidas estructuradas, las versiones y la evaluación. Ese módulo puede partir de las cinco piezas

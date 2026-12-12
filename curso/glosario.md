@@ -33,6 +33,9 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Agente | *Agent* | Sistema de IA que, para cumplir un encargo, decide por su cuenta varios pasos seguidos, cada uno a partir del resultado del anterior. |
+| Agente de código | *Coding agent* | Agente que escribe un programa, lo ejecuta, lee los errores y lo corrige hasta que funciona. |
+| Agente de navegador | *Browser agent* | Agente que usa páginas web como una persona: las abre, hace clic, escribe en los formularios y navega entre ellas. |
+| Agente de uso del ordenador | *Computer-use agent* | Agente que trabaja con un ordenador completo, en la nube o el tuyo: maneja archivos y programas y puede ver la pantalla y usar el ratón y el teclado. |
 | Alucinación | *Hallucination* | Respuesta de un modelo que suena convincente pero es falsa o inventada. Ocurre porque el modelo produce texto plausible aunque no tenga el dato. |
 | Análisis de archivos | *File analysis* | Función de un *chatbot* que lee los documentos, imágenes u hojas de cálculo que le adjuntas y trabaja con ellos. Con los datos, los mejores ejecutan un programa para calcular. |
 | Aprendizaje automático | *Machine learning* | Enfoque de la IA en el que la máquina aprende patrones a partir de ejemplos, en lugar de seguir reglas escritas por personas. |
@@ -44,6 +47,8 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Biblioteca de *prompts* | *Prompt library* | Colección ordenada de plantillas de *prompt* que ya sabes que funcionan, guardadas con su propósito y un ejemplo de resultado. |
+| Bucle externo | *Outer loop* | Ciclo de alto nivel de un agente: planifica, revisa el resultado contra el encargo y decide si lo da por bueno o vuelve a trabajar. |
+| Bucle interno | *Inner loop* | Ciclo que un agente repite en cada paso: observa lo que tiene, razona qué hacer y actúa con una herramienta. |
 | Búsqueda web | *Web search* | Función de un *chatbot* que consulta páginas de internet y responde apoyándose en ellas, con enlaces a las fuentes. |
 
 ### C
@@ -101,6 +106,7 @@ letra, en orden alfabético con las demás:
 | Inteligencia artificial (IA) | *Artificial intelligence (AI)* | Campo que busca que las máquinas hagan tareas que asociamos a la inteligencia humana. |
 | Investigación profunda | *Deep research* | Función de un *chatbot* que, durante varios minutos, planifica, busca y lee muchas fuentes y entrega un informe con citas. Funciona como un agente. |
 | Invierno de la IA | *AI winter* | Periodo de desencanto y menor financiación de la investigación en IA, tras unas expectativas que no se cumplieron. |
+| Inyección de *prompt* | *Prompt injection* | Ataque que esconde instrucciones en un texto que va a leer un modelo, como una página web o un correo, para que las tome como órdenes. |
 
 ### L
 
@@ -123,6 +129,12 @@ letra, en orden alfabético con las demás:
 | Modelo multimodal | *Multimodal model* | Modelo que entiende o genera más de un tipo de contenido, como texto, imágenes, audio o vídeo. |
 | Modo de voz | *Voice mode* | Forma de usar un *chatbot* conversando en voz alta, con respuestas habladas, en lugar de escribir. |
 
+### O
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Orquestador | *Orchestrator* | Agente que divide un encargo en partes, las encarga a subagentes y reúne y revisa sus resultados. |
+
 ### P
 
 | Término | En inglés | Definición |
@@ -131,6 +143,7 @@ letra, en orden alfabético con las demás:
 | Plantilla de *prompt* | *Prompt template* | *Prompt* reutilizable con partes fijas y huecos con nombre para lo que cambia en cada uso. |
 | *Prompt* | *Prompt* | Texto con el que se le pide algo a un modelo. Incluye el mensaje y todo lo que el modelo recibe con él, como la conversación anterior, los documentos o las instrucciones guardadas. |
 | Proyecto | *Project* | Espacio de un *chatbot* que agrupa las conversaciones de un tema y les da a todas los mismos documentos e instrucciones. Algunos productos lo llaman de otra forma, como cuaderno. |
+| Punto de control humano | *Human-in-the-loop checkpoint* | Momento en que un agente o una automatización se detiene y espera a que una persona revise o confirme antes de seguir. |
 
 ### R
 
@@ -145,6 +158,7 @@ letra, en orden alfabético con las demás:
 | --- | --- | --- |
 | Sesgo | *Bias* | Tendencia sistemática de un modelo a favorecer o perjudicar a ciertos grupos o puntos de vista, normalmente aprendida de sus datos de entrenamiento. |
 | Sistema experto | *Expert system* | Programa de IA simbólica que aplica cientos o miles de reglas escritas por especialistas para resolver tareas acotadas, como un diagnóstico. |
+| Subagente | *Subagent* | Agente al que un orquestador encarga una parte de una tarea, con su propio contexto, y que le devuelve un resultado resumido. |
 
 ### T
 

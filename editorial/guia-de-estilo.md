@@ -256,6 +256,11 @@ Toda práctica tiene que poder hacerse de alguna forma con un plan gratuito.
 - **Práctica que exige un plan de pago.** Si la forma principal de hacerla necesita un plan de pago,
   "Pruébalo" empieza con un aviso que lo dice, describe una alternativa con un plan gratuito, aunque
   sea más limitada, y explica qué se pierde con ella.
+- **Alternativa con pasos propios.** Si la alternativa gratuita tiene tantos pasos que mezclarla con
+  la práctica principal la haría difícil de seguir, va en una lección de práctica opcional, justo
+  después de la principal. El aviso de la práctica principal enlaza esa lección en lugar de describir
+  la alternativa, y la lección opcional explica qué se pierde. El repaso del módulo no exige haberla
+  hecho.
 - **Función solo de pago en una lección que no es práctica.** Si una lección de concepto o de
   herramienta presenta una función que solo existe en planes de pago, lo indica, y su "Pruébalo",
   si lo tiene, es opcional y lo dice.

@@ -13,8 +13,8 @@ pantalla"), se exporta como `.excalidraw` y `.svg` (fondo transparente, sin esce
 `img/` del módulo y se anota el tiempo de dibujo en la ficha. Comprueba que el `.svg` se lee en fondo
 claro y oscuro.
 
-- [ ] `01-02-02` Dibujar y exportar el esquema `img/02-proyectos-chatgpt.excalidraw` y `.svg`
-- [ ] `01-02-02` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+- [x] `01-02-02` Dibujar y exportar el esquema `img/02-proyectos-chatgpt.excalidraw` y `.svg`
+- [x] `01-02-02` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
 - [ ] `01-02-14` Dibujar y exportar el esquema `img/14-lienzo-gemini.excalidraw` y `.svg`
 - [ ] `01-02-14` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
 - [ ] `01-02-20` Dibujar y exportar el esquema `img/20-tareas-programadas-chatgpt.excalidraw` y `.svg`
@@ -290,3 +290,128 @@ revisión temprana: entrega las lecciones cuando estén redactadas.
 - [ ] `01-03-09` Revisar "Crea tu biblioteca de prompts" y anotar tus comentarios
 - [ ] `01-03-10` Revisar "Repaso: Prompting de usuario" y anotar tus comentarios
 - [ ] `01-03-09` Revisar las 22 fichas de criatura de `proyectos/el-bestiario/criaturas/`, sobre todo los atributos de juego y el nivel de desafío
+
+# Módulo 4 de la Parte I: Agentes desde el usuario
+
+Change: `openspec/changes/desarrollar-p1-m4-agentes-desde-el-usuario/` (su `piloto.md`). No hay
+revisión temprana: entrega las lecciones cuando estén redactadas. La lección 16 es opcional: entrégala
+solo al lector que no tenga un plan de pago con subagentes.
+
+## Módulo 4: esquemas de pantalla
+
+Mismo procedimiento que los esquemas del Módulo 2, con las fichas de "Fichas de los esquemas de
+pantalla" del `piloto.md` de este change.
+
+- [ ] `01-04-06` Dibujar y exportar el esquema `img/06-auto-browse-gemini.excalidraw` y `.svg`
+- [ ] `01-04-06` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+- [ ] `01-04-08` Dibujar y exportar el esquema `img/08-work-chatgpt.excalidraw` y `.svg`
+- [ ] `01-04-08` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+- [ ] `01-04-12` Dibujar y exportar el esquema `img/12-cowork-claude.excalidraw` y `.svg`
+- [ ] `01-04-12` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+
+## Módulo 4: entregar las lecciones a los lectores
+
+### Lector E
+
+- [ ] `01-04-01` Entregar "Del chat al agente" al Lector E
+- [ ] `01-04-02` Entregar "El bucle interno: observar, razonar, actuar" al Lector E
+- [ ] `01-04-03` Entregar "El bucle externo: planificar, revisar, repetir" al Lector E
+- [ ] `01-04-04` Entregar "Autonomía y control" al Lector E
+- [ ] `01-04-05` Entregar "Agentes de navegador" al Lector E
+- [ ] `01-04-06` Entregar "Los agentes de navegador de hoy" al Lector E
+- [ ] `01-04-07` Entregar "Agentes de uso del ordenador" al Lector E
+- [ ] `01-04-08` Entregar "Los agentes de uso del ordenador de hoy" al Lector E
+- [ ] `01-04-09` Entregar "Agentes de código" al Lector E
+- [ ] `01-04-10` Entregar "Los agentes de código de hoy" al Lector E
+- [ ] `01-04-11` Entregar "Orquestación y subagentes" al Lector E
+- [ ] `01-04-12` Entregar "Los subagentes en los agentes de hoy" al Lector E
+- [ ] `01-04-13` Entregar "Cuando el bucle falla" al Lector E
+- [ ] `01-04-14` Entregar "Tareas largas" al Lector E
+- [ ] `01-04-15` Entregar "Crea la guía de El Bestiario" al Lector E
+- [ ] `01-04-16` Entregar "Sin plan de pago: haz tú de orquestador" al Lector E
+- [ ] `01-04-17` Entregar "Repaso: Agentes desde el usuario" al Lector E
+
+### Lector A
+
+- [ ] `01-04-01` Entregar "Del chat al agente" al Lector A
+- [ ] `01-04-02` Entregar "El bucle interno: observar, razonar, actuar" al Lector A
+- [ ] `01-04-03` Entregar "El bucle externo: planificar, revisar, repetir" al Lector A
+- [ ] `01-04-04` Entregar "Autonomía y control" al Lector A
+- [ ] `01-04-05` Entregar "Agentes de navegador" al Lector A
+- [ ] `01-04-06` Entregar "Los agentes de navegador de hoy" al Lector A
+- [ ] `01-04-07` Entregar "Agentes de uso del ordenador" al Lector A
+- [ ] `01-04-08` Entregar "Los agentes de uso del ordenador de hoy" al Lector A
+- [ ] `01-04-09` Entregar "Agentes de código" al Lector A
+- [ ] `01-04-10` Entregar "Los agentes de código de hoy" al Lector A
+- [ ] `01-04-11` Entregar "Orquestación y subagentes" al Lector A
+- [ ] `01-04-12` Entregar "Los subagentes en los agentes de hoy" al Lector A
+- [ ] `01-04-13` Entregar "Cuando el bucle falla" al Lector A
+- [ ] `01-04-14` Entregar "Tareas largas" al Lector A
+- [ ] `01-04-15` Entregar "Crea la guía de El Bestiario" al Lector A
+- [ ] `01-04-16` Entregar "Sin plan de pago: haz tú de orquestador" al Lector A
+- [ ] `01-04-17` Entregar "Repaso: Agentes desde el usuario" al Lector A
+
+## Módulo 4: recoger los formularios de los lectores
+
+### Lector E
+
+- [ ] `01-04-01` Recoger el formulario del Lector E sobre "Del chat al agente" y pasarlo a `piloto.md`
+- [ ] `01-04-02` Recoger el formulario del Lector E sobre "El bucle interno: observar, razonar, actuar" y pasarlo a `piloto.md`
+- [ ] `01-04-03` Recoger el formulario del Lector E sobre "El bucle externo: planificar, revisar, repetir" y pasarlo a `piloto.md`
+- [ ] `01-04-04` Recoger el formulario del Lector E sobre "Autonomía y control" y pasarlo a `piloto.md`
+- [ ] `01-04-05` Recoger el formulario del Lector E sobre "Agentes de navegador" y pasarlo a `piloto.md`
+- [ ] `01-04-06` Recoger el formulario del Lector E sobre "Los agentes de navegador de hoy" y pasarlo a `piloto.md`
+- [ ] `01-04-07` Recoger el formulario del Lector E sobre "Agentes de uso del ordenador" y pasarlo a `piloto.md`
+- [ ] `01-04-08` Recoger el formulario del Lector E sobre "Los agentes de uso del ordenador de hoy" y pasarlo a `piloto.md`
+- [ ] `01-04-09` Recoger el formulario del Lector E sobre "Agentes de código" y pasarlo a `piloto.md`
+- [ ] `01-04-10` Recoger el formulario del Lector E sobre "Los agentes de código de hoy" y pasarlo a `piloto.md`
+- [ ] `01-04-11` Recoger el formulario del Lector E sobre "Orquestación y subagentes" y pasarlo a `piloto.md`
+- [ ] `01-04-12` Recoger el formulario del Lector E sobre "Los subagentes en los agentes de hoy" y pasarlo a `piloto.md`
+- [ ] `01-04-13` Recoger el formulario del Lector E sobre "Cuando el bucle falla" y pasarlo a `piloto.md`
+- [ ] `01-04-14` Recoger el formulario del Lector E sobre "Tareas largas" y pasarlo a `piloto.md`
+- [ ] `01-04-15` Recoger el formulario del Lector E sobre "Crea la guía de El Bestiario" y pasarlo a `piloto.md`
+- [ ] `01-04-16` Recoger el formulario del Lector E sobre "Sin plan de pago: haz tú de orquestador" y pasarlo a `piloto.md`
+- [ ] `01-04-17` Recoger el formulario del Lector E sobre "Repaso: Agentes desde el usuario" y pasarlo a `piloto.md`
+
+### Lector A
+
+- [ ] `01-04-01` Recoger el formulario del Lector A sobre "Del chat al agente" y pasarlo a `piloto.md`
+- [ ] `01-04-02` Recoger el formulario del Lector A sobre "El bucle interno: observar, razonar, actuar" y pasarlo a `piloto.md`
+- [ ] `01-04-03` Recoger el formulario del Lector A sobre "El bucle externo: planificar, revisar, repetir" y pasarlo a `piloto.md`
+- [ ] `01-04-04` Recoger el formulario del Lector A sobre "Autonomía y control" y pasarlo a `piloto.md`
+- [ ] `01-04-05` Recoger el formulario del Lector A sobre "Agentes de navegador" y pasarlo a `piloto.md`
+- [ ] `01-04-06` Recoger el formulario del Lector A sobre "Los agentes de navegador de hoy" y pasarlo a `piloto.md`
+- [ ] `01-04-07` Recoger el formulario del Lector A sobre "Agentes de uso del ordenador" y pasarlo a `piloto.md`
+- [ ] `01-04-08` Recoger el formulario del Lector A sobre "Los agentes de uso del ordenador de hoy" y pasarlo a `piloto.md`
+- [ ] `01-04-09` Recoger el formulario del Lector A sobre "Agentes de código" y pasarlo a `piloto.md`
+- [ ] `01-04-10` Recoger el formulario del Lector A sobre "Los agentes de código de hoy" y pasarlo a `piloto.md`
+- [ ] `01-04-11` Recoger el formulario del Lector A sobre "Orquestación y subagentes" y pasarlo a `piloto.md`
+- [ ] `01-04-12` Recoger el formulario del Lector A sobre "Los subagentes en los agentes de hoy" y pasarlo a `piloto.md`
+- [ ] `01-04-13` Recoger el formulario del Lector A sobre "Cuando el bucle falla" y pasarlo a `piloto.md`
+- [ ] `01-04-14` Recoger el formulario del Lector A sobre "Tareas largas" y pasarlo a `piloto.md`
+- [ ] `01-04-15` Recoger el formulario del Lector A sobre "Crea la guía de El Bestiario" y pasarlo a `piloto.md`
+- [ ] `01-04-16` Recoger el formulario del Lector A sobre "Sin plan de pago: haz tú de orquestador" y pasarlo a `piloto.md`
+- [ ] `01-04-17` Recoger el formulario del Lector A sobre "Repaso: Agentes desde el usuario" y pasarlo a `piloto.md`
+
+## Módulo 4: revisión del autor
+
+- [ ] `01-04-01` Revisar "Del chat al agente" y anotar tus comentarios
+- [ ] `01-04-02` Revisar "El bucle interno: observar, razonar, actuar" y anotar tus comentarios
+- [ ] `01-04-03` Revisar "El bucle externo: planificar, revisar, repetir" y anotar tus comentarios
+- [ ] `01-04-04` Revisar "Autonomía y control" y anotar tus comentarios
+- [ ] `01-04-05` Revisar "Agentes de navegador" y anotar tus comentarios
+- [ ] `01-04-06` Revisar "Los agentes de navegador de hoy" y anotar tus comentarios
+- [ ] `01-04-07` Revisar "Agentes de uso del ordenador" y anotar tus comentarios
+- [ ] `01-04-08` Revisar "Los agentes de uso del ordenador de hoy" y anotar tus comentarios
+- [ ] `01-04-09` Revisar "Agentes de código" y anotar tus comentarios
+- [ ] `01-04-10` Revisar "Los agentes de código de hoy" y anotar tus comentarios
+- [ ] `01-04-11` Revisar "Orquestación y subagentes" y anotar tus comentarios
+- [ ] `01-04-12` Revisar "Los subagentes en los agentes de hoy" y anotar tus comentarios
+- [ ] `01-04-13` Revisar "Cuando el bucle falla" y anotar tus comentarios
+- [ ] `01-04-14` Revisar "Tareas largas" y anotar tus comentarios
+- [ ] `01-04-15` Revisar "Crea la guía de El Bestiario" y anotar tus comentarios
+- [ ] `01-04-16` Revisar "Sin plan de pago: haz tú de orquestador" y anotar tus comentarios
+- [ ] `01-04-17` Revisar "Repaso: Agentes desde el usuario" y anotar tus comentarios
+- [ ] `01-04-06` Comprobar en tu navegador las etiquetas de la tabla de agentes de navegador, que se tomaron de la ayuda oficial en inglés
+- [ ] `01-04-15` Hacer la práctica con tu agente con subagentes y anotar en `piloto.md` el tiempo real y lo que no coincida con los pasos
+- [ ] `01-04-15` Revisar la plantilla de la guía del mundo, `proyectos/el-bestiario/guia/_plantilla.md`

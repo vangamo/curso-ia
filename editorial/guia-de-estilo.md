@@ -183,9 +183,11 @@ se confirma o se cambia en la revisión de ese módulo.
   que usa la imagen.
 - **Texto alternativo.** Toda imagen lleva un texto alternativo que describe lo que muestra y la idea
   que transmite, no solo su título.
-- **Formatos editables.** El `.excalidraw.svg` se muestra como imagen y Excalidraw lo vuelve a abrir
-  para editarlo, así que no hace falta guardar un fichero fuente aparte. No uses PNG para dibujos ni
-  diagramas.
+- **Formatos editables.** El `.excalidraw.svg` es la imagen que enlaza la lección. Excalidraw puede
+  volver a abrirlo para editarlo. No uses PNG para dibujos ni diagramas.
+- **Ficheros fuente de Excalidraw.** El fichero fuente `img/LL-slug.excalidraw` se queda en el
+  proyecto junto a su `.excalidraw.svg` y se sube al control de versiones. Es el fichero que se edita:
+  tras cada cambio, vuelve a exportar el `.excalidraw.svg` para que los dos sigan coincidiendo.
 
 ### Convenciones de los dibujos de Excalidraw
 

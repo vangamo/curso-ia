@@ -41,15 +41,15 @@ Las tareas marcadas con **(autor)** las hace el autor del curso; el resto las pr
 - [x] 5.6 Redactar `09-familias-de-modelos.md` (`estable`), con las categorías abiertos y cerrados, grandes y pequeños, de razonamiento y multimodales, sin nombres de modelos concretos; glosario y ficha; verificar que la ficha no registra fugas de volatilidad
 - [x] 5.7 Redactar `10-quien-es-quien-hoy.md` (`herramienta`, `volatil`, con fecha `revisado`), con los modelos y proveedores concretos; glosario y ficha; verificar el escenario "Concepto y herramienta en el panorama de modelos"
 - [x] 5.8 Redactar `11-impacto-en-el-trabajo.md`; glosario y ficha; verificar que no se solapa con el Módulo 6 ni con la Parte VII y anotar en la ficha los solapes detectados
-- [ ] 5.9 Redactar `12-impacto-en-la-sociedad.md`, de forma descriptiva y con enlaces al módulo o la parte donde se desarrolla cada fenómeno, sin adelantar su contenido; glosario y ficha; verificar el escenario "Límite del impacto en la sociedad"
+- [x] 5.9 Redactar `12-impacto-en-la-sociedad.md`, de forma descriptiva y con enlaces al módulo o la parte donde se desarrolla cada fenómeno, sin adelantar su contenido; glosario y ficha; verificar el escenario "Límite del impacto en la sociedad". Excepción: "Energía y recursos" queda sin enlace porque el tema no tiene módulo; anotado en "Para el siguiente change" por decisión del autor
 - [x] 5.10 Redactar `13-repaso.md` con `editorial/plantilla-repaso.md`, con al menos una pregunta por lección y las soluciones al final; verificar que cada lección 00 a 12 tiene al menos una pregunta
 
 ## 6. Dibujos de las lecciones 03 y 06
 
-- [ ] 6.1 Con el texto de la lección 03 cerrado, preparar el borrador en JSON importable de Excalidraw de `03-tipos-de-ia` según las fichas de las decisiones 7 y 8; verificar que se importa en Excalidraw y que las fechas coinciden con la lección 02
-- [ ] 6.2 Con el texto de la lección 06 cerrado, preparar el borrador en JSON importable de `06-ventana-de-contexto`; verificar que se importa en Excalidraw y que la premisa coincide con la segunda ronda de la lección 01
-- [ ] 6.3 **(autor)** Dibujar o pulir ambos dibujos y exportarlos con fondo transparente y la escena incluida a `curso/01-usar-la-ia/01-que-es-la-ia-hoy/img/`; verificar que cada `.excalidraw.svg` se reabre en Excalidraw y se lee en fondo claro y oscuro
-- [ ] 6.4 Insertar las imágenes en las lecciones 03 y 06 con su texto alternativo y anotar en `piloto.md` la experiencia de producirlas; verificar que las rutas de imagen resuelven y que el texto alternativo coincide con el del diseño o con su versión revisada
+- [x] 6.1 Con el texto de la lección 03 cerrado, preparar el borrador en JSON importable de Excalidraw de `03-tipos-de-ia` según las fichas de las decisiones 7 y 8; verificar que se importa en Excalidraw y que las fechas coinciden con la lección 02. No hizo falta: el autor dibujó la lección 03 directamente en Excalidraw a partir de la ficha del diseño
+- [x] 6.2 Con el texto de la lección 06 cerrado, preparar el borrador en JSON importable de `06-ventana-de-contexto`; verificar que se importa en Excalidraw y que la premisa coincide con la segunda ronda de la lección 01. No hizo falta: el autor dibujó la lección 06 directamente en Excalidraw a partir de la ficha del diseño
+- [x] 6.3 **(autor)** Dibujar o pulir ambos dibujos y exportarlos con fondo transparente y la escena incluida a `curso/01-usar-la-ia/01-que-es-la-ia-hoy/img/`; verificar que cada `.excalidraw.svg` se reabre en Excalidraw y se lee en fondo claro y oscuro
+- [x] 6.4 Insertar las imágenes en las lecciones 03 y 06 con su texto alternativo y anotar en `piloto.md` la experiencia de producirlas; verificar que las rutas de imagen resuelven y que el texto alternativo coincide con el del diseño o con su versión revisada
 
 ## 7. Índice del módulo y glosario
 

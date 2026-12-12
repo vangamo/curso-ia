@@ -361,6 +361,8 @@ Lección añadida en la revisión temprana (decisión 11 del diseño).
 | Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
 | Dificultades de los lectores | Pendiente |
 
+**Excepción.** El apartado "Energía y recursos" no enlaza a ningún módulo, porque el tema no está en el temario. El autor decidió dejarlo sin enlace y anotarlo en "Para el siguiente change".
+
 ### 13. Repaso: Qué es la IA hoy
 
 | Métrica | Valor |
@@ -500,10 +502,29 @@ tiene al menos una pregunta por lección. -->
 
 <!-- Experiencia de producir y publicar los dibujos de las lecciones 03 y 06, y decisión final. -->
 
+**Experiencia de producción** (anotada al terminar los dibujos, antes de la decisión final):
+
+| Dibujo | Tiempo | Observaciones |
+| --- | --- | --- |
+| `03-tipos-de-ia.excalidraw.svg` | 16 minutos | El autor lo dibujó directamente a partir de la ficha del diseño, sin el borrador en JSON. Colores según las convenciones. No incluye las fechas de popularización, que sí están en la tabla de la lección |
+| `06-ventana-de-contexto.excalidraw.svg` | 30 minutos | Dibujado también sin borrador. Se exportó primero con fondo blanco y se corrigió tras la revisión: el fondo transparente es fácil de olvidar al exportar |
+
+- El autor se siente **muy cómodo trabajando con Excalidraw**. Lo ha usado desde VS Code, con la extensión de Excalidraw.
+- El borrador en JSON que preveía el diseño no hizo falta: con la ficha del dibujo bastó.
+- Aspectos que el autor revisará en la página publicada antes de cambiarlos: textos sin forma con relleno (la guía pide texto dentro de formas rellenas para el modo oscuro), la premisa larga en Excalifont en lugar de una tipografía más legible y el rótulo "ventana: N tokens" sin cifras.
+- Junto a cada `.excalidraw.svg` hay un `.excalidraw` con la misma escena. El autor decidió conservar los ficheros fuente en el proyecto y en el control de versiones, al contrario de lo que suponía el diseño. Queda anotado en la guía de estilo.
+
 ## Para el siguiente change
 
 <!-- Estimaciones para los Módulos 2 a 6, solapes encontrados y temas aplazados. El change del
 Módulo 2 parte de esta sección. -->
+
+- **Consumo de energía sin módulo en el temario.** La lección 12 describe el consumo de energía y
+  agua de la IA, pero ningún módulo del curso lo desarrolla, así que esa parte queda sin enlace,
+  aunque el escenario "Límite del impacto en la sociedad" pide enlazar cada fenómeno. El autor
+  decidió dejarlo así y proponer, en un change posterior, añadir la sostenibilidad al temario de un
+  módulo de la Parte VII, por ejemplo rendimiento y coste o ética aplicada y cumplimiento. Cuando
+  exista, hay que enlazarlo desde la lección 12.
 
 - **Solape con el Módulo 2.** La lección 00 presenta los *chatbots* y menciona por encima proyectos,
   espacios de edición, memoria, voz y tareas programadas. El Módulo 2 debe desarrollar esas funciones

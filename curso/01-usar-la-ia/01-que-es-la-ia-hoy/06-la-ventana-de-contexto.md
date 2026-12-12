@@ -50,7 +50,7 @@ dispone el modelo, además de lo que aprendió en su entrenamiento.
 ### La ventana tiene un tamaño fijo
 
 El contexto no puede crecer sin límite. Cada modelo tiene un tamaño máximo de texto que puede leer
-de una vez, medido en *tokens*: su **ventana de contexto** (*context window*). Imagínala como un
+de una vez, medido en *tokens*: su **[ventana de contexto](../../glosario.md#v)** (*context window*). Imagínala como un
 marco fijo por el que el modelo mira la conversación.
 
 ![Tres pasos de una conversación sobre El Bestiario. Una ventana fija muestra los mensajes que el modelo puede leer. Al crecer la conversación, el mensaje más antiguo, la premisa del mundo, queda fuera de la ventana y el modelo deja de verla.](img/06-ventana-de-contexto.excalidraw.svg)

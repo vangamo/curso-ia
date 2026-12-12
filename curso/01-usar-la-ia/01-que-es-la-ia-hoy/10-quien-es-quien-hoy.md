@@ -6,7 +6,7 @@ modulo: 01
 nivel: basico
 tipo: herramienta
 esencial: pendiente
-prerrequisitos: [01-01-09]
+prerrequisitos: [01-01-05, 01-01-09]
 volatilidad: volatil
 revisado: 2026-12
 ---
@@ -85,8 +85,9 @@ Cada modelo se puede usar de varias formas, que irás conociendo a lo largo del 
 
 ### Cómo saber cuál es la versión actual
 
-- **La web de cada empresa** publica sus modelos vigentes, sus precios y su fecha de corte. Busca su
-  página de "modelos" o de documentación para programadores.
+- **La web de cada empresa** publica sus modelos vigentes, sus precios y su fecha de corte, la fecha
+  hasta la que llegan los datos con los que se entrenó cada modelo. Busca su página de "modelos" o de
+  documentación para programadores.
 - **Comparativas independientes**, como [Artificial Analysis](https://artificialanalysis.ai/), que
   mide la calidad, la velocidad y el precio de los modelos, o [LMArena](https://lmarena.ai/), donde
   los usuarios votan cuál de dos respuestas anónimas prefieren.

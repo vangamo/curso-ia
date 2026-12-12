@@ -21,7 +21,7 @@ revisado: 2026-12
 
 ## La idea clave
 
-Un chatbot de IA es un programa con el que conversas escribiendo, como en una aplicación de
+Un [chatbot](../../glosario.md#c) de IA es un programa con el que conversas escribiendo, como en una aplicación de
 mensajería, y que te responde con textos, tablas, código o imágenes. Para empezar solo necesitas un
 navegador y una cuenta gratuita.
 
@@ -39,8 +39,8 @@ cada pocos meses. Está revisada en la fecha que indica su ficha, y en la lecci�
 
 Un chatbot es un programa con el que mantienes una conversación. Los primeros, de hace décadas,
 seguían reglas escritas a mano y solo entendían frases muy concretas. Los actuales funcionan con un
-modelo de lenguaje entrenado con enormes cantidades de texto, y por eso entienden peticiones
-escritas con tus propias palabras y responden de forma muy natural. Cómo funciona ese modelo por
+[modelo de lenguaje](../../glosario.md#m) entrenado con enormes cantidades de texto, y por eso entienden peticiones
+escritas con tus propias palabras y responden de forma muy natural. Cómo funciona ese [modelo](../../glosario.md#m) por
 dentro es justo lo que verás en este módulo.
 
 Desde fuera, todos funcionan de forma parecida:
@@ -49,7 +49,7 @@ Desde fuera, todos funcionan de forma parecida:
 - **La conversación tiene memoria a corto plazo.** Dentro de una misma conversación, el chatbot
   tiene en cuenta lo que habéis hablado antes, así que puedes pedirle "hazlo más corto" sin repetir
   todo.
-- **Una conversación nueva empieza de cero.** Salvo que actives funciones de memoria, el chatbot no
+- **Una conversación nueva empieza de cero.** Salvo que actives funciones de [memoria](../../glosario.md#m), el chatbot no
   recuerda lo que hablaste en otras conversaciones.
 - **Puede buscar en internet.** Muchos chatbots consultan la web antes de responder cuando la
   pregunta lo necesita, y te muestran los enlaces que han usado.

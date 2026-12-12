@@ -38,10 +38,10 @@ En 1950, el matemático Alan Turing se preguntó si una máquina podría pensar 
 conocida hoy como la [prueba de Turing](https://es.wikipedia.org/wiki/Prueba_de_Turing): si en una
 conversación por escrito no distingues a la máquina de una persona, la máquina se comporta de forma
 inteligente. En 1956, un grupo de investigadores se reunió en la Universidad de Dartmouth, en
-Estados Unidos, y bautizó el campo como **inteligencia artificial**.
+Estados Unidos, y bautizó el campo como **[inteligencia artificial](../../glosario.md#i)**.
 
 La idea dominante de esa época era que el pensamiento consiste en manipular símbolos siguiendo
-reglas, como en la lógica o en las matemáticas. Por eso a este enfoque se le llama **IA simbólica**.
+reglas, como en la lógica o en las matemáticas. Por eso a este enfoque se le llama **[IA simbólica](../../glosario.md#i)**.
 Una persona experta escribía las reglas y la máquina las aplicaba sin cansarse:
 
 - "Si el paciente tiene fiebre y una infección bacteriana, recomienda este antibiótico."
@@ -53,7 +53,7 @@ palabras clave en tus frases y te las devolvía en forma de pregunta. Si escrib�
 mi madre", respondía algo como "¿por qué dices que estás triste por tu madre?". No entendía nada,
 pero mucha gente sintió que la escuchaba.
 
-En los años 70 y 80, este enfoque dio lugar a los **sistemas expertos**, programas con cientos o
+En los años 70 y 80, este enfoque dio lugar a los **[sistemas expertos](../../glosario.md#s)**, programas con cientos o
 miles de reglas que ayudaban a diagnosticar enfermedades o a configurar equipos informáticos. Si has
 jugado a [Akinator](https://es.wikipedia.org/wiki/Akinator), el genio que adivina en qué personaje
 estás pensando, has visto algo parecido: hace preguntas y va descartando opciones según tus
@@ -73,12 +73,12 @@ las anteriores.
 
 Las promesas iniciales fueron muy ambiciosas y los resultados no llegaron al ritmo esperado. La
 financiación se redujo en dos ocasiones, a mediados de los 70 y a finales de los 80. A esos periodos
-de desencanto se les llama **inviernos de la IA**.
+de desencanto se les llama **[inviernos de la IA](../../glosario.md#i)**.
 
 ### Segunda etapa: aprender de los datos (años 90)
 
 La alternativa era darle la vuelta al problema: en lugar de escribir las reglas, darle a la máquina
-muchos ejemplos y dejar que encuentre los patrones por su cuenta. Es el **aprendizaje automático**
+muchos ejemplos y dejar que encuentre los patrones por su cuenta. Es el **[aprendizaje automático](../../glosario.md#a)**
 (_machine learning_).
 
 Piensa en un filtro de correo no deseado. Con reglas, alguien tendría que escribir "si el mensaje
@@ -92,7 +92,7 @@ enfoque, que se popularizó en filtros de correo, sistemas de recomendación y d
 
 ### Tercera etapa: el aprendizaje profundo (2012)
 
-Una de las técnicas de aprendizaje automático, las **redes neuronales**, existía desde los años 50.
+Una de las técnicas de aprendizaje automático, las **[redes neuronales](../../glosario.md#r)**, existía desde los años 50.
 Se inspira de forma muy libre en el cerebro: muchas unidades sencillas conectadas en capas, que
 ajustan sus conexiones a medida que ven ejemplos. Durante décadas fueron poco prácticas, porque
 necesitaban más datos y más cálculo de los que había.
@@ -100,7 +100,7 @@ necesitaban más datos y más cálculo de los que había.
 En 2012, [AlexNet](https://es.wikipedia.org/wiki/AlexNet), una red neuronal de muchas capas creada
 por Alex Krizhevsky, Ilya Sutskever y Geoffrey Hinton en la Universidad de Toronto, ganó con gran
 ventaja ImageNet, un concurso de reconocimiento de imágenes. Se entrenó con más de un millón de fotos
-y con procesadores gráficos, los mismos chips que se usaban para los videojuegos. Fue el inicio de la popularidad del **aprendizaje profundo** (_deep
+y con procesadores gráficos, los mismos chips que se usaban para los videojuegos. Fue el inicio de la popularidad del **[aprendizaje profundo](../../glosario.md#a)** (_deep
 learning_), llamado así por el número de capas de sus redes. En pocos años mejoró de forma enorme el
 reconocimiento de caras, la transcripción de voz y la traducción automática.
 
@@ -108,12 +108,12 @@ reconocimiento de caras, la transcripción de voz y la traducción automática.
 
 Hasta entonces, la mayoría de los sistemas reconocían o clasificaban: decían qué había en una foto o
 si un correo era _spam_. En 2017, un equipo de investigadores presentó una nueva arquitectura de red
-neuronal, el _Transformer_, muy eficaz para trabajar con texto. Sobre ella se construyeron modelos
+neuronal, el _[Transformer](../../glosario.md#t)_, muy eficaz para trabajar con texto. Sobre ella se construyeron modelos
 entrenados con enormes cantidades de texto, capaces de escribir textos nuevos.
 
 A finales de 2022, el lanzamiento de ChatGPT puso estos modelos al alcance de cualquiera, y ese
 mismo año se popularizaron también los generadores de imágenes a partir de una descripción. Es la
-**IA generativa**: sistemas que crean contenido nuevo, como texto, imágenes, música o código, en
+**[IA generativa](../../glosario.md#i)**: sistemas que crean contenido nuevo, como texto, imágenes, música o código, en
 lugar de limitarse a clasificar el que ya existe.
 
 ### La línea temporal

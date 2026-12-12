@@ -23,7 +23,7 @@ revisado: 2026-12
 ## La idea clave
 
 Los tipos de IA no son alternativas, sino círculos que encajan unos dentro de otros: cada uno es un
-caso más concreto del anterior. Un chatbot es un LLM, que es un tipo de IA generativa, que se
+caso más concreto del anterior. Un chatbot es un [LLM](../../glosario.md#l), que es un tipo de IA generativa, que se
 construye con aprendizaje profundo, que es una forma de aprendizaje automático, que es una forma de
 inteligencia artificial.
 
@@ -79,10 +79,10 @@ aprendizaje profundo, así que el dibujo te sirve como mapa general.
 
 Además de por cómo funciona, la IA se clasifica a veces por lo amplia que es:
 
-- **IA específica** (*narrow AI*): hace bien una tarea o una familia de tareas concreta, como
+- **[IA específica](../../glosario.md#i)** (*narrow AI*): hace bien una tarea o una familia de tareas concreta, como
   reconocer caras o traducir. Toda la IA que existe hoy es de este tipo, aunque los LLM abarcan
   tantas tareas de lenguaje que a veces lo parezca menos.
-- **IA general** (*artificial general intelligence*, AGI): una IA que igualaría a una persona en
+- **[IA general](../../glosario.md#i)** (*artificial general intelligence*, AGI): una IA que igualaría a una persona en
   cualquier tarea intelectual. Hoy es un objetivo y un tema de debate, no una realidad, y no hay
   acuerdo sobre cuándo se alcanzaría ni sobre cómo saber que se ha alcanzado.
 

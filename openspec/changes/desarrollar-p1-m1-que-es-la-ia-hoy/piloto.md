@@ -300,7 +300,7 @@ Lección añadida en la revisión temprana (decisión 11 del diseño).
 | ¿Un solo concepto? | Sí: los ejes con los que se clasifican los modelos |
 | Secciones forzadas | Ninguna. "Cuándo sí / cuándo no" encaja de forma natural |
 | Ejemplos que cupieron | Los tres (tareas del bestiario por familia, hospital con modelo abierto, el modelo grande para clasificar correos) |
-| Dudas de metadatos | Ninguna |
+| Dudas de metadatos | `prerrequisitos`: en la revisión del conjunto (tarea 7.3) se vio que usaba *tokens* sin explicarlos. Se ha añadido una glosa breve en lugar de incluir la 05 |
 | Fugas de volatilidad | Ninguna: no nombra ningún modelo ni empresa |
 | ¿Pedía movimiento o interacción? | No |
 | Términos nuevos del glosario | 5 (parámetro, modelo abierto, modelo cerrado, modelo de razonamiento, modelo multimodal) |
@@ -317,7 +317,7 @@ Lección añadida en la revisión temprana (decisión 11 del diseño).
 | ¿Un solo concepto? | Sí: el panorama de proveedores |
 | Secciones forzadas | Ninguna |
 | Ejemplos que cupieron | Los tres (generar fichas: chatbot o modelo abierto, consultora con datos en Europa, perseguir la comparativa de la semana) |
-| Dudas de metadatos | Ninguna |
+| Dudas de metadatos | `prerrequisitos`: en la revisión del conjunto (tarea 7.3) se añadió la 05, porque compara precios por *token*. La fecha de corte, que explica la 08, se glosa de pasada para no depender de ella |
 | Fugas de volatilidad | No aplica: es `volatil` a propósito. Comprobado en diciembre de 2026: Meta sustituyó Llama por Muse y Le Chat se llama Vibe. Para que dure más, nombra familias de modelos y no números de versión, y enseña dónde consultar la versión actual |
 | ¿Pedía movimiento o interacción? | No |
 | Términos nuevos del glosario | 0 |
@@ -353,7 +353,7 @@ Lección añadida en la revisión temprana (decisión 11 del diseño).
 | ¿Un solo concepto? | Sí: un mapa descriptivo de efectos sociales, con un enlace por tema |
 | Secciones forzadas | Ninguna. Se ha omitido "Cuándo sí / cuándo no" |
 | Ejemplos que cupieron | Los tres (*El Bestiario* como respuesta a la propiedad intelectual, el ayuntamiento con chatbot, lo que la IA amplifica frente a lo que crea) |
-| Dudas de metadatos | Ninguna |
+| Dudas de metadatos | `prerrequisitos`: en la revisión del conjunto (tarea 7.3) se añadió la 09, porque usa los modelos abiertos y pequeños sin volver a explicarlos |
 | Fugas de volatilidad | Leve: el Reglamento europeo de IA se aplica de forma progresiva; si cambia el calendario, la lección no da fechas concretas salvo 2024 |
 | ¿Pedía movimiento o interacción? | No |
 | Términos nuevos del glosario | 2 (*deepfake*, sesgo) |
@@ -497,6 +497,14 @@ tiene al menos una pregunta por lección. -->
 <!-- Comparación de la estimación de 200 palabras por minuto con el tiempo medido por los lectores. -->
 
 ### Reglas activadas y decisiones
+
+- **Enlaces al glosario** (tarea 7.2). Ninguna norma pedía enlazar el glosario desde las lecciones.
+  El autor decidió enlazar la primera aparición de cada término en el módulo, en orden de lectura, y
+  añadir al `README.md` del módulo una sección "Términos clave" con una lista breve. Se enlazan los 31
+  términos, cada uno a la sección de su letra, porque el glosario no tiene anclas por término. La
+  primera aparición se ha buscado en el cuerpo de las lecciones, sin contar los títulos ni "Qué vas a
+  aprender", y con el sentido del glosario: "herramienta" se enlaza en la 05 y no en la 00, donde
+  significa el tipo de lección. Queda anotado en la guía de estilo.
 
 ### Formato definitivo de los diagramas
 

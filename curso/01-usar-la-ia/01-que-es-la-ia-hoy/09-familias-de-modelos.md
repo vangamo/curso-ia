@@ -39,12 +39,12 @@ nombres concretos de hoy están en la lección siguiente, [Quién es quién hoy]
 ### Abiertos y cerrados
 
 Un modelo es, en esencia, un fichero enorme con millones o miles de millones de números: los
-**parámetros** que el modelo ajustó durante el entrenamiento.
+**[parámetros](../../glosario.md#p)** que el modelo ajustó durante el entrenamiento.
 
-- **Modelos cerrados.** La empresa no publica los parámetros. Solo puedes usar el modelo a través de
+- **[Modelos cerrados](../../glosario.md#m).** La empresa no publica los parámetros. Solo puedes usar el modelo a través de
   sus servicios: su chatbot o su servicio para programadores. Suelen ser los más potentes del
   momento.
-- **Modelos abiertos** (*open weights*). La empresa publica los parámetros, y cualquiera puede
+- **[Modelos abiertos](../../glosario.md#m)** (*open weights*). La empresa publica los parámetros, y cualquiera puede
   descargarlos y ejecutar el modelo en sus propios ordenadores, sin enviar datos a nadie. Algunos
   permiten además su uso comercial y su modificación, según su licencia.
 
@@ -66,10 +66,11 @@ calidad, velocidad y coste.
 
 ### De razonamiento
 
-Los **modelos de razonamiento** se entrenan para "pensar antes de responder": antes de dar la
+Los **[modelos de razonamiento](../../glosario.md#m)** se entrenan para "pensar antes de responder": antes de dar la
 respuesta, escriben un razonamiento intermedio paso a paso, que a veces puedes ver y a veces no.
 Rinden mejor en problemas de matemáticas, lógica, programación o planificación, en los que conviene
-ir por partes. A cambio, tardan más y consumen más *tokens*, así que son más caros. Para una
+ir por partes. A cambio, tardan más y consumen más *tokens*, los trozos de texto con los que trabaja el modelo,
+así que son más caros. Para una
 pregunta sencilla no aportan nada.
 
 Muchos chatbots te dejan elegir entre un modo rápido y un modo de razonamiento, o lo deciden ellos
@@ -77,7 +78,7 @@ según la pregunta.
 
 ### Multimodales
 
-Un modelo **multimodal** trabaja con más de un tipo de contenido. Hay que mirar dos cosas por
+Un modelo **[multimodal](../../glosario.md#m)** trabaja con más de un tipo de contenido. Hay que mirar dos cosas por
 separado:
 
 - **Qué entiende:** texto, imágenes, documentos, audio o vídeo. Por ejemplo, describir una foto o

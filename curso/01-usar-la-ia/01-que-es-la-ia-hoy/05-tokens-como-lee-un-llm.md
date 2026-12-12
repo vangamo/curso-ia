@@ -21,7 +21,7 @@ revisado: 2026-12
 
 ## La idea clave
 
-Un LLM no lee letras ni palabras completas: lee *tokens*, trozos de texto que pueden ser una palabra
+Un LLM no lee letras ni palabras completas: lee *[tokens](../../glosario.md#t)*, trozos de texto que pueden ser una palabra
 entera, parte de una palabra o un signo. Todo lo que el modelo lee y escribe, y todo lo que cuesta o
 limita su uso, se cuenta en *tokens*.
 
@@ -33,7 +33,7 @@ interpretar los límites de los chatbots, sus precios y algunos de sus fallos.
 
 ### Por qué no palabras
 
-Un modelo necesita una lista cerrada de piezas con las que trabajar: su **vocabulario**. Si esas
+Un modelo necesita una lista cerrada de piezas con las que trabajar: su **[vocabulario](../../glosario.md#v)**. Si esas
 piezas fueran palabras completas, la lista tendría que incluir todas las palabras de todos los
 idiomas, con todas sus formas ("petrifica", "petrificaba", "petrificarían"...), además de nombres
 propios, erratas y palabras inventadas. Sería inmensa y, aun así, siempre faltaría alguna.
@@ -80,7 +80,7 @@ módulo de rendimiento y coste.
 **Algunos fallos se explican por los *tokens*.** Si preguntas a un modelo cuántas letras "r" tiene
 una palabra, puede equivocarse: no ve las letras, sino *tokens* que agrupan varias letras. Es como si
 tuvieras que contar las letras de una palabra que solo has oído, nunca leído. Los chatbots actuales
-fallan menos en estas tareas, porque se entrenan para ellas o usan herramientas, pero la causa de
+fallan menos en estas tareas, porque se entrenan para ellas o usan [herramientas](../../glosario.md#h), pero la causa de
 fondo sigue ahí.
 
 ## Ejemplos

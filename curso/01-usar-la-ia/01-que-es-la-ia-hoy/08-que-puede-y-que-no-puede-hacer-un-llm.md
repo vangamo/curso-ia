@@ -55,7 +55,7 @@ Los límites salen directamente de cómo funciona:
 | Límite | Por qué | Lección |
 | --- | --- | --- |
 | Datos exactos sin fuentes | Produce lo plausible, no lo comprobado | [Alucinaciones](07-alucinaciones.md) |
-| Hechos recientes | Solo sabe lo que había en sus datos de entrenamiento, hasta una **fecha de corte** | [Predecir la siguiente palabra](04-predecir-la-siguiente-palabra.md) |
+| Hechos recientes | Solo sabe lo que había en sus datos de entrenamiento, hasta una **[fecha de corte](../../glosario.md#f)** | [Predecir la siguiente palabra](04-predecir-la-siguiente-palabra.md) |
 | Información privada | Tus documentos o los de tu empresa no estaban en su entrenamiento | [La ventana de contexto](06-la-ventana-de-contexto.md) |
 | Recordar entre conversaciones | Cada conversación empieza con el contexto vacío | [La ventana de contexto](06-la-ventana-de-contexto.md) |
 | Contar letras o hacer cálculos largos exactos | Ve *tokens*, no letras, y predice dígitos en lugar de calcular | [Tokens](05-tokens-como-lee-un-llm.md) |

@@ -48,7 +48,7 @@ ampliarlo o a crear tu propio mundo.
 El experimento es sencillo: haces la **misma pregunta** sobre una criatura del bestiario, **el
 basilisco**, a **varios chatbots** en **dos rondas**.
 
-- **Ronda 1, sin contexto.** Preguntas por el basilisco de _El Bestiario_ sin explicar qué es el
+- **Ronda 1, sin [contexto](../../glosario.md#c).** Preguntas por el basilisco de _El Bestiario_ sin explicar qué es el
   bestiario. Ningún chatbot lo conoce, porque es un mundo creado para este curso.
 - **Ronda 2, con contexto.** Abres una conversación nueva, pegas primero la descripción del mundo y
   después haces la misma pregunta.

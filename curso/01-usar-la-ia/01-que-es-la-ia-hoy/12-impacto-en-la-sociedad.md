@@ -6,7 +6,7 @@ modulo: 01
 nivel: basico
 tipo: teoria
 esencial: pendiente
-prerrequisitos: []
+prerrequisitos: [01-01-09]
 volatilidad: estable
 revisado: 2026-12
 ---
@@ -37,7 +37,7 @@ habla. Para cada uno, tienes el enlace al lugar del curso donde lo trabajarás.
 La IA generativa permite crear textos, imágenes, voces y vídeos realistas en segundos. Eso facilita
 la creación de contenido falso convincente: noticias inventadas, fotos de hechos que nunca
 ocurrieron o vídeos en los que una persona real dice algo que nunca dijo, los llamados
-***deepfakes***. También se usa en fraudes, como llamadas con la voz clonada de un familiar que pide
+***[deepfakes](../../glosario.md#d)***. También se usa en fraudes, como llamadas con la voz clonada de un familiar que pide
 dinero con urgencia.
 
 Como respuesta, algunas empresas marcan el contenido generado con marcas de agua invisibles o con
@@ -54,7 +54,7 @@ sido generado o manipulado con IA.
 Un modelo aprende de textos e imágenes escritos y creados por personas, con los prejuicios que esos
 datos contengan. Por eso puede reproducirlos: asociar profesiones a un género, describir peor a
 ciertos grupos o funcionar peor en unas lenguas que en otras. Cuando la IA se usa para decisiones
-sobre personas, como seleccionar candidatos o conceder un crédito, un sesgo deja de ser una anécdota
+sobre personas, como seleccionar candidatos o conceder un crédito, un [sesgo](../../glosario.md#s) deja de ser una anécdota
 y puede ser una discriminación.
 
 - [Módulo 6 de esta parte](../06-uso-responsable/README.md): cómo reconocer sesgos visibles.

@@ -53,9 +53,9 @@ Las tareas marcadas con **(autor)** las hace el autor del curso; el resto las pr
 
 ## 7. Índice del módulo y glosario
 
-- [ ] 7.1 Actualizar `curso/01-usar-la-ia/01-que-es-la-ia-hoy/README.md` con la lista ordenada de las 14 lecciones enlazadas, de la 00 a la 13; verificar que coincide con el escenario "Lecciones del módulo" y que ningún enlace está roto
-- [ ] 7.2 Revisar `curso/glosario.md`: orden alfabético, término en inglés y definición en todas las entradas, y enlaces desde las lecciones; verificar que el recuento de términos coincide con la suma de las fichas
-- [ ] 7.3 Revisar los `prerrequisitos` de las 14 lecciones como conjunto; verificar que todos usan identificadores `01-01-LL` existentes, que no hay ciclos y que ninguno es solo la lección anterior sin dependencia conceptual
+- [x] 7.1 Actualizar `curso/01-usar-la-ia/01-que-es-la-ia-hoy/README.md` con la lista ordenada de las 14 lecciones enlazadas, de la 00 a la 13; verificar que coincide con el escenario "Lecciones del módulo" y que ningún enlace está roto
+- [x] 7.2 Revisar `curso/glosario.md`: orden alfabético, término en inglés y definición en todas las entradas, y enlaces desde las lecciones; verificar que el recuento de términos coincide con la suma de las fichas
+- [x] 7.3 Revisar los `prerrequisitos` de las 14 lecciones como conjunto; verificar que todos usan identificadores `01-01-LL` existentes, que no hay ciclos y que ninguno es solo la lección anterior sin dependencia conceptual
 
 ## 8. Revisión final del piloto
 

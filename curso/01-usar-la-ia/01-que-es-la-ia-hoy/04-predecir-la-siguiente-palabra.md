@@ -70,7 +70,7 @@ alta.
 
 ### De dónde salen las probabilidades
 
-Las probabilidades no las escribe nadie a mano. El modelo las aprende durante el **entrenamiento**:
+Las probabilidades no las escribe nadie a mano. El modelo las aprende durante el **[entrenamiento](../../glosario.md#e)**:
 se le muestran cantidades gigantescas de texto, como libros, artículos y páginas web, y se ajusta una
 y otra vez para predecir mejor la siguiente palabra de esos textos.
 
@@ -132,7 +132,7 @@ modelos aciertan casi siempre, porque han visto esas fórmulas millones de veces
 Pide a un chatbot que complete "El autor del compendio _El Bestiario_ de Confluencia es...". No hay
 ningún autor: el canon no lo dice. Pero detrás de "El autor de... es" lo más probable es un nombre
 propio, así que el modelo puede escribir uno con toda naturalidad. La predicción funciona igual
-cuando el dato existe y cuando no existe. Esto tiene nombre, alucinación, y lo verás en su propia
+cuando el dato existe y cuando no existe. Esto tiene nombre, [alucinación](../../glosario.md#a), y lo verás en su propia
 lección.
 
 ## Pruébalo

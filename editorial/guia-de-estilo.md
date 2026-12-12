@@ -16,7 +16,7 @@ Recursos relacionados:
 - [ ] Trata al alumno de tú, en castellano de España.
 - [ ] Explica el porqué antes que el cómo.
 - [ ] Los términos ingleses van en cursiva y explicados la primera vez.
-- [ ] Los términos nuevos están en el glosario.
+- [ ] Los términos nuevos están en el glosario, y su primera aparición en el módulo lo enlaza.
 - [ ] Las fórmulas van precedidas de la intuición y seguidas de su lectura en palabras.
 - [ ] El código usa identificadores en inglés y comentarios en castellano, y el programa completo está en `codigo/`.
 - [ ] Si se ilustra un servicio comercial, se mencionan al menos dos alternativas.
@@ -66,6 +66,14 @@ Las siglas (RAG, LLM, MCP) no van en cursiva.
 Cada término técnico se define una sola vez, de forma coherente, en el
 [glosario](../curso/glosario.md). Si tu lección introduce un término que no está, añádelo en la
 misma revisión. Si ya está, usa la misma definición y no la contradigas.
+
+- **Enlaces desde las lecciones.** Enlaza al glosario la primera aparición de cada término en el
+  módulo, en orden de lectura, y no las siguientes. El enlace apunta a la sección de su letra, por
+  ejemplo `../../glosario.md#t` para *token*. Si el término va en negrita o en cursiva, el énfasis
+  queda fuera del enlace: `**[ventana de contexto](../../glosario.md#v)**`.
+- **Términos clave del módulo.** El `README.md` de cada módulo tiene una sección "Términos clave"
+  con una lista breve, no completa, de los términos más importantes del módulo, enlazados al
+  glosario.
 
 ## Intuición antes que fórmula
 

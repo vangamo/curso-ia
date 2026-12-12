@@ -39,6 +39,7 @@ El módulo SHALL cubrir una historia breve de la IA (de los sistemas simbólicos
 #### Scenario: Límite del impacto en la sociedad
 - **WHEN** la lección "Impacto en la sociedad" trata un fenómeno social
 - **THEN** lo describe sin profundizar en implicaciones filosóficas ni sociológicas y enlaza al módulo o la parte del curso donde se desarrolla, sin adelantar su contenido
+
 ### Requirement: Módulo Chatbots y asistentes
 El módulo SHALL cubrir el uso avanzado de asistentes conversacionales de varios proveedores: proyectos o espacios de trabajo, instrucciones personalizadas, memoria, búsqueda web, análisis de archivos, investigación profunda, interacción por voz e imagen y generación de imágenes.
 

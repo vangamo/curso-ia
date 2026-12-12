@@ -113,10 +113,12 @@ versión. Para empezar, cualquiera de ellos te sirve.
 | Respuesta con fuentes              | "Busca en internet qué dice la normativa sobre..." y te enlaza las páginas consultadas |
 
 Además, muchos chatbots ofrecen funciones que irás descubriendo a lo largo del curso: **proyectos**,
-para agrupar conversaciones y documentos de un mismo tema; espacios para editar un documento o un
+para agrupar conversaciones y documentos de un mismo tema;
+[espacios para editar](../02-chatbots-y-asistentes/13-espacios-de-edicion.md) un documento o un
 programa junto a la conversación, que cada producto llama de una forma (por ejemplo, artefactos o
-lienzos); **memoria** entre conversaciones; **voz**; y **tareas programadas**, que el chatbot ejecuta
-solo a una hora fijada. Las verás con calma en el
+lienzos); **memoria** entre conversaciones; **voz**; y
+**[tareas programadas](../02-chatbots-y-asistentes/19-tareas-programadas.md)**, que el chatbot
+ejecuta solo a una hora fijada. Las verás con calma en el
 [Módulo 2](../02-chatbots-y-asistentes/README.md).
 
 ## Ejemplos

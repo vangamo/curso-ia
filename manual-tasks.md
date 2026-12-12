@@ -1,0 +1,217 @@
+# Tareas manuales del autor
+
+Tareas que tiene que hacer el autor del curso, no Claude. Cada tarea indica el identificador
+`PARTE-MÓDULO-LECCIÓN` al que pertenece. Marca la casilla al terminarla. Cuando pases un formulario,
+cópialo en el `piloto.md` del change activo con el formato "Formulario del lector".
+
+Change activo: `openspec/changes/desarrollar-p1-m2-chatbots-y-asistentes/` (su `piloto.md`).
+
+## Esquemas de pantalla
+
+Cada esquema se dibuja con Excalidraw a partir de su ficha en `piloto.md` ("Fichas de los esquemas de
+pantalla"), se exporta como `.excalidraw` y `.svg` (fondo transparente, sin escena) en la carpeta
+`img/` del módulo y se anota el tiempo de dibujo en la ficha. Comprueba que el `.svg` se lee en fondo
+claro y oscuro.
+
+- [ ] `01-02-02` Dibujar y exportar el esquema `img/02-proyectos-chatgpt.excalidraw` y `.svg`
+- [ ] `01-02-02` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+- [ ] `01-02-14` Dibujar y exportar el esquema `img/14-lienzo-gemini.excalidraw` y `.svg`
+- [ ] `01-02-14` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+- [ ] `01-02-20` Dibujar y exportar el esquema `img/20-tareas-programadas-chatgpt.excalidraw` y `.svg`
+- [ ] `01-02-20` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+
+## Módulo 2: entregar las lecciones a los lectores
+
+Las lecciones 01 a 04 ya están entregadas (revisión temprana).
+
+### Lector E
+
+- [x] `01-02-01` Entregar "Proyectos: organizar el trabajo por temas" al Lector E
+- [x] `01-02-02` Entregar "Proyectos en los chatbots de hoy" al Lector E
+- [x] `01-02-03` Entregar "Instrucciones personalizadas" al Lector E
+- [x] `01-02-04` Entregar "Instrucciones personalizadas en los chatbots de hoy" al Lector E
+- [ ] `01-02-05` Entregar "Memoria entre conversaciones" al Lector E
+- [ ] `01-02-06` Entregar "La memoria en los chatbots de hoy" al Lector E
+- [ ] `01-02-07` Entregar "Búsqueda web" al Lector E
+- [ ] `01-02-08` Entregar "La búsqueda web en los chatbots de hoy" al Lector E
+- [ ] `01-02-09` Entregar "Análisis de archivos" al Lector E
+- [ ] `01-02-10` Entregar "El análisis de archivos en los chatbots de hoy" al Lector E
+- [ ] `01-02-11` Entregar "Investigación profunda" al Lector E
+- [ ] `01-02-12` Entregar "La investigación profunda en los chatbots de hoy" al Lector E
+- [ ] `01-02-13` Entregar "Espacios de edición" al Lector E
+- [ ] `01-02-14` Entregar "Los espacios de edición en los chatbots de hoy" al Lector E
+- [ ] `01-02-15` Entregar "Generación de imágenes" al Lector E
+- [ ] `01-02-16` Entregar "La generación de imágenes en los chatbots de hoy" al Lector E
+- [ ] `01-02-17` Entregar "Voz e imagen: conversar más allá del texto" al Lector E
+- [ ] `01-02-18` Entregar "Voz e imagen en los chatbots de hoy" al Lector E
+- [ ] `01-02-19` Entregar "Tareas programadas" al Lector E
+- [ ] `01-02-20` Entregar "Las tareas programadas en los chatbots de hoy" al Lector E
+- [ ] `01-02-21` Entregar "Elegir el asistente y la función" al Lector E
+- [ ] `01-02-22` Entregar "Configura tu asistente" al Lector E
+- [ ] `01-02-23` Entregar "Repaso: Chatbots y asistentes" al Lector E
+
+### Lector A
+
+- [x] `01-02-01` Entregar "Proyectos: organizar el trabajo por temas" al Lector A
+- [x] `01-02-02` Entregar "Proyectos en los chatbots de hoy" al Lector A
+- [x] `01-02-03` Entregar "Instrucciones personalizadas" al Lector A
+- [x] `01-02-04` Entregar "Instrucciones personalizadas en los chatbots de hoy" al Lector A
+- [ ] `01-02-05` Entregar "Memoria entre conversaciones" al Lector A
+- [ ] `01-02-06` Entregar "La memoria en los chatbots de hoy" al Lector A
+- [ ] `01-02-07` Entregar "Búsqueda web" al Lector A
+- [ ] `01-02-08` Entregar "La búsqueda web en los chatbots de hoy" al Lector A
+- [ ] `01-02-09` Entregar "Análisis de archivos" al Lector A
+- [ ] `01-02-10` Entregar "El análisis de archivos en los chatbots de hoy" al Lector A
+- [ ] `01-02-11` Entregar "Investigación profunda" al Lector A
+- [ ] `01-02-12` Entregar "La investigación profunda en los chatbots de hoy" al Lector A
+- [ ] `01-02-13` Entregar "Espacios de edición" al Lector A
+- [ ] `01-02-14` Entregar "Los espacios de edición en los chatbots de hoy" al Lector A
+- [ ] `01-02-15` Entregar "Generación de imágenes" al Lector A
+- [ ] `01-02-16` Entregar "La generación de imágenes en los chatbots de hoy" al Lector A
+- [ ] `01-02-17` Entregar "Voz e imagen: conversar más allá del texto" al Lector A
+- [ ] `01-02-18` Entregar "Voz e imagen en los chatbots de hoy" al Lector A
+- [ ] `01-02-19` Entregar "Tareas programadas" al Lector A
+- [ ] `01-02-20` Entregar "Las tareas programadas en los chatbots de hoy" al Lector A
+- [ ] `01-02-21` Entregar "Elegir el asistente y la función" al Lector A
+- [ ] `01-02-22` Entregar "Configura tu asistente" al Lector A
+- [ ] `01-02-23` Entregar "Repaso: Chatbots y asistentes" al Lector A
+
+## Módulo 2: recoger los formularios de los lectores
+
+Copia cada formulario en "Formularios recibidos" de `piloto.md`. Si un lector no responde, anótalo.
+
+### Lector E
+
+- [ ] `01-02-01` Recoger el formulario del Lector E sobre "Proyectos: organizar el trabajo por temas" y pasarlo a `piloto.md`
+- [ ] `01-02-02` Recoger el formulario del Lector E sobre "Proyectos en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-03` Recoger el formulario del Lector E sobre "Instrucciones personalizadas" y pasarlo a `piloto.md`
+- [ ] `01-02-04` Recoger el formulario del Lector E sobre "Instrucciones personalizadas en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-05` Recoger el formulario del Lector E sobre "Memoria entre conversaciones" y pasarlo a `piloto.md`
+- [ ] `01-02-06` Recoger el formulario del Lector E sobre "La memoria en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-07` Recoger el formulario del Lector E sobre "Búsqueda web" y pasarlo a `piloto.md`
+- [ ] `01-02-08` Recoger el formulario del Lector E sobre "La búsqueda web en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-09` Recoger el formulario del Lector E sobre "Análisis de archivos" y pasarlo a `piloto.md`
+- [ ] `01-02-10` Recoger el formulario del Lector E sobre "El análisis de archivos en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-11` Recoger el formulario del Lector E sobre "Investigación profunda" y pasarlo a `piloto.md`
+- [ ] `01-02-12` Recoger el formulario del Lector E sobre "La investigación profunda en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-13` Recoger el formulario del Lector E sobre "Espacios de edición" y pasarlo a `piloto.md`
+- [ ] `01-02-14` Recoger el formulario del Lector E sobre "Los espacios de edición en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-15` Recoger el formulario del Lector E sobre "Generación de imágenes" y pasarlo a `piloto.md`
+- [ ] `01-02-16` Recoger el formulario del Lector E sobre "La generación de imágenes en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-17` Recoger el formulario del Lector E sobre "Voz e imagen: conversar más allá del texto" y pasarlo a `piloto.md`
+- [ ] `01-02-18` Recoger el formulario del Lector E sobre "Voz e imagen en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-19` Recoger el formulario del Lector E sobre "Tareas programadas" y pasarlo a `piloto.md`
+- [ ] `01-02-20` Recoger el formulario del Lector E sobre "Las tareas programadas en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-21` Recoger el formulario del Lector E sobre "Elegir el asistente y la función" y pasarlo a `piloto.md`
+- [ ] `01-02-22` Recoger el formulario del Lector E sobre "Configura tu asistente" y pasarlo a `piloto.md`
+- [ ] `01-02-23` Recoger el formulario del Lector E sobre "Repaso: Chatbots y asistentes" y pasarlo a `piloto.md`
+
+### Lector A
+
+- [ ] `01-02-01` Recoger el formulario del Lector A sobre "Proyectos: organizar el trabajo por temas" y pasarlo a `piloto.md`
+- [ ] `01-02-02` Recoger el formulario del Lector A sobre "Proyectos en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-03` Recoger el formulario del Lector A sobre "Instrucciones personalizadas" y pasarlo a `piloto.md`
+- [ ] `01-02-04` Recoger el formulario del Lector A sobre "Instrucciones personalizadas en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-05` Recoger el formulario del Lector A sobre "Memoria entre conversaciones" y pasarlo a `piloto.md`
+- [ ] `01-02-06` Recoger el formulario del Lector A sobre "La memoria en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-07` Recoger el formulario del Lector A sobre "Búsqueda web" y pasarlo a `piloto.md`
+- [ ] `01-02-08` Recoger el formulario del Lector A sobre "La búsqueda web en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-09` Recoger el formulario del Lector A sobre "Análisis de archivos" y pasarlo a `piloto.md`
+- [ ] `01-02-10` Recoger el formulario del Lector A sobre "El análisis de archivos en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-11` Recoger el formulario del Lector A sobre "Investigación profunda" y pasarlo a `piloto.md`
+- [ ] `01-02-12` Recoger el formulario del Lector A sobre "La investigación profunda en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-13` Recoger el formulario del Lector A sobre "Espacios de edición" y pasarlo a `piloto.md`
+- [ ] `01-02-14` Recoger el formulario del Lector A sobre "Los espacios de edición en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-15` Recoger el formulario del Lector A sobre "Generación de imágenes" y pasarlo a `piloto.md`
+- [ ] `01-02-16` Recoger el formulario del Lector A sobre "La generación de imágenes en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-17` Recoger el formulario del Lector A sobre "Voz e imagen: conversar más allá del texto" y pasarlo a `piloto.md`
+- [ ] `01-02-18` Recoger el formulario del Lector A sobre "Voz e imagen en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-19` Recoger el formulario del Lector A sobre "Tareas programadas" y pasarlo a `piloto.md`
+- [ ] `01-02-20` Recoger el formulario del Lector A sobre "Las tareas programadas en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-02-21` Recoger el formulario del Lector A sobre "Elegir el asistente y la función" y pasarlo a `piloto.md`
+- [ ] `01-02-22` Recoger el formulario del Lector A sobre "Configura tu asistente" y pasarlo a `piloto.md`
+- [ ] `01-02-23` Recoger el formulario del Lector A sobre "Repaso: Chatbots y asistentes" y pasarlo a `piloto.md`
+
+## Módulo 2: revisión del autor
+
+Lee la lección, anota tus comentarios en `piloto.md` con el formato del formulario ("Lección LL,
+Autor") y dime qué cambiar. En las lecciones de herramienta, comprueba además las etiquetas de la
+interfaz si usas los productos en castellano.
+
+- [ ] `01-02-01` Revisar "Proyectos: organizar el trabajo por temas" y anotar tus comentarios
+- [ ] `01-02-02` Revisar "Proyectos en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-03` Revisar "Instrucciones personalizadas" y anotar tus comentarios
+- [ ] `01-02-04` Revisar "Instrucciones personalizadas en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-05` Revisar "Memoria entre conversaciones" y anotar tus comentarios
+- [ ] `01-02-06` Revisar "La memoria en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-07` Revisar "Búsqueda web" y anotar tus comentarios
+- [ ] `01-02-08` Revisar "La búsqueda web en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-09` Revisar "Análisis de archivos" y anotar tus comentarios
+- [ ] `01-02-10` Revisar "El análisis de archivos en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-11` Revisar "Investigación profunda" y anotar tus comentarios
+- [ ] `01-02-12` Revisar "La investigación profunda en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-13` Revisar "Espacios de edición" y anotar tus comentarios
+- [ ] `01-02-14` Revisar "Los espacios de edición en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-15` Revisar "Generación de imágenes" y anotar tus comentarios
+- [ ] `01-02-16` Revisar "La generación de imágenes en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-17` Revisar "Voz e imagen: conversar más allá del texto" y anotar tus comentarios
+- [ ] `01-02-18` Revisar "Voz e imagen en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-19` Revisar "Tareas programadas" y anotar tus comentarios
+- [ ] `01-02-20` Revisar "Las tareas programadas en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-02-21` Revisar "Elegir el asistente y la función" y anotar tus comentarios
+- [ ] `01-02-22` Revisar "Configura tu asistente" y anotar tus comentarios
+- [ ] `01-02-23` Revisar "Repaso: Chatbots y asistentes" y anotar tus comentarios
+
+## Módulo 1: formularios pendientes
+
+Los formularios del módulo completo se entregaron a los Lectores A y E antes de archivar el change del
+Módulo 1. Cópialos en "Formularios pendientes del Módulo 1" de `piloto.md`.
+
+### Lector E
+
+- [ ] `01-01-00` Recoger el formulario del Lector E sobre "Si nunca has usado un chatbot..." y pasarlo a `piloto.md`
+- [ ] `01-01-01` Recoger el formulario del Lector E sobre "Tres chatbots, una pregunta" y pasarlo a `piloto.md`
+- [ ] `01-01-02` Recoger el formulario del Lector E sobre "De los sistemas simbólicos a la IA generativa" y pasarlo a `piloto.md`
+- [ ] `01-01-03` Recoger el formulario del Lector E sobre "Tipos de IA" y pasarlo a `piloto.md`
+- [ ] `01-01-04` Recoger el formulario del Lector E sobre "Predecir la siguiente palabra" y pasarlo a `piloto.md`
+- [ ] `01-01-05` Recoger el formulario del Lector E sobre "Tokens: cómo lee un LLM" y pasarlo a `piloto.md`
+- [ ] `01-01-06` Recoger el formulario del Lector E sobre "La ventana de contexto" y pasarlo a `piloto.md`
+- [ ] `01-01-07` Recoger el formulario del Lector E sobre "Alucinaciones" y pasarlo a `piloto.md`
+- [ ] `01-01-08` Recoger el formulario del Lector E sobre "Qué puede y qué no puede hacer un LLM" y pasarlo a `piloto.md`
+- [ ] `01-01-09` Recoger el formulario del Lector E sobre "Familias de modelos" y pasarlo a `piloto.md`
+- [ ] `01-01-10` Recoger el formulario del Lector E sobre "Quién es quién hoy" y pasarlo a `piloto.md`
+- [ ] `01-01-11` Recoger el formulario del Lector E sobre "Impacto en el trabajo" y pasarlo a `piloto.md`
+- [ ] `01-01-12` Recoger el formulario del Lector E sobre "Impacto en la sociedad" y pasarlo a `piloto.md`
+- [ ] `01-01-13` Recoger el formulario del Lector E sobre "Repaso: Qué es la IA hoy" y pasarlo a `piloto.md`
+
+### Lector A
+
+- [ ] `01-01-00` Recoger el formulario del Lector A sobre "Si nunca has usado un chatbot..." y pasarlo a `piloto.md`
+- [ ] `01-01-01` Recoger el formulario del Lector A sobre "Tres chatbots, una pregunta" y pasarlo a `piloto.md`
+- [ ] `01-01-02` Recoger el formulario del Lector A sobre "De los sistemas simbólicos a la IA generativa" y pasarlo a `piloto.md`
+- [ ] `01-01-03` Recoger el formulario del Lector A sobre "Tipos de IA" y pasarlo a `piloto.md`
+- [ ] `01-01-04` Recoger el formulario del Lector A sobre "Predecir la siguiente palabra" y pasarlo a `piloto.md`
+- [ ] `01-01-05` Recoger el formulario del Lector A sobre "Tokens: cómo lee un LLM" y pasarlo a `piloto.md`
+- [ ] `01-01-06` Recoger el formulario del Lector A sobre "La ventana de contexto" y pasarlo a `piloto.md`
+- [ ] `01-01-07` Recoger el formulario del Lector A sobre "Alucinaciones" y pasarlo a `piloto.md`
+- [ ] `01-01-08` Recoger el formulario del Lector A sobre "Qué puede y qué no puede hacer un LLM" y pasarlo a `piloto.md`
+- [ ] `01-01-09` Recoger el formulario del Lector A sobre "Familias de modelos" y pasarlo a `piloto.md`
+- [ ] `01-01-10` Recoger el formulario del Lector A sobre "Quién es quién hoy" y pasarlo a `piloto.md`
+- [ ] `01-01-11` Recoger el formulario del Lector A sobre "Impacto en el trabajo" y pasarlo a `piloto.md`
+- [ ] `01-01-12` Recoger el formulario del Lector A sobre "Impacto en la sociedad" y pasarlo a `piloto.md`
+- [ ] `01-01-13` Recoger el formulario del Lector A sobre "Repaso: Qué es la IA hoy" y pasarlo a `piloto.md`
+
+## Módulo 1: revisión del autor pendiente
+
+- [ ] `01-01-03` Revisar "Tipos de IA" y anotar tus comentarios
+- [ ] `01-01-05` Revisar "Tokens: cómo lee un LLM" y anotar tus comentarios
+- [ ] `01-01-06` Revisar "La ventana de contexto" y anotar tus comentarios
+- [ ] `01-01-07` Revisar "Alucinaciones" y anotar tus comentarios
+- [ ] `01-01-08` Revisar "Qué puede y qué no puede hacer un LLM" y anotar tus comentarios
+- [ ] `01-01-09` Revisar "Familias de modelos" y anotar tus comentarios
+- [ ] `01-01-10` Revisar "Quién es quién hoy" y anotar tus comentarios
+- [ ] `01-01-11` Revisar "Impacto en el trabajo" y anotar tus comentarios
+- [ ] `01-01-12` Revisar "Impacto en la sociedad" y anotar tus comentarios
+- [ ] `01-01-13` Revisar "Repaso: Qué es la IA hoy" y anotar tus comentarios
+- [ ] `01-01-03` Revisar el dibujo `img/03-tipos-de-ia.svg` en la página publicada
+- [ ] `01-01-06` Revisar el dibujo `img/06-ventana-de-contexto.svg` en la página publicada

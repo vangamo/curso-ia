@@ -45,6 +45,7 @@ El curso SHALL mantener un glosario único con los términos técnicos usados en
 #### Scenario: Términos clave del módulo
 - **WHEN** se consulta el `README.md` de un módulo
 - **THEN** incluye una sección "Términos clave" con una lista breve, no completa, de los términos más importantes del módulo, enlazados al glosario
+
 ### Requirement: Intuición antes que fórmula
 Las matemáticas SHALL presentarse primero de forma intuitiva y después, cuando aporten, con su fórmula, que siempre SHALL ir explicada en palabras.
 
@@ -125,6 +126,7 @@ Las prácticas SHALL apoyarse en dos proyectos conductores: *El Bestiario*, un m
 #### Scenario: Seres de religiones vivas
 - **WHEN** se elige una criatura o un ser para el canon de *El Bestiario*
 - **THEN** procede del folclore o de mitologías históricas, y no se presentan como criaturas o monstruos figuras sagradas de religiones vivas
+
 ### Requirement: Licencia limpia de los materiales
 Los materiales de los proyectos conductores SHALL tener licencia que permita su uso comercial: mitologías y obras de Arthur Conan Doyle en dominio público, y fuentes abiertas como Wikidata. No SHALL usarse texto protegido ni marcas registradas de terceros.
 
@@ -143,6 +145,7 @@ Los materiales de los proyectos conductores SHALL tener licencia que permita su 
 #### Scenario: Fuente con derechos dudosos
 - **WHEN** se quiere usar un material cuya licencia no permite uso comercial o es incierta
 - **THEN** el material no se incorpora al curso
+
 ### Requirement: Transferencia al ámbito profesional
 Cada práctica basada en un proyecto conductor SHALL incluir un recuadro "En tu empresa, esto es..." que traduzca el ejercicio a un caso profesional equivalente.
 

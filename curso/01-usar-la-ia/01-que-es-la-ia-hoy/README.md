@@ -51,7 +51,7 @@ La lección 13 es el repaso del módulo, con preguntas de autoevaluación y sus 
 
 ## Código
 
-El código de las prácticas está en [`codigo/01-usar-la-ia/01-que-es-la-ia-hoy/`](../../../codigo/01-usar-la-ia/01-que-es-la-ia-hoy/).
+Este módulo no tiene código: sus prácticas se hacen en el propio *chatbot*.
 
 ---
 

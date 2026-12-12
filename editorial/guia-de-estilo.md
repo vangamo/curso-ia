@@ -18,7 +18,7 @@ Recursos relacionados:
 - [ ] Los términos ingleses van en cursiva y explicados la primera vez.
 - [ ] Los términos nuevos están en el glosario, y su primera aparición en el módulo lo enlaza.
 - [ ] Las fórmulas van precedidas de la intuición y seguidas de su lectura en palabras.
-- [ ] El código usa identificadores en inglés y comentarios en castellano, y el programa completo está en `codigo/`.
+- [ ] El código usa identificadores en inglés y comentarios en castellano, y el programa completo está en `codigo/`. Si el módulo no tiene código, su `README.md` lo dice en la sección "Código".
 - [ ] Si se ilustra un servicio comercial, se mencionan al menos dos alternativas.
 - [ ] Hay una sección "Cuándo sí / cuándo no" si se presenta una técnica, arquitectura o herramienta.
 - [ ] Tiene las secciones de la plantilla y "Pruébalo" si es de tipo `practica`.
@@ -26,6 +26,8 @@ Recursos relacionados:
 - [ ] Las prácticas de proyecto conductor incluyen el recuadro "En tu empresa, esto es...".
 - [ ] Desde el Módulo 3 de la Parte I, las prácticas que usan contenido concreto del canon incluyen el aviso "Si trabajas con tu propio mundo...".
 - [ ] Las imágenes están en `img/`, llevan texto alternativo y son editables.
+- [ ] No hay capturas de pantalla de productos. Si hay un esquema de pantalla, la lección es `herramienta` y `volatil`, tiene uno como máximo y lleva debajo el producto y el mes y año de la interfaz, no posterior a `revisado`.
+- [ ] Si una práctica necesita un plan de pago, "Pruébalo" lo avisa al principio y ofrece una alternativa gratuita. Si una función solo existe en planes de pago, la lección lo indica y su "Pruébalo" es opcional.
 - [ ] Todo el material externo tiene licencia limpia y su atribución.
 
 ## Tratamiento y variante lingüística
@@ -102,6 +104,12 @@ def cosine_similarity(a: list[float], b: list[float]) -> float:
 
 La lección muestra solo los fragmentos necesarios. El programa completo va en `codigo/`, con la
 misma ruta que la lección, y la lección lo enlaza. Consulta [`codigo/README.md`](../codigo/README.md).
+
+**Prácticas sin código.** Si ninguna práctica de un módulo necesita programas ni datos propios, como
+las que se hacen en el propio *chatbot*, la práctica no usa `codigo/`. La sección "Código" del
+`README.md` del módulo dice entonces "Este módulo no tiene código: sus prácticas se hacen en el
+propio *chatbot*", en lugar de enlazar una carpeta vacía. La carpeta de `codigo/`
+con su `.gitkeep` se mantiene, porque forma parte de la estructura replicada.
 
 ## Neutralidad de proveedores
 
@@ -189,6 +197,7 @@ módulo.
 | Datos y gráficas | Generadas desde código |
 | Tabla o texto | Markdown |
 | Interacción | Componente MDX, en una lección `.mdx` |
+| Interfaz de un producto | Esquema de pantalla con Excalidraw, nunca una captura: ver [Esquemas de pantalla](#esquemas-de-pantalla) |
 
 - **Ubicación.** Las imágenes van en la carpeta `img/` del módulo. `LL` es el número de la lección
   que usa la imagen.
@@ -214,6 +223,50 @@ módulo.
   en el fichero fuente.
 - **Coherencia con el texto.** Las fechas y los ejemplos del dibujo coinciden con los de la lección.
   Si la lección cambia, el dibujo también.
+
+### Esquemas de pantalla
+
+Las lecciones **no usan capturas de pantalla** de los productos: caducan con cada cambio visual,
+muestran marcas de terceros y no se pueden editar. Si una lección necesita mostrar dónde está una
+función en la interfaz de un producto, usa un esquema de la interfaz dibujado con Excalidraw.
+
+- **Solo en lecciones de herramienta.** Un esquema de pantalla solo aparece en lecciones de tipo
+  `herramienta` con `volatilidad: volatil`, porque envejece con el producto.
+- **Uno como máximo por lección**, del producto que sirve de ejemplo principal. Los demás productos
+  se describen en la tabla de la lección. Si la función no tiene una interfaz propia, no hay esquema.
+- **Qué muestra.** Solo la parte de la interfaz que importa. El resto, en cajas grises. Las
+  etiquetas son los textos de los botones y los menús tal como aparecen, sin logotipos ni iconos de
+  la marca.
+- **Colores.** Los de las convenciones de arriba: la función que se explica, en violeta; lo que
+  escribe o elige el usuario, en azul; lo que devuelve el asistente, en verde; el resto de la
+  interfaz, en gris.
+- **Pie.** Bajo el esquema, en cursiva, el producto y el mes y año de la interfaz en que se basa:
+  "Esquema de la interfaz de *Producto*, *mes de año*". Esa fecha no puede ser posterior a la fecha
+  `revisado` de la lección, y el esquema se revisa con ella.
+- **Ficheros y texto alternativo.** Los mismos que una ilustración conceptual:
+  `img/LL-slug.excalidraw` e `img/LL-slug.svg`, exportado con fondo transparente y sin la escena. El
+  texto alternativo describe qué parte de la interfaz se ve y dónde está la función.
+
+## Servicios de pago en las prácticas
+
+Toda práctica tiene que poder hacerse de alguna forma con un plan gratuito.
+
+- **Práctica que funciona gratis.** Si funciona con el plan gratuito de al menos un servicio, la
+  lección no lleva ningún aviso sobre pagos.
+- **Práctica que exige un plan de pago.** Si la forma principal de hacerla necesita un plan de pago,
+  "Pruébalo" empieza con un aviso que lo dice, describe una alternativa con un plan gratuito, aunque
+  sea más limitada, y explica qué se pierde con ella.
+- **Función solo de pago en una lección que no es práctica.** Si una lección de concepto o de
+  herramienta presenta una función que solo existe en planes de pago, lo indica, y su "Pruébalo",
+  si lo tiene, es opcional y lo dice.
+
+Las lecciones de herramienta indican el plan de cada función en su tabla comparativa, comprobado al
+redactar, con la fecha en `revisado`.
+
+```markdown
+> **Necesitas un plan de pago.** La investigación profunda solo está en los planes de pago de los
+> *chatbots* que comparamos. Si usas un plan gratuito, haz la alternativa: ...
+```
 
 ## Varios ejemplos por lección
 

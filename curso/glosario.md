@@ -32,9 +32,18 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Agente | *Agent* | Sistema de IA que, para cumplir un encargo, decide por su cuenta varios pasos seguidos, cada uno a partir del resultado del anterior. |
 | Alucinación | *Hallucination* | Respuesta de un modelo que suena convincente pero es falsa o inventada. Ocurre porque el modelo produce texto plausible aunque no tenga el dato. |
+| Análisis de archivos | *File analysis* | Función de un *chatbot* que lee los documentos, imágenes u hojas de cálculo que le adjuntas y trabaja con ellos. Con los datos, los mejores ejecutan un programa para calcular. |
 | Aprendizaje automático | *Machine learning* | Enfoque de la IA en el que la máquina aprende patrones a partir de ejemplos, en lugar de seguir reglas escritas por personas. |
 | Aprendizaje profundo | *Deep learning* | Tipo de aprendizaje automático que usa redes neuronales de muchas capas. |
+| Artefacto | *Artifact* | Nombre que dan algunos *chatbots* a su espacio de edición: un panel junto a la conversación con un documento, un programa o una aplicación que se puede editar y ver funcionar. |
+
+### B
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Búsqueda web | *Web search* | Función de un *chatbot* que consulta páginas de internet y responde apoyándose en ellas, con enlaces a las fuentes. |
 
 ### C
 
@@ -42,6 +51,7 @@ letra, en orden alfabético con las demás:
 | --- | --- | --- |
 | *Chatbot* | *Chatbot* | Programa con el que conversas por escrito o por voz. Los actuales funcionan con un LLM. |
 | Contexto | *Context* | Información que recibe el modelo junto a tu pregunta, como la conversación anterior o un documento que has pegado, y en la que se apoya para responder. |
+| Conversación temporal | *Temporary chat* | Conversación que no se guarda en el historial ni crea recuerdos en la memoria del *chatbot*. Algunos productos la llaman de incógnito. |
 
 ### D
 
@@ -54,12 +64,19 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Entrenamiento | *Training* | Proceso en el que un modelo ajusta su funcionamiento a partir de muchos ejemplos. Un LLM se entrena para predecir la siguiente palabra de enormes cantidades de texto. |
+| Espacio de edición | *Canvas*, *artifacts* | Panel junto a la conversación donde vive el resultado que haces con el *chatbot*, como un documento o un programa, y que se edita en lugar de repetirse en cada respuesta. |
 
 ### F
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Fecha de corte | *Knowledge cutoff* | Fecha hasta la que llegan los datos con los que se entrenó un modelo. El modelo no conoce lo ocurrido después, salvo que se lo des o lo busque. |
+
+### G
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Generación de imágenes | *Image generation* | Creación de una imagen nueva a partir de una descripción en texto, o modificación de una existente, por un modelo de IA. |
 
 ### H
 
@@ -75,19 +92,23 @@ letra, en orden alfabético con las demás:
 | IA general | *Artificial general intelligence (AGI)* | IA hipotética que igualaría a una persona en cualquier tarea intelectual. Hoy es un objetivo y un tema de debate, no una realidad. |
 | IA generativa | *Generative AI* | Sistemas de IA que crean contenido nuevo, como texto, imágenes, música o código. |
 | IA simbólica | *Symbolic AI* | Enfoque de la IA basado en reglas y símbolos escritos por personas. Dominó desde los años 50 hasta los 80. |
+| Instrucciones personalizadas | *Custom instructions* | Texto fijo que un *chatbot* tiene en cuenta en todas tus conversaciones, o en las de un proyecto, para no repetir quién eres ni cómo quieres las respuestas. No cambian el modelo. |
 | Inteligencia artificial (IA) | *Artificial intelligence (AI)* | Campo que busca que las máquinas hagan tareas que asociamos a la inteligencia humana. |
+| Investigación profunda | *Deep research* | Función de un *chatbot* que, durante varios minutos, planifica, busca y lee muchas fuentes y entrega un informe con citas. Funciona como un agente. |
 | Invierno de la IA | *AI winter* | Periodo de desencanto y menor financiación de la investigación en IA, tras unas expectativas que no se cumplieron. |
 
 ### L
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Lienzo | *Canvas* | Nombre que dan algunos *chatbots* a su espacio de edición. |
 | LLM | *Large language model* | Modelo de lenguaje de gran tamaño, entrenado con cantidades enormes de texto. En castellano no hay una traducción asentada. Es el tipo de modelo que hay detrás de los *chatbots* actuales. |
 
 ### M
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Marca de agua | *Watermark* | Señal, visible o invisible, que se añade a un contenido generado por IA para poder identificar su origen. |
 | Memoria | *Memory* | Función de algunos chatbots que guarda datos sobre ti y los añade al contexto de cada conversación nueva. El modelo, por sí solo, no recuerda nada entre conversaciones. |
 | Modelo | *Model* | Resultado del entrenamiento de un sistema de aprendizaje automático: el programa, con sus parámetros ajustados, que hace la tarea aprendida. |
 | Modelo abierto | *Open-weight model* | Modelo cuyos parámetros publica la empresa que lo desarrolla, de forma que cualquiera puede descargarlo y ejecutarlo en sus propios equipos. |
@@ -95,12 +116,14 @@ letra, en orden alfabético con las demás:
 | Modelo de lenguaje | *Language model* | Modelo que calcula qué palabra es probable que venga a continuación de un texto y lo usa para generar texto, palabra a palabra. |
 | Modelo de razonamiento | *Reasoning model* | Modelo entrenado para escribir un razonamiento paso a paso antes de responder. Rinde mejor en problemas complejos, pero es más lento y caro. |
 | Modelo multimodal | *Multimodal model* | Modelo que entiende o genera más de un tipo de contenido, como texto, imágenes, audio o vídeo. |
+| Modo de voz | *Voice mode* | Forma de usar un *chatbot* conversando en voz alta, con respuestas habladas, en lugar de escribir. |
 
 ### P
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Parámetro | *Parameter* | Cada uno de los números que un modelo ajusta durante el entrenamiento. El tamaño de un modelo se mide por su número de parámetros. |
+| Proyecto | *Project* | Espacio de un *chatbot* que agrupa las conversaciones de un tema y les da a todas los mismos documentos e instrucciones. Algunos productos lo llaman de otra forma, como cuaderno. |
 
 ### R
 
@@ -119,6 +142,7 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Tarea programada | *Scheduled task* | Petición que un *chatbot* ejecuta solo a una hora fijada, una vez o de forma periódica, y cuyo resultado te notifica. |
 | *Token* | *Token* | Trozo de texto con el que trabaja un LLM: una palabra, parte de una palabra o un signo. Los límites y los precios de los modelos se miden en *tokens*. |
 | *Transformer* | *Transformer* | Arquitectura de red neuronal presentada en 2017, muy eficaz con texto, sobre la que se construyen los LLM. |
 

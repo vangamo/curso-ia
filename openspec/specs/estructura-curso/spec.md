@@ -56,6 +56,7 @@ El contenido SHALL vivir bajo la carpeta `curso/` con la ruta `curso/NN-parte/NN
 #### Scenario: Lección con componente interactivo
 - **WHEN** una lección necesita un componente interactivo que Markdown no puede expresar
 - **THEN** usa la extensión `.mdx` y mantiene la misma ruta, número y *slug* que tendría como `.md`
+
 ### Requirement: Identificador estable de lección
 Cada lección SHALL tener un identificador con formato `PP-MM-LL` (parte, módulo y lección), que se usa para referenciar prerrequisitos y enlaces entre lecciones. Los prerrequisitos de una lección SHALL ser las lecciones que explican los conceptos que hay que conocer antes de leerla, y no las que simplemente la preceden en el orden de lectura.
 
@@ -74,6 +75,7 @@ Cada lección SHALL tener un identificador con formato `PP-MM-LL` (parte, módul
 #### Scenario: Concepto glosado de pasada
 - **WHEN** una lección usa un concepto que se explica en otra lección y lo vuelve a explicar en una o dos frases que bastan para seguirla
 - **THEN** no incluye esa otra lección en `prerrequisitos`, salvo que necesite el concepto a fondo, por ejemplo para comparar o calcular con él
+
 ### Requirement: Metadatos de lección
 Cada lección SHALL empezar con un *frontmatter* YAML que incluya `id`, `titulo`, `parte`, `modulo`, `nivel` (basico, intermedio o avanzado), `tipo` (teoria, practica, herramienta o caso), `esencial`, `prerrequisitos`, `volatilidad` (estable o volatil) y `revisado` (año y mes).
 

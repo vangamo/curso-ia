@@ -173,6 +173,23 @@ Lección añadida en la revisión temprana (decisión 11 del diseño).
 - **Términos que no entendí:** Ha entendido todos los términos
 - **Qué me sobró o se me hizo largo:** No indica ninguno
 
+### 03. Tipos de IA
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.014 palabras, 6,8 minutos |
+| Minutos de actividad (solo prácticas) | No aplica |
+| ¿Un solo concepto? | Sí: la jerarquía de tipos. El apartado sobre IA específica e IA general es otra forma de clasificar; breve, pero puede leerse como segunda idea |
+| Secciones forzadas | Ninguna. Se han omitido "Pruébalo" y "Cuándo sí / cuándo no" |
+| Ejemplos que cupieron | Proyecto conductor (una tarea del bestiario por círculo), mundo real (el móvil) y contraejemplo (productos "con IA" que solo usan reglas) |
+| Dudas de metadatos | `prerrequisitos` vacío: repite de forma breve los tipos que la 02 presenta como etapas, para poder leerse sin ella. Solape con la 02 que hay que vigilar |
+| Fugas de volatilidad | Ninguna |
+| ¿Pedía movimiento o interacción? | Sí: es la primera ilustración conceptual del módulo (`img/03-tipos-de-ia.excalidraw.svg`, pendiente de dibujar). La tabla repite su contenido como texto |
+| Términos nuevos del glosario | 3 (modelo, IA específica, IA general) |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
 ### 04. Predecir la siguiente palabra
 
 | Métrica                               | Valor                                                                                                                                                                                                                |
@@ -205,6 +222,161 @@ Lección añadida en la revisión temprana (decisión 11 del diseño).
 - **Dónde me perdí:** Lo ha entendido todo
 - **Términos que no entendí:** Ha entendido todos los términos
 - **Qué me sobró o se me hizo largo:** No indica ninguno
+
+### 05. Tokens: cómo lee un LLM
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.009 palabras, 6,7 minutos |
+| Minutos de actividad (solo prácticas) | No aplica ("Pruébalo" opcional de unos 5 minutos) |
+| ¿Un solo concepto? | Sí: el *token* como unidad de lectura |
+| Secciones forzadas | Ninguna. Se ha omitido "Cuándo sí / cuándo no" |
+| Ejemplos que cupieron | Los tres (premisa con nombres raros, coste de resumir correos, los *tokens* no miden la dificultad) |
+| Dudas de metadatos | Ninguna: `prerrequisitos` incluye la 04 porque precisa su idea de "palabra" sin volver a explicarla |
+| Fugas de volatilidad | Leve: enlaces a tres herramientas externas de tokenización, que pueden desaparecer. La lección no depende de ninguna en concreto |
+| ¿Pedía movimiento o interacción? | Sí, y se resuelve con herramientas externas interactivas, como preveía el diseño |
+| Términos nuevos del glosario | 2 (*token*, vocabulario) |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
+### 06. La ventana de contexto
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.012 palabras, 6,7 minutos |
+| Minutos de actividad (solo prácticas) | No aplica ("Pruébalo" opcional de unos 5 minutos) |
+| ¿Un solo concepto? | Sí: el modelo solo ve lo que cabe en su ventana |
+| Secciones forzadas | Ninguna. Se ha omitido "Cuándo sí / cuándo no" |
+| Ejemplos que cupieron | Los tres (rondas 1 y 2 de la práctica, contrato en una conversación larga, pegar demasiado) |
+| Dudas de metadatos | `prerrequisitos`: incluye la 05 (tamaño en *tokens*). Vuelve a explicar de forma breve que la conversación es un texto, idea de la 04, así que no la incluye |
+| Fugas de volatilidad | Ninguna: no da tamaños de ventana concretos ("en muchas caben uno o varios libros enteros") |
+| ¿Pedía movimiento o interacción? | Sí: el dibujo de tres viñetas (`img/06-ventana-de-contexto.excalidraw.svg`, pendiente de dibujar). Una animación de la ventana deslizándose sería aún más clara |
+| Términos nuevos del glosario | 2 (ventana de contexto, memoria) |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
+### 07. Alucinaciones
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.017 palabras, 6,8 minutos |
+| Minutos de actividad (solo prácticas) | No aplica ("Pruébalo" opcional de unos 10 minutos) |
+| ¿Un solo concepto? | Sí |
+| Secciones forzadas | Ninguna. Se ha omitido "Cuándo sí / cuándo no" |
+| Ejemplos que cupieron | Los tres (región inventada y basilisco que petrifica, el abogado de Nueva York en 2023, la escritura creativa) |
+| Dudas de metadatos | Ninguna |
+| Fugas de volatilidad | Ninguna: el caso de 2023 es histórico |
+| ¿Pedía movimiento o interacción? | No |
+| Términos nuevos del glosario | 1 (alucinación) |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
+### 08. Qué puede y qué no puede hacer un LLM
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.139 palabras, 7,6 minutos |
+| Minutos de actividad (solo prácticas) | Unos 15 minutos de cierre de la práctica inicial ("Pruébalo"), aunque la lección es de tipo `teoria` |
+| ¿Un solo concepto? | Sí: el modelo mental de capacidades y límites. Sintetiza el módulo y cierra la práctica |
+| Secciones forzadas | Ninguna |
+| Ejemplos que cupieron | Los tres (ampliar el bestiario, resumir una política, la fórmula en lugar del cálculo) |
+| Dudas de metadatos | `tipo`: es `teoria`, pero incluye una actividad obligatoria de cierre que encajaría con `practica`. `prerrequisitos`: cinco lecciones, porque sintetiza el módulo |
+| Fugas de volatilidad | Ninguna |
+| ¿Pedía movimiento o interacción? | No |
+| Términos nuevos del glosario | 2 (fecha de corte, herramienta) |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
+### 09. Familias de modelos
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.000 palabras, 6,7 minutos |
+| Minutos de actividad (solo prácticas) | No aplica |
+| ¿Un solo concepto? | Sí: los ejes con los que se clasifican los modelos |
+| Secciones forzadas | Ninguna. "Cuándo sí / cuándo no" encaja de forma natural |
+| Ejemplos que cupieron | Los tres (tareas del bestiario por familia, hospital con modelo abierto, el modelo grande para clasificar correos) |
+| Dudas de metadatos | Ninguna |
+| Fugas de volatilidad | Ninguna: no nombra ningún modelo ni empresa |
+| ¿Pedía movimiento o interacción? | No |
+| Términos nuevos del glosario | 5 (parámetro, modelo abierto, modelo cerrado, modelo de razonamiento, modelo multimodal) |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
+### 10. Quién es quién hoy
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.181 palabras, 7,9 minutos |
+| Minutos de actividad (solo prácticas) | No aplica |
+| ¿Un solo concepto? | Sí: el panorama de proveedores |
+| Secciones forzadas | Ninguna |
+| Ejemplos que cupieron | Los tres (generar fichas: chatbot o modelo abierto, consultora con datos en Europa, perseguir la comparativa de la semana) |
+| Dudas de metadatos | Ninguna |
+| Fugas de volatilidad | No aplica: es `volatil` a propósito. Comprobado en diciembre de 2026: Meta sustituyó Llama por Muse y Le Chat se llama Vibe. Para que dure más, nombra familias de modelos y no números de versión, y enseña dónde consultar la versión actual |
+| ¿Pedía movimiento o interacción? | No |
+| Términos nuevos del glosario | 0 |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
+### 11. Impacto en el trabajo
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.036 palabras, 6,9 minutos |
+| Minutos de actividad (solo prácticas) | No aplica |
+| ¿Un solo concepto? | Sí: la IA cambia tareas, no empleos completos |
+| Secciones forzadas | Ninguna. "Cuándo sí / cuándo no" se usa para decidir qué tareas delegar |
+| Ejemplos que cupieron | Los tres (quien dirige partidas, atención al cliente, la fontanera) |
+| Dudas de metadatos | Ninguna |
+| Fugas de volatilidad | Ninguna: no da cifras de estudios concretos, solo sus conclusiones generales |
+| ¿Pedía movimiento o interacción? | No |
+| Términos nuevos del glosario | 0 |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
+**Solapes detectados.** Con el [Módulo 6 de la Parte I](../../../curso/01-usar-la-ia/06-uso-responsable/README.md): la pérdida de práctica por delegar siempre, que la lección solo menciona y enlaza. Con el módulo de ética aplicada y cumplimiento de la Parte VII, cuyo temario incluye el "impacto social y laboral": la lección se queda en el nivel de usuario (tareas, automatizar o ayudar, habilidades) y enlaza la Parte VII para el análisis en una organización. Al desarrollar ese módulo, conviene no repetir la introducción.
+
+### 12. Impacto en la sociedad
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.278 palabras, 8,5 minutos |
+| Minutos de actividad (solo prácticas) | No aplica |
+| ¿Un solo concepto? | Sí: un mapa descriptivo de efectos sociales, con un enlace por tema |
+| Secciones forzadas | Ninguna. Se ha omitido "Cuándo sí / cuándo no" |
+| Ejemplos que cupieron | Los tres (*El Bestiario* como respuesta a la propiedad intelectual, el ayuntamiento con chatbot, lo que la IA amplifica frente a lo que crea) |
+| Dudas de metadatos | Ninguna |
+| Fugas de volatilidad | Leve: el Reglamento europeo de IA se aplica de forma progresiva; si cambia el calendario, la lección no da fechas concretas salvo 2024 |
+| ¿Pedía movimiento o interacción? | No |
+| Términos nuevos del glosario | 2 (*deepfake*, sesgo) |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
+
+### 13. Repaso: Qué es la IA hoy
+
+| Métrica | Valor |
+| --- | --- |
+| Palabras y minutos de lectura | 1.316 palabras, 8,8 minutos |
+| Minutos de actividad (solo prácticas) | Unos 30 minutos (13 preguntas y el reto final, estimación) |
+| ¿Un solo concepto? | No aplica: repasa el módulo |
+| Secciones forzadas | Ninguna |
+| Ejemplos que cupieron | Reto final con el proyecto conductor y recuadro "En tu empresa, esto es..." |
+| Dudas de metadatos | Ninguna |
+| Fugas de volatilidad | Ninguna |
+| ¿Pedía movimiento o interacción? | No |
+| Términos nuevos del glosario | 0 |
+| Rondas de revisión con el autor | 0 (pendiente) |
+| Tiempo medido por los lectores | Pendiente (se lee con el módulo completo) |
+| Dificultades de los lectores | Pendiente |
 
 ## Formularios recibidos
 

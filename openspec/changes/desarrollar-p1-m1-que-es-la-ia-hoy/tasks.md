@@ -33,16 +33,16 @@ Las tareas marcadas con **(autor)** las hace el autor del curso; el resto las pr
 
 ## 5. Resto de lecciones del módulo
 
-- [ ] 5.1 Redactar `03-tipos-de-ia.md`, con el hueco y el texto alternativo de `img/03-tipos-de-ia.excalidraw.svg` y la aclaración de que situar la IA generativa dentro del aprendizaje profundo es una simplificación; glosario y ficha; verificar que no lleva como prerrequisito la lección 02 salvo que use un concepto suyo
-- [ ] 5.2 Redactar `05-tokens-como-lee-un-llm.md`, enlazando una herramienta externa de tokenización en lugar de una animación; glosario y ficha; verificar los `prerrequisitos` conceptuales y la métrica "¿Pedía movimiento o interacción?"
-- [ ] 5.3 Redactar `06-la-ventana-de-contexto.md`, con el hueco y el texto alternativo de `img/06-ventana-de-contexto.excalidraw.svg`, la premisa de la segunda ronda del gancho y las aclaraciones sobre el tamaño de las ventanas actuales y el resumen de mensajes antiguos; glosario y ficha; verificar que incluye `01-01-05` en `prerrequisitos`
-- [ ] 5.4 Redactar `07-alucinaciones.md`, conectando con las respuestas inventadas de la ronda 1 del gancho; glosario y ficha; verificar los `prerrequisitos` conceptuales
-- [ ] 5.5 Redactar `08-que-puede-y-que-no-puede-hacer-un-llm.md`, con el cierre del gancho: volver a las respuestas de la lección 01 y explicar sus diferencias y lo inventado con los conceptos del módulo; glosario y ficha; verificar el escenario "Cierre del gancho" y el escenario "Objetivo del módulo"
-- [ ] 5.6 Redactar `09-familias-de-modelos.md` (`estable`), con las categorías abiertos y cerrados, grandes y pequeños, de razonamiento y multimodales, sin nombres de modelos concretos; glosario y ficha; verificar que la ficha no registra fugas de volatilidad
-- [ ] 5.7 Redactar `10-quien-es-quien-hoy.md` (`herramienta`, `volatil`, con fecha `revisado`), con los modelos y proveedores concretos; glosario y ficha; verificar el escenario "Concepto y herramienta en el panorama de modelos"
-- [ ] 5.8 Redactar `11-impacto-en-el-trabajo.md`; glosario y ficha; verificar que no se solapa con el Módulo 6 ni con la Parte VII y anotar en la ficha los solapes detectados
+- [x] 5.1 Redactar `03-tipos-de-ia.md`, con el hueco y el texto alternativo de `img/03-tipos-de-ia.excalidraw.svg` y la aclaración de que situar la IA generativa dentro del aprendizaje profundo es una simplificación; glosario y ficha; verificar que no lleva como prerrequisito la lección 02 salvo que use un concepto suyo
+- [x] 5.2 Redactar `05-tokens-como-lee-un-llm.md`, enlazando una herramienta externa de tokenización en lugar de una animación; glosario y ficha; verificar los `prerrequisitos` conceptuales y la métrica "¿Pedía movimiento o interacción?"
+- [x] 5.3 Redactar `06-la-ventana-de-contexto.md`, con el hueco y el texto alternativo de `img/06-ventana-de-contexto.excalidraw.svg`, la premisa de la segunda ronda del gancho y las aclaraciones sobre el tamaño de las ventanas actuales y el resumen de mensajes antiguos; glosario y ficha; verificar que incluye `01-01-05` en `prerrequisitos`
+- [x] 5.4 Redactar `07-alucinaciones.md`, conectando con las respuestas inventadas de la ronda 1 del gancho; glosario y ficha; verificar los `prerrequisitos` conceptuales
+- [x] 5.5 Redactar `08-que-puede-y-que-no-puede-hacer-un-llm.md`, con el cierre del gancho: volver a las respuestas de la lección 01 y explicar sus diferencias y lo inventado con los conceptos del módulo; glosario y ficha; verificar el escenario "Cierre del gancho" y el escenario "Objetivo del módulo"
+- [x] 5.6 Redactar `09-familias-de-modelos.md` (`estable`), con las categorías abiertos y cerrados, grandes y pequeños, de razonamiento y multimodales, sin nombres de modelos concretos; glosario y ficha; verificar que la ficha no registra fugas de volatilidad
+- [x] 5.7 Redactar `10-quien-es-quien-hoy.md` (`herramienta`, `volatil`, con fecha `revisado`), con los modelos y proveedores concretos; glosario y ficha; verificar el escenario "Concepto y herramienta en el panorama de modelos"
+- [x] 5.8 Redactar `11-impacto-en-el-trabajo.md`; glosario y ficha; verificar que no se solapa con el Módulo 6 ni con la Parte VII y anotar en la ficha los solapes detectados
 - [ ] 5.9 Redactar `12-impacto-en-la-sociedad.md`, de forma descriptiva y con enlaces al módulo o la parte donde se desarrolla cada fenómeno, sin adelantar su contenido; glosario y ficha; verificar el escenario "Límite del impacto en la sociedad"
-- [ ] 5.10 Redactar `13-repaso.md` con `editorial/plantilla-repaso.md`, con al menos una pregunta por lección y las soluciones al final; verificar que cada lección 00 a 12 tiene al menos una pregunta
+- [x] 5.10 Redactar `13-repaso.md` con `editorial/plantilla-repaso.md`, con al menos una pregunta por lección y las soluciones al final; verificar que cada lección 00 a 12 tiene al menos una pregunta
 
 ## 6. Dibujos de las lecciones 03 y 06
 

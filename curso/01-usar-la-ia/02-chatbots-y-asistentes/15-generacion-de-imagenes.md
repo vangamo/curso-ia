@@ -86,7 +86,7 @@ Que sea fácil no la hace inocente. Una imagen realista de una persona real haci
 es un *[deepfake](../../glosario.md#d)*, y puede hacer daño aunque se haga en broma. Y si pides
 "en el estilo de" un artista vivo o un personaje de una saga conocida, entras en terreno de
 propiedad intelectual. Qué está permitido y qué no lo verás en el
-[Módulo 6](../06-uso-responsable/README.md). Como regla práctica: no generes imágenes realistas de
+[Módulo 6](../06-uso-responsable/06-propiedad-intelectual-del-contenido-generado.md). Como regla práctica: no generes imágenes realistas de
 personas reales ni copies obras o personajes protegidos.
 
 ## Ejemplos

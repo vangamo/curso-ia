@@ -83,7 +83,7 @@ Los chatbots actuales alucinan menos que los de hace unos años, gracias sobre t
 
 Ninguna de las tres elimina el problema, porque el mecanismo de fondo sigue siendo la predicción. La
 regla práctica es sencilla: **cuanto más importa que un dato sea correcto, más necesitas
-comprobarlo**. En el [Módulo 6](../06-uso-responsable/README.md) verás cómo verificar respuestas de
+comprobarlo**. En el [Módulo 6](../06-uso-responsable/03-verificar-respuestas.md) verás cómo verificar respuestas de
 forma sistemática.
 
 ## Ejemplos

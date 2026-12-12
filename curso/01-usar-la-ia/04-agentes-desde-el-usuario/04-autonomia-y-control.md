@@ -90,7 +90,7 @@ usuario, lo que puedes hacer es combinar las dos decisiones anteriores:
 Cómo se defienden los sistemas contra este ataque lo verás en el
 [módulo de seguridad de la Parte VI](../../06-construir-aplicaciones/13-seguridad-de-sistemas-de-ia/README.md).
 Qué datos tuyos no conviene compartir con un servicio de IA, sea un chat o un agente, es parte del
-[Módulo 6](../06-uso-responsable/README.md).
+[Módulo 6](../06-uso-responsable/01-que-no-compartir-con-un-asistente.md).
 
 ## Ejemplos
 

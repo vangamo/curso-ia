@@ -64,7 +64,7 @@ Con la lista de funciones, filtra los asistentes con estas cuatro preguntas:
 2. **¿Puedo usarlo con estos datos?** Si la tarea usa información personal o de tu empresa, lo que
    manda es lo que permita tu organización y la política de privacidad del servicio: dónde guarda
    los datos, si los usa para entrenar y qué controles te da. Lo verás a fondo en el
-   [Módulo 6](../06-uso-responsable/README.md).
+   [Módulo 6](../06-uso-responsable/02-los-controles-de-privacidad-en-los-chatbots-de-hoy.md).
 3. **¿Encaja con lo que ya uso?** Si tu trabajo está en un procesador de textos, un correo o un
    almacenamiento concreto, un asistente que exporta o se conecta con ellos te ahorra pasos.
 4. **¿Me da buenos resultados en esta tarea?** Ningún *chatbot* es el mejor en todo. Si dudas entre

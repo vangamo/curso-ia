@@ -87,7 +87,7 @@ correos manda el texto de esos correos a dos empresas más. Tres reglas práctic
 - Antes de conectar cuentas de tu trabajo, comprueba qué permite tu empresa.
 
 Qué información no conviene compartir con un servicio de IA y cómo leer sus condiciones lo verás en el
-[Módulo 6](../06-uso-responsable/README.md).
+[Módulo 6](../06-uso-responsable/01-que-no-compartir-con-un-asistente.md).
 
 ## Ejemplos
 

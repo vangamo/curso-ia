@@ -67,9 +67,11 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Dato personal | *Personal data* | Cualquier información sobre una persona identificada o que se puede identificar, como su nombre, su teléfono, una foto o una combinación de datos que permite saber quién es. |
 | *Deepfake* | *Deepfake* | Imagen, audio o vídeo generado o manipulado con IA para que parezca real, por ejemplo una persona diciendo algo que nunca dijo. |
 | Delimitador | *Delimiter* | Marca, como unas etiquetas o comillas triples, que separa en un *prompt* el material de las instrucciones. |
 | Disparador | *Trigger* | Suceso o momento que pone en marcha un flujo, como un formulario recibido o una hora fijada. |
+| Dominio público | *Public domain* | Situación de una obra cuyos derechos de autor han caducado, de modo que cualquiera puede usarla. Las traducciones y ediciones modernas pueden tener derechos propios. |
 
 ### E
 
@@ -118,6 +120,7 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Lectura lateral | *Lateral reading* | Técnica de verificación que consiste en salir de una página o de una respuesta y consultar otras fuentes sobre ese dato y sobre quien lo publica. |
 | Lienzo | *Canvas* | Nombre que dan algunos *chatbots* a su espacio de edición. |
 | LLM | *Large language model* | Modelo de lenguaje de gran tamaño, entrenado con cantidades enormes de texto. En castellano no hay una traducción asentada. Es el tipo de modelo que hay detrás de los *chatbots* actuales. |
 
@@ -163,6 +166,7 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Sesgo | *Bias* | Tendencia sistemática de un modelo a favorecer o perjudicar a ciertos grupos o puntos de vista, normalmente aprendida de sus datos de entrenamiento. |
+| Sesgo de automatización | *Automation bias* | Tendencia a dar por buena la respuesta de una máquina, incluso cuando los propios datos o la experiencia dicen otra cosa. |
 | Sistema experto | *Expert system* | Programa de IA simbólica que aplica cientos o miles de reglas escritas por especialistas para resolver tareas acotadas, como un diagnóstico. |
 | Subagente | *Subagent* | Agente al que un orquestador encarga una parte de una tarea, con su propio contexto, y que le devuelve un resultado resumido. |
 

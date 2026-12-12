@@ -145,7 +145,7 @@ Calcula unos 10 minutos. Funciona con el plan gratuito de cualquiera de los cuat
 - Si con el plan gratuito necesitas más proyectos de los que admite, agrupa temas en lugar de
   repartirlos en varios *chatbots*: tendrás el material disperso.
 - Si los documentos son confidenciales, no los subas sin comprobar antes qué permite tu empresa y la
-  política de privacidad del servicio. Lo verás en el [Módulo 6](../06-uso-responsable/README.md).
+  política de privacidad del servicio. Lo verás en el [Módulo 6](../06-uso-responsable/02-los-controles-de-privacidad-en-los-chatbots-de-hoy.md).
 
 ## Resumen
 

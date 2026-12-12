@@ -79,7 +79,7 @@ empresa que los ofrece:
 El origen importa por una razón práctica: determina dónde se guardan tus conversaciones y qué leyes
 se aplican a esos datos. Las empresas europeas suelen destacar que guardan los datos en Europa,
 bajo el Reglamento General de Protección de Datos. Antes de elegir uno para tu trabajo, lee su
-política de privacidad. En el [Módulo 6](../06-uso-responsable/README.md) verás con más detalle qué
+política de privacidad. En el [Módulo 6](../06-uso-responsable/01-que-no-compartir-con-un-asistente.md) verás con más detalle qué
 información no compartir.
 
 No hay un chatbot mejor para todo: cada uno destaca en tareas distintas, y eso cambia con cada nueva

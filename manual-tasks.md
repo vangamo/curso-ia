@@ -509,3 +509,86 @@ pantalla" del `piloto.md` de este change.
 - [ ] `01-05-04` Comprobar si las funciones de IA de IFTTT (resumir, traducir, AI Agent) están en su plan gratuito y completar la tabla de las lecciones 04 y 06
 - [ ] `01-05-06` Comprobar en el panel del módulo *Simple Text Prompt* de Make los nombres de sus campos (conexión, modelo, *prompt*) y si tiene un campo de formato de respuesta, y anotarlos en la ficha del esquema de la lección 06
 - [ ] `01-05-06` Confirmar en la ayuda de Make AI Toolkit el límite semanal de 200.000 tokens de entrada del plan gratuito, que solo se vio en el extracto del buscador, y corregir la lección si ha cambiado
+
+# Módulo 6 de la Parte I: Uso responsable
+
+Change: `openspec/changes/desarrollar-p1-m6-uso-responsable/` (su `piloto.md`). No hay revisión
+temprana: entrega las lecciones cuando estén redactadas. En la práctica (08), cada lector escribe su
+lista de comprobación y, una semana después, dice si la sigue usando.
+
+## Módulo 6: esquemas de pantalla
+
+Mismo procedimiento que los esquemas del Módulo 2, con la ficha de "Fichas de los esquemas de
+pantalla" del `piloto.md` de este change.
+
+- [ ] `01-06-02` Dibujar y exportar el esquema `img/02-controles-de-datos-chatgpt.excalidraw` y `.svg`
+- [ ] `01-06-02` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+
+## Módulo 6: entregar las lecciones a los lectores
+
+### Lector E
+
+- [ ] `01-06-01` Entregar "Qué no compartir con un asistente" al Lector E
+- [ ] `01-06-02` Entregar "Los controles de privacidad en los chatbots de hoy" al Lector E
+- [ ] `01-06-03` Entregar "Verificar respuestas" al Lector E
+- [ ] `01-06-04` Entregar "Sesgos visibles" al Lector E
+- [ ] `01-06-05` Entregar "Delegar sin perder práctica" al Lector E
+- [ ] `01-06-06` Entregar "Propiedad intelectual del contenido generado" al Lector E
+- [ ] `01-06-07` Entregar "Transparencia: cuándo decir que usas IA" al Lector E
+- [ ] `01-06-08` Entregar "Crea tu lista de comprobación" al Lector E
+- [ ] `01-06-09` Entregar "Repaso: Uso responsable" al Lector E
+
+### Lector A
+
+- [ ] `01-06-01` Entregar "Qué no compartir con un asistente" al Lector A
+- [ ] `01-06-02` Entregar "Los controles de privacidad en los chatbots de hoy" al Lector A
+- [ ] `01-06-03` Entregar "Verificar respuestas" al Lector A
+- [ ] `01-06-04` Entregar "Sesgos visibles" al Lector A
+- [ ] `01-06-05` Entregar "Delegar sin perder práctica" al Lector A
+- [ ] `01-06-06` Entregar "Propiedad intelectual del contenido generado" al Lector A
+- [ ] `01-06-07` Entregar "Transparencia: cuándo decir que usas IA" al Lector A
+- [ ] `01-06-08` Entregar "Crea tu lista de comprobación" al Lector A
+- [ ] `01-06-09` Entregar "Repaso: Uso responsable" al Lector A
+
+## Módulo 6: recoger los formularios de los lectores
+
+### Lector E
+
+- [ ] `01-06-01` Recoger el formulario del Lector E sobre "Qué no compartir con un asistente" y pasarlo a `piloto.md`
+- [ ] `01-06-02` Recoger el formulario del Lector E sobre "Los controles de privacidad en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-06-03` Recoger el formulario del Lector E sobre "Verificar respuestas" y pasarlo a `piloto.md`
+- [ ] `01-06-04` Recoger el formulario del Lector E sobre "Sesgos visibles" y pasarlo a `piloto.md`
+- [ ] `01-06-05` Recoger el formulario del Lector E sobre "Delegar sin perder práctica" y pasarlo a `piloto.md`
+- [ ] `01-06-06` Recoger el formulario del Lector E sobre "Propiedad intelectual del contenido generado" y pasarlo a `piloto.md`
+- [ ] `01-06-07` Recoger el formulario del Lector E sobre "Transparencia: cuándo decir que usas IA" y pasarlo a `piloto.md`
+- [ ] `01-06-08` Recoger el formulario del Lector E sobre "Crea tu lista de comprobación" y pasarlo a `piloto.md`
+- [ ] `01-06-09` Recoger el formulario del Lector E sobre "Repaso: Uso responsable" y pasarlo a `piloto.md`
+
+### Lector A
+
+- [ ] `01-06-01` Recoger el formulario del Lector A sobre "Qué no compartir con un asistente" y pasarlo a `piloto.md`
+- [ ] `01-06-02` Recoger el formulario del Lector A sobre "Los controles de privacidad en los chatbots de hoy" y pasarlo a `piloto.md`
+- [ ] `01-06-03` Recoger el formulario del Lector A sobre "Verificar respuestas" y pasarlo a `piloto.md`
+- [ ] `01-06-04` Recoger el formulario del Lector A sobre "Sesgos visibles" y pasarlo a `piloto.md`
+- [ ] `01-06-05` Recoger el formulario del Lector A sobre "Delegar sin perder práctica" y pasarlo a `piloto.md`
+- [ ] `01-06-06` Recoger el formulario del Lector A sobre "Propiedad intelectual del contenido generado" y pasarlo a `piloto.md`
+- [ ] `01-06-07` Recoger el formulario del Lector A sobre "Transparencia: cuándo decir que usas IA" y pasarlo a `piloto.md`
+- [ ] `01-06-08` Recoger el formulario del Lector A sobre "Crea tu lista de comprobación" y pasarlo a `piloto.md`
+- [ ] `01-06-09` Recoger el formulario del Lector A sobre "Repaso: Uso responsable" y pasarlo a `piloto.md`
+
+## Módulo 6: revisión del autor
+
+- [ ] `01-06-01` Revisar "Qué no compartir con un asistente" y anotar tus comentarios
+- [ ] `01-06-02` Revisar "Los controles de privacidad en los chatbots de hoy" y anotar tus comentarios
+- [ ] `01-06-03` Revisar "Verificar respuestas" y anotar tus comentarios
+- [ ] `01-06-04` Revisar "Sesgos visibles" y anotar tus comentarios
+- [ ] `01-06-05` Revisar "Delegar sin perder práctica" y anotar tus comentarios
+- [ ] `01-06-06` Revisar "Propiedad intelectual del contenido generado" y anotar tus comentarios
+- [ ] `01-06-07` Revisar "Transparencia: cuándo decir que usas IA" y anotar tus comentarios
+- [ ] `01-06-08` Revisar "Crea tu lista de comprobación" y anotar tus comentarios
+- [ ] `01-06-09` Revisar "Repaso: Uso responsable" y anotar tus comentarios
+- [ ] `01-06-01` Revisar las afirmaciones legales sobre datos personales con las fuentes anotadas en su ficha de `piloto.md`
+- [ ] `01-06-02` Comprobar en tus cuentas de ChatGPT, Claude, Gemini y Vibe las rutas y etiquetas de la tabla de ajustes de privacidad
+- [ ] `01-06-06` Revisar las afirmaciones legales sobre propiedad intelectual con las fuentes anotadas en su ficha de `piloto.md`
+- [ ] `01-06-07` Revisar las afirmaciones sobre la obligación europea de transparencia con las fuentes anotadas en su ficha de `piloto.md`
+- [ ] `01-06-08` Hacer la práctica con tu propia lista y anotar en `piloto.md` el tiempo real y qué cambió en el caso al que la aplicaste

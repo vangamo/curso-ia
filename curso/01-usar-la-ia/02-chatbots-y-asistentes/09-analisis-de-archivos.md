@@ -81,7 +81,7 @@ el del modelo. Cuando un *chatbot* lo hace, suele mostrar el código o un aviso 
 Subir un archivo es lo mismo que pegar su contenido en la conversación: sale de tu ordenador y queda
 en el servicio. Un contrato con datos de clientes, una nómina o un historial médico no deberían
 subirse sin comprobar qué permite tu empresa y la política del servicio. Cómo protegerte y qué dice
-la ley lo verás en el [Módulo 6](../06-uso-responsable/README.md).
+la ley lo verás en el [Módulo 6](../06-uso-responsable/01-que-no-compartir-con-un-asistente.md).
 
 ## Ejemplos
 

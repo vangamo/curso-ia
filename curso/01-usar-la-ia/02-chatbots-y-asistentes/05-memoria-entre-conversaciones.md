@@ -85,7 +85,7 @@ Si quieres que olvide algo, bórralo de la memoria, no solo del historial.
 La memoria convierte tus conversaciones en un perfil sobre ti. Eso tiene consecuencias: si cuentas
 algo personal en una conversación, puede aparecer semanas después en otra, y según el servicio y el
 plan esos datos pueden usarse para mejorar los modelos. Qué información no compartir y cómo
-protegerla lo verás en el [Módulo 6](../06-uso-responsable/README.md). Aquí basta con una regla:
+protegerla lo verás en el [Módulo 6](../06-uso-responsable/01-que-no-compartir-con-un-asistente.md). Aquí basta con una regla:
 antes de contar algo, piensa si te importaría que el *chatbot* lo recordara.
 
 ## Ejemplos

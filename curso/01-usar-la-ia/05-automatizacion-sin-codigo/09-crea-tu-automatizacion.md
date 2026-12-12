@@ -47,7 +47,7 @@ En el flujo de *El Bestiario*, las propuestas viajan de tu cuenta de Google a Ma
 proveedor del modelo que elijas en el paso con IA. Son datos inventados o públicos, así que no hay
 riesgo. Si usas tu propia tarea, empieza con datos de prueba y no metas en el flujo datos personales de
 otras personas ni datos de tu empresa que no puedas sacar de sus sistemas. Los criterios completos los
-verás en el [Módulo 6](../06-uso-responsable/README.md).
+verás en el [Módulo 6](../06-uso-responsable/01-que-no-compartir-con-un-asistente.md).
 
 ## Ejemplos
 

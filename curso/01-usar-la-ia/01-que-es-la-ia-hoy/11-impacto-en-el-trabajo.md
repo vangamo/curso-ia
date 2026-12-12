@@ -85,7 +85,7 @@ Si la IA hace los borradores, el valor se desplaza hacia lo que la rodea:
 
 Un riesgo menos visible es la pérdida de práctica: si delegas siempre una tarea, puedes perder la
 habilidad de hacerla y, con ella, la capacidad de revisar lo que hace la IA. Lo verás en el
-[Módulo 6](../06-uso-responsable/README.md).
+[Módulo 6](../06-uso-responsable/05-delegar-sin-perder-practica.md).
 
 ## Ejemplos
 

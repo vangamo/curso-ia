@@ -44,8 +44,8 @@ Como respuesta, algunas empresas marcan el contenido generado con marcas de agua
 metadatos que indican su origen, y la regulación europea obliga a advertir cuando un contenido ha
 sido generado o manipulado con IA.
 
-- En el [Módulo 6 de esta parte](../06-uso-responsable/README.md) aprenderás a verificar respuestas
-  y contenido, y a ser transparente sobre tu propio uso de la IA.
+- En el [Módulo 6 de esta parte](../06-uso-responsable/03-verificar-respuestas.md) aprenderás a verificar respuestas
+  y contenido, y a [ser transparente](../06-uso-responsable/07-transparencia-cuando-decir-que-usas-ia.md) sobre tu propio uso de la IA.
 - En el [módulo de generación multimodal](../../05-ia-generativa/06-multimodalidad-generacion/README.md)
   de la Parte V verás cómo se generan imágenes, voz y vídeo.
 
@@ -57,7 +57,7 @@ ciertos grupos o funcionar peor en unas lenguas que en otras. Cuando la IA se us
 sobre personas, como seleccionar candidatos o conceder un crédito, un [sesgo](../../glosario.md#s) deja de ser una anécdota
 y puede ser una discriminación.
 
-- [Módulo 6 de esta parte](../06-uso-responsable/README.md): cómo reconocer sesgos visibles.
+- [Módulo 6 de esta parte](../06-uso-responsable/04-sesgos-visibles.md): cómo reconocer sesgos visibles.
 - [Ética aplicada y cumplimiento](../../07-produccion-negocio/05-etica-aplicada-y-cumplimiento/README.md),
   en la Parte VII: cómo auditarlos y medirlos.
 
@@ -68,7 +68,7 @@ información personal. Además, lo que escribes en un chatbot puede guardarse y,
 usarse para mejorar los modelos. En Europa, el Reglamento General de Protección de Datos se aplica
 también a la IA.
 
-- [Módulo 6 de esta parte](../06-uso-responsable/README.md): qué información no compartir con un
+- [Módulo 6 de esta parte](../06-uso-responsable/01-que-no-compartir-con-un-asistente.md): qué información no compartir con un
   asistente.
 - [Privacidad, legislación y propiedad intelectual](../../03-datos/06-privacidad-legislacion-y-propiedad-intelectual/README.md),
   en la Parte III: el reglamento aplicado a la IA.
@@ -82,7 +82,7 @@ hay un debate abierto sobre de quién es, si es de alguien, lo que genera una IA
 problema usando solo materiales de dominio público o con licencia abierta, como verás en el propio
 diseño de *El Bestiario*.
 
-- [Módulo 6 de esta parte](../06-uso-responsable/README.md): nociones básicas sobre el contenido
+- [Módulo 6 de esta parte](../06-uso-responsable/06-propiedad-intelectual-del-contenido-generado.md): nociones básicas sobre el contenido
   generado.
 - [Privacidad, legislación y propiedad intelectual](../../03-datos/06-privacidad-legislacion-y-propiedad-intelectual/README.md),
   en la Parte III: licencias de datos y modelos.

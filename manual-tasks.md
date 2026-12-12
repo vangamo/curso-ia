@@ -504,3 +504,8 @@ pantalla" del `piloto.md` de este change.
 - [ ] `01-05-04` Comprobar en Make, Zapier, n8n, Power Automate e IFTTT los datos de la tabla de plataformas, tomados de su ayuda y sus páginas de precios
 - [ ] `01-05-09` Hacer la práctica en Make con el flujo de propuestas de criatura y anotar en `piloto.md` el tiempo real y las etiquetas de los módulos que no coincidan con la lección
 - [ ] `01-05-09` Una semana después, comprobar que tu automatización sigue activa y anotar cuántas ejecuciones y créditos ha gastado
+- [ ] `01-05-04` Comprobar en el editor de Make el texto exacto del botón para ejecutar una vez y del interruptor de programación, y anotarlo en la ficha del esquema de la lección 04
+- [ ] `01-05-04` Confirmar el país de Make (su web solo dice "Celonis, Inc."; la lección dice "República Checa, hoy parte de Celonis") y corregir la tabla si no es así
+- [ ] `01-05-04` Comprobar si las funciones de IA de IFTTT (resumir, traducir, AI Agent) están en su plan gratuito y completar la tabla de las lecciones 04 y 06
+- [ ] `01-05-06` Comprobar en el panel del módulo *Simple Text Prompt* de Make los nombres de sus campos (conexión, modelo, *prompt*) y si tiene un campo de formato de respuesta, y anotarlos en la ficha del esquema de la lección 06
+- [ ] `01-05-06` Confirmar en la ayuda de Make AI Toolkit el límite semanal de 200.000 tokens de entrada del plan gratuito, que solo se vio en el extracto del buscador, y corregir la lección si ha cambiado

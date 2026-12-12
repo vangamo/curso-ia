@@ -302,6 +302,12 @@ Detective*.
 regiones con sus criaturas y las indicaciones para que el alumno amplíe el canon o cree su propio
 mundo con IA.
 
+- **Fichas de criatura.** Cada criatura del canon tiene una ficha en
+  [`proyectos/el-bestiario/criaturas/`](../proyectos/el-bestiario/criaturas/_plantilla.md), con los
+  datos de la tradición (`tradicion`) separados de los datos de juego (`juego`). Si una lección
+  necesita los datos de una criatura, enlaza su ficha. Si añades una criatura al canon, crea su ficha
+  con la plantilla: los datos de `tradicion` tienen que poder comprobarse en las fuentes que cita, y
+  los de `juego` no se presentan nunca como datos de la tradición.
 - **Enlaza el canon, no lo copies.** Si una lección necesita la premisa o una criatura, enlaza el
   material de `proyectos/el-bestiario/`. Si tu lección necesita material nuevo que usarán otras
   lecciones, añádelo a esa carpeta y actualiza su `README.md`. El material de una sola práctica va

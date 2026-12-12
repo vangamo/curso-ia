@@ -215,3 +215,78 @@ Módulo 1. Cópialos en "Formularios pendientes del Módulo 1" de `piloto.md`.
 - [ ] `01-01-13` Revisar "Repaso: Qué es la IA hoy" y anotar tus comentarios
 - [ ] `01-01-03` Revisar el dibujo `img/03-tipos-de-ia.svg` en la página publicada
 - [ ] `01-01-06` Revisar el dibujo `img/06-ventana-de-contexto.svg` en la página publicada
+
+# Módulo 3 de la Parte I: Prompting de usuario
+
+Change: `openspec/changes/desarrollar-p1-m3-prompting-de-usuario/` (su `piloto.md`). No hay
+revisión temprana: entrega las lecciones cuando estén redactadas.
+
+## Módulo 3: entregar las lecciones a los lectores
+
+### Lector E
+
+- [ ] `01-03-01` Entregar "Anatomía de un buen prompt" al Lector E
+- [ ] `01-03-02` Entregar "Rol y tarea" al Lector E
+- [ ] `01-03-03` Entregar "Contexto" al Lector E
+- [ ] `01-03-04` Entregar "Ejemplos" al Lector E
+- [ ] `01-03-05` Entregar "Formato de salida" al Lector E
+- [ ] `01-03-06` Entregar "Iterar sobre las respuestas" al Lector E
+- [ ] `01-03-07` Entregar "Errores comunes" al Lector E
+- [ ] `01-03-08` Entregar "Tu biblioteca de prompts" al Lector E
+- [ ] `01-03-09` Entregar "Crea tu biblioteca de prompts" al Lector E
+- [ ] `01-03-10` Entregar "Repaso: Prompting de usuario" al Lector E
+
+### Lector A
+
+- [ ] `01-03-01` Entregar "Anatomía de un buen prompt" al Lector A
+- [ ] `01-03-02` Entregar "Rol y tarea" al Lector A
+- [ ] `01-03-03` Entregar "Contexto" al Lector A
+- [ ] `01-03-04` Entregar "Ejemplos" al Lector A
+- [ ] `01-03-05` Entregar "Formato de salida" al Lector A
+- [ ] `01-03-06` Entregar "Iterar sobre las respuestas" al Lector A
+- [ ] `01-03-07` Entregar "Errores comunes" al Lector A
+- [ ] `01-03-08` Entregar "Tu biblioteca de prompts" al Lector A
+- [ ] `01-03-09` Entregar "Crea tu biblioteca de prompts" al Lector A
+- [ ] `01-03-10` Entregar "Repaso: Prompting de usuario" al Lector A
+
+## Módulo 3: recoger los formularios de los lectores
+
+### Lector E
+
+- [ ] `01-03-01` Recoger el formulario del Lector E sobre "Anatomía de un buen prompt" y pasarlo a `piloto.md`
+- [ ] `01-03-02` Recoger el formulario del Lector E sobre "Rol y tarea" y pasarlo a `piloto.md`
+- [ ] `01-03-03` Recoger el formulario del Lector E sobre "Contexto" y pasarlo a `piloto.md`
+- [ ] `01-03-04` Recoger el formulario del Lector E sobre "Ejemplos" y pasarlo a `piloto.md`
+- [ ] `01-03-05` Recoger el formulario del Lector E sobre "Formato de salida" y pasarlo a `piloto.md`
+- [ ] `01-03-06` Recoger el formulario del Lector E sobre "Iterar sobre las respuestas" y pasarlo a `piloto.md`
+- [ ] `01-03-07` Recoger el formulario del Lector E sobre "Errores comunes" y pasarlo a `piloto.md`
+- [ ] `01-03-08` Recoger el formulario del Lector E sobre "Tu biblioteca de prompts" y pasarlo a `piloto.md`
+- [ ] `01-03-09` Recoger el formulario del Lector E sobre "Crea tu biblioteca de prompts" y pasarlo a `piloto.md`
+- [ ] `01-03-10` Recoger el formulario del Lector E sobre "Repaso: Prompting de usuario" y pasarlo a `piloto.md`
+
+### Lector A
+
+- [ ] `01-03-01` Recoger el formulario del Lector A sobre "Anatomía de un buen prompt" y pasarlo a `piloto.md`
+- [ ] `01-03-02` Recoger el formulario del Lector A sobre "Rol y tarea" y pasarlo a `piloto.md`
+- [ ] `01-03-03` Recoger el formulario del Lector A sobre "Contexto" y pasarlo a `piloto.md`
+- [ ] `01-03-04` Recoger el formulario del Lector A sobre "Ejemplos" y pasarlo a `piloto.md`
+- [ ] `01-03-05` Recoger el formulario del Lector A sobre "Formato de salida" y pasarlo a `piloto.md`
+- [ ] `01-03-06` Recoger el formulario del Lector A sobre "Iterar sobre las respuestas" y pasarlo a `piloto.md`
+- [ ] `01-03-07` Recoger el formulario del Lector A sobre "Errores comunes" y pasarlo a `piloto.md`
+- [ ] `01-03-08` Recoger el formulario del Lector A sobre "Tu biblioteca de prompts" y pasarlo a `piloto.md`
+- [ ] `01-03-09` Recoger el formulario del Lector A sobre "Crea tu biblioteca de prompts" y pasarlo a `piloto.md`
+- [ ] `01-03-10` Recoger el formulario del Lector A sobre "Repaso: Prompting de usuario" y pasarlo a `piloto.md`
+
+## Módulo 3: revisión del autor
+
+- [ ] `01-03-01` Revisar "Anatomía de un buen prompt" y anotar tus comentarios
+- [ ] `01-03-02` Revisar "Rol y tarea" y anotar tus comentarios
+- [ ] `01-03-03` Revisar "Contexto" y anotar tus comentarios
+- [ ] `01-03-04` Revisar "Ejemplos" y anotar tus comentarios
+- [ ] `01-03-05` Revisar "Formato de salida" y anotar tus comentarios
+- [ ] `01-03-06` Revisar "Iterar sobre las respuestas" y anotar tus comentarios
+- [ ] `01-03-07` Revisar "Errores comunes" y anotar tus comentarios
+- [ ] `01-03-08` Revisar "Tu biblioteca de prompts" y anotar tus comentarios
+- [ ] `01-03-09` Revisar "Crea tu biblioteca de prompts" y anotar tus comentarios
+- [ ] `01-03-10` Revisar "Repaso: Prompting de usuario" y anotar tus comentarios
+- [ ] `01-03-09` Revisar las 22 fichas de criatura de `proyectos/el-bestiario/criaturas/`, sobre todo los atributos de juego y el nivel de desafío

@@ -43,12 +43,14 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Biblioteca de *prompts* | *Prompt library* | Colección ordenada de plantillas de *prompt* que ya sabes que funcionan, guardadas con su propósito y un ejemplo de resultado. |
 | Búsqueda web | *Web search* | Función de un *chatbot* que consulta páginas de internet y responde apoyándose en ellas, con enlaces a las fuentes. |
 
 ### C
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Cadena de pensamiento | *Chain of thought* | Técnica que pide al modelo escribir su razonamiento paso a paso antes de dar la respuesta. Los modelos de razonamiento lo hacen por su cuenta. |
 | *Chatbot* | *Chatbot* | Programa con el que conversas por escrito o por voz. Los actuales funcionan con un LLM. |
 | Contexto | *Context* | Información que recibe el modelo junto a tu pregunta, como la conversación anterior o un documento que has pegado, y en la que se apoya para responder. |
 | Conversación temporal | *Temporary chat* | Conversación que no se guarda en el historial ni crea recuerdos en la memoria del *chatbot*. Algunos productos la llaman de incógnito. |
@@ -58,6 +60,7 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | *Deepfake* | *Deepfake* | Imagen, audio o vídeo generado o manipulado con IA para que parezca real, por ejemplo una persona diciendo algo que nunca dijo. |
+| Delimitador | *Delimiter* | Marca, como unas etiquetas o comillas triples, que separa en un *prompt* el material de las instrucciones. |
 
 ### E
 
@@ -71,6 +74,8 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Fecha de corte | *Knowledge cutoff* | Fecha hasta la que llegan los datos con los que se entrenó un modelo. El modelo no conoce lo ocurrido después, salvo que se lo des o lo busque. |
+| *Few-shot* | *Few-shot* | Técnica que incluye en el *prompt* varios ejemplos del resultado esperado. Con un ejemplo se llama *one-shot*, y sin ninguno, *zero-shot*. |
+| Formato de salida | *Output format* | Forma que se pide a la respuesta del modelo: tipo de texto, longitud, tono y estructura. |
 
 ### G
 
@@ -123,6 +128,8 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Parámetro | *Parameter* | Cada uno de los números que un modelo ajusta durante el entrenamiento. El tamaño de un modelo se mide por su número de parámetros. |
+| Plantilla de *prompt* | *Prompt template* | *Prompt* reutilizable con partes fijas y huecos con nombre para lo que cambia en cada uso. |
+| *Prompt* | *Prompt* | Texto con el que se le pide algo a un modelo. Incluye el mensaje y todo lo que el modelo recibe con él, como la conversación anterior, los documentos o las instrucciones guardadas. |
 | Proyecto | *Project* | Espacio de un *chatbot* que agrupa las conversaciones de un tema y les da a todas los mismos documentos e instrucciones. Algunos productos lo llaman de otra forma, como cuaderno. |
 
 ### R
@@ -130,6 +137,7 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Red neuronal | *Neural network* | Modelo formado por muchas unidades sencillas conectadas en capas, que ajustan sus conexiones a partir de ejemplos. Se inspira de forma libre en el cerebro. |
+| Rol | *Role* | Punto de vista o perfil desde el que se pide al modelo que responda, como "editor de una revista" o "técnico de soporte". |
 
 ### S
 

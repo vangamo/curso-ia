@@ -61,7 +61,7 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
-| LLM (modelo de lenguaje grande) | *Large language model* | Modelo de lenguaje entrenado con cantidades enormes de texto. Es el tipo de modelo que hay detrás de los *chatbots* actuales. |
+| LLM | *Large language model* | Modelo de lenguaje de gran tamaño, entrenado con cantidades enormes de texto. En castellano no hay una traducción asentada. Es el tipo de modelo que hay detrás de los *chatbots* actuales. |
 
 ### M
 

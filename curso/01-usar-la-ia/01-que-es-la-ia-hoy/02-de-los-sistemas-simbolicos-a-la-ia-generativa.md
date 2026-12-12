@@ -1,6 +1,6 @@
 ---
 id: 01-01-02
-titulo: "De los sistemas simbólicos a la IA generativa"
+titulo: 'De los sistemas simbólicos a la IA generativa'
 parte: 01
 modulo: 01
 nivel: basico
@@ -34,9 +34,10 @@ bien la IA actual y qué no.
 
 ### Primera etapa: las reglas (años 50 a 80)
 
-En 1950, el matemático Alan Turing se preguntó si una máquina podría pensar y propuso una prueba: si
-en una conversación por escrito no distingues a la máquina de una persona, la máquina se comporta de
-forma inteligente. En 1956, un grupo de investigadores se reunió en la Universidad de Dartmouth, en
+En 1950, el matemático Alan Turing se preguntó si una máquina podría pensar y propuso una prueba,
+conocida hoy como la [prueba de Turing](https://es.wikipedia.org/wiki/Prueba_de_Turing): si en una
+conversación por escrito no distingues a la máquina de una persona, la máquina se comporta de forma
+inteligente. En 1956, un grupo de investigadores se reunió en la Universidad de Dartmouth, en
 Estados Unidos, y bautizó el campo como **inteligencia artificial**.
 
 La idea dominante de esa época era que el pensamiento consiste en manipular símbolos siguiendo
@@ -46,10 +47,29 @@ Una persona experta escribía las reglas y la máquina las aplicaba sin cansarse
 - "Si el paciente tiene fiebre y una infección bacteriana, recomienda este antibiótico."
 - "Si la pieza está amenazada y no está protegida, muévela."
 
+Con reglas se construyó también el primer chatbot. En 1966, Joseph Weizenbaum presentó
+[ELIZA](https://es.wikipedia.org/wiki/ELIZA), un programa que imitaba a un psicoterapeuta: buscaba
+palabras clave en tus frases y te las devolvía en forma de pregunta. Si escribías "estoy triste por
+mi madre", respondía algo como "¿por qué dices que estás triste por tu madre?". No entendía nada,
+pero mucha gente sintió que la escuchaba.
+
 En los años 70 y 80, este enfoque dio lugar a los **sistemas expertos**, programas con cientos o
-miles de reglas que ayudaban a diagnosticar enfermedades o a configurar equipos informáticos.
-Funcionaban bien en tareas acotadas, pero tenían un límite claro: alguien tenía que escribir cada
-regla. El mundo real tiene demasiados casos, y cada regla nueva podía chocar con las anteriores.
+miles de reglas que ayudaban a diagnosticar enfermedades o a configurar equipos informáticos. Si has
+jugado a [Akinator](https://es.wikipedia.org/wiki/Akinator), el genio que adivina en qué personaje
+estás pensando, has visto algo parecido: hace preguntas y va descartando opciones según tus
+respuestas. A diferencia de un sistema experto clásico, Akinator además aprende de las partidas de
+los jugadores.
+
+Las reglas llegaron también a los videojuegos. En los 80 se popularizaron las
+[aventuras conversacionales](https://es.wikipedia.org/wiki/Aventura_conversacional), juegos de texto
+como [Zork](https://es.wikipedia.org/wiki/Zork) o, en España, los de
+[Aventuras AD](https://es.wikipedia.org/wiki/Aventuras_AD), en los que escribías órdenes como "coge
+la llave" o "abre la puerta". El juego las interpretaba con reglas gramaticales escritas a mano, y
+si usabas una palabra que no estaba prevista, respondía que no te entendía.
+
+Todos estos sistemas funcionaban bien en tareas acotadas, pero tenían un límite claro: alguien tenía
+que escribir cada regla. El mundo real tiene demasiados casos, y cada regla nueva podía chocar con
+las anteriores.
 
 Las promesas iniciales fueron muy ambiciosas y los resultados no llegaron al ritmo esperado. La
 financiación se redujo en dos ocasiones, a mediados de los 70 y a finales de los 80. A esos periodos
@@ -59,12 +79,12 @@ de desencanto se les llama **inviernos de la IA**.
 
 La alternativa era darle la vuelta al problema: en lugar de escribir las reglas, darle a la máquina
 muchos ejemplos y dejar que encuentre los patrones por su cuenta. Es el **aprendizaje automático**
-(*machine learning*).
+(_machine learning_).
 
 Piensa en un filtro de correo no deseado. Con reglas, alguien tendría que escribir "si el mensaje
-contiene la palabra *gratis* y tres signos de exclamación, es *spam*", y los remitentes de *spam*
+contiene la palabra _gratis_ y tres signos de exclamación, es _spam_", y los remitentes de _spam_
 cambiarían las palabras al día siguiente. Con aprendizaje automático, el filtro analiza miles de
-mensajes ya marcados como deseados o no deseados y aprende qué combinaciones delatan el *spam*,
+mensajes ya marcados como deseados o no deseados y aprende qué combinaciones delatan el _spam_,
 incluidas algunas en las que ninguna persona habría pensado.
 
 En los años 90, el aumento de los datos disponibles y de la capacidad de cálculo hizo práctico este
@@ -77,17 +97,18 @@ Se inspira de forma muy libre en el cerebro: muchas unidades sencillas conectada
 ajustan sus conexiones a medida que ven ejemplos. Durante décadas fueron poco prácticas, porque
 necesitaban más datos y más cálculo de los que había.
 
-En 2012, una red neuronal de muchas capas ganó con gran ventaja un concurso de reconocimiento de
-imágenes, entrenada con más de un millón de fotos y con procesadores gráficos, los mismos chips que
-se usaban para los videojuegos. Fue el inicio de la popularidad del **aprendizaje profundo** (*deep
-learning*), llamado así por el número de capas de sus redes. En pocos años mejoró de forma enorme el
+En 2012, [AlexNet](https://es.wikipedia.org/wiki/AlexNet), una red neuronal de muchas capas creada
+por Alex Krizhevsky, Ilya Sutskever y Geoffrey Hinton en la Universidad de Toronto, ganó con gran
+ventaja ImageNet, un concurso de reconocimiento de imágenes. Se entrenó con más de un millón de fotos
+y con procesadores gráficos, los mismos chips que se usaban para los videojuegos. Fue el inicio de la popularidad del **aprendizaje profundo** (_deep
+learning_), llamado así por el número de capas de sus redes. En pocos años mejoró de forma enorme el
 reconocimiento de caras, la transcripción de voz y la traducción automática.
 
 ### Cuarta etapa: la IA generativa (2022)
 
 Hasta entonces, la mayoría de los sistemas reconocían o clasificaban: decían qué había en una foto o
-si un correo era *spam*. En 2017, un equipo de investigadores presentó una nueva arquitectura de red
-neuronal, el *Transformer*, muy eficaz para trabajar con texto. Sobre ella se construyeron modelos
+si un correo era _spam_. En 2017, un equipo de investigadores presentó una nueva arquitectura de red
+neuronal, el _Transformer_, muy eficaz para trabajar con texto. Sobre ella se construyeron modelos
 entrenados con enormes cantidades de texto, capaces de escribir textos nuevos.
 
 A finales de 2022, el lanzamiento de ChatGPT puso estos modelos al alcance de cualquiera, y ese
@@ -97,15 +118,16 @@ lugar de limitarse a clasificar el que ya existe.
 
 ### La línea temporal
 
-| Año | Hito |
-| --- | --- |
-| 1950 | Turing se pregunta si una máquina puede pensar y propone una prueba |
-| 1956 | La reunión de Dartmouth da nombre a la inteligencia artificial |
-| Años 70 y 80 | Auge de los sistemas expertos, basados en reglas, y dos inviernos de la IA |
-| Años 90 | Se populariza el aprendizaje automático: aprender patrones a partir de datos |
-| 2012 | Una red neuronal profunda gana un concurso de imágenes y despega el aprendizaje profundo |
-| 2017 | Se presenta la arquitectura *Transformer* |
-| 2022 | ChatGPT y los generadores de imágenes popularizan la IA generativa |
+| Año          | Hito                                                                                     |
+| ------------ | ---------------------------------------------------------------------------------------- |
+| 1950         | Turing se pregunta si una máquina puede pensar y propone una prueba                      |
+| 1956         | La reunión de Dartmouth da nombre a la inteligencia artificial                           |
+| 1966         | ELIZA, el primer chatbot, conversa siguiendo reglas                                      |
+| Años 70 y 80 | Auge de los sistemas expertos, basados en reglas, y dos inviernos de la IA               |
+| Años 90      | Se populariza el aprendizaje automático: aprender patrones a partir de datos             |
+| 2012         | Una red neuronal profunda gana un concurso de imágenes y despega el aprendizaje profundo |
+| 2017         | Se presenta la arquitectura _Transformer_                                                |
+| 2022         | ChatGPT y los generadores de imágenes popularizan la IA generativa                       |
 
 Fíjate en que cada etapa no sustituye a la anterior, sino que se suma a ella. Las reglas siguen
 existiendo, y la IA generativa es un tipo de aprendizaje profundo, que a su vez es un tipo de
@@ -116,15 +138,15 @@ siguiente.
 
 ### En el proyecto conductor
 
-Imagina que quieres que una máquina reconozca criaturas de *El Bestiario*. En cada etapa lo harías
+Imagina que quieres que una máquina reconozca criaturas de _El Bestiario_. En cada etapa lo harías
 de una forma distinta:
 
-| Etapa | Cómo lo harías |
-| --- | --- |
-| Reglas | Escribes reglas: "si tiene muchas cabezas y vive en una ciénaga, es una hidra". Funciona hasta que aparece una criatura que ninguna regla prevé. |
-| Aprendizaje automático | Le das cientos de fichas de criaturas ya clasificadas, con sus atributos, y aprende a clasificar fichas nuevas. |
-| Aprendizaje profundo | Le das miles de ilustraciones de criaturas y aprende a reconocerlas directamente en una imagen. |
-| IA generativa | Le pides que describa una criatura nueva para una región, y la escribe. |
+| Etapa                  | Cómo lo harías                                                                                                                                   |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Reglas                 | Escribes reglas: "si tiene muchas cabezas y vive en una ciénaga, es una hidra". Funciona hasta que aparece una criatura que ninguna regla prevé. |
+| Aprendizaje automático | Le das cientos de fichas de criaturas ya clasificadas, con sus atributos, y aprende a clasificar fichas nuevas.                                  |
+| Aprendizaje profundo   | Le das miles de ilustraciones de criaturas y aprende a reconocerlas directamente en una imagen.                                                  |
+| IA generativa          | Le pides que describa una criatura nueva para una región, y la escribe.                                                                          |
 
 ### En el mundo real
 

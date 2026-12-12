@@ -1,6 +1,6 @@
 ---
 id: 01-01-04
-titulo: "Predecir la siguiente palabra"
+titulo: 'Predecir la siguiente palabra'
 parte: 01
 modulo: 01
 nivel: basico
@@ -27,8 +27,10 @@ texto más plausible.
 
 ## Explicación
 
-Detrás de cada chatbot hay un **modelo de lenguaje grande**, o **LLM** por sus siglas en inglés
-(*large language model*). Para usarlo bien no necesitas saber cómo está construido por dentro, pero
+Detrás de cada chatbot hay un **LLM**, siglas del inglés _large language model_: un modelo de
+lenguaje de gran tamaño, entrenado con cantidades enormes de texto. En castellano no hay una
+traducción asentada, y verás "modelo de lenguaje grande", "gran modelo de lenguaje" o "modelo
+extenso de lenguaje", así que en este curso usamos las siglas, como hace el sector. Para usarlo bien no necesitas saber cómo está construido por dentro, pero
 sí entender qué hace. Y lo que hace es, en el fondo, sorprendentemente sencillo de describir.
 
 ### Un autocompletar muy potente
@@ -41,13 +43,13 @@ Un LLM hace lo mismo, a una escala enormemente mayor. Recibe un texto y calcula,
 posible, la probabilidad de que sea la siguiente. Por ejemplo, ante el texto "El basilisco petrifica
 con su...", podría calcular algo así:
 
-| Siguiente palabra | Probabilidad |
-| --- | --- |
-| mirada | 74 % |
-| aliento | 9 % |
-| veneno | 6 % |
-| canto | 1 % |
-| (el resto de palabras) | 10 % |
+| Siguiente palabra      | Probabilidad |
+| ---------------------- | ------------ |
+| mirada                 | 74 %         |
+| aliento                | 9 %          |
+| veneno                 | 6 %          |
+| canto                  | 1 %          |
+| (el resto de palabras) | 10 %         |
 
 Las cifras son ilustrativas: cada modelo calcula las suyas. Lo importante es la idea: el modelo no
 "sabe" qué hace el basilisco, sino qué palabras suelen aparecer detrás de esa frase en los textos que
@@ -91,6 +93,12 @@ que ha comprobado. Casi siempre coincide, porque los textos con los que aprendi�
 información correcta. Pero cuando no tiene el dato, sigue escribiendo igual de seguro, con lo que
 parezca más plausible.
 
+Los chatbots actuales se equivocan menos por este motivo que los de hace unos años, sobre todo por
+dos cambios: muchos buscan en internet o en tus documentos antes de responder, y se entrenan para
+reconocer cuándo no saben algo. Pero el mecanismo de fondo sigue siendo la predicción, así que el
+riesgo se reduce, no desaparece. Lo verás con detalle en la lección
+[Alucinaciones](07-alucinaciones.md).
+
 **La misma pregunta puede dar respuestas distintas.** El modelo no siempre elige la palabra más
 probable: elige al azar entre las candidatas, dando más oportunidades a las más probables. Así las
 respuestas suenan más naturales y variadas. Por eso, si repites la misma pregunta, la respuesta
@@ -105,7 +113,7 @@ trozos de palabras. Lo verás en la lección siguiente.
 
 Vuelve a la tabla del basilisco. La palabra más probable es "mirada", y casi todos los modelos
 escribirían "El basilisco petrifica con su mirada". Sin embargo, en el
-[canon de *El Bestiario*](../../../proyectos/el-bestiario/README.md#las-islas-áureas-tradición-grecorromana),
+[canon de _El Bestiario_](../../../proyectos/el-bestiario/README.md#las-islas-áureas-tradición-grecorromana),
 que sigue a Plinio el Viejo, el basilisco no petrifica: **mata** con la mirada. La idea de que
 convierte en piedra se ha difundido mucho en obras más recientes, y por eso es la continuación que el
 modelo ha visto más veces.
@@ -121,7 +129,7 @@ modelos aciertan casi siempre, porque han visto esas fórmulas millones de veces
 
 ### Contraejemplo: cuando no hay respuesta
 
-Pide a un chatbot que complete "El autor del compendio *El Bestiario* de Confluencia es...". No hay
+Pide a un chatbot que complete "El autor del compendio _El Bestiario_ de Confluencia es...". No hay
 ningún autor: el canon no lo dice. Pero detrás de "El autor de... es" lo más probable es un nombre
 propio, así que el modelo puede escribir uno con toda naturalidad. La predicción funciona igual
 cuando el dato existe y cuando no existe. Esto tiene nombre, alucinación, y lo verás en su propia
@@ -129,13 +137,29 @@ lección.
 
 ## Pruébalo
 
-Abre una nota en el móvil y escribe "El basilisco". Después, pulsa diez veces seguidas la sugerencia
-central del teclado.
+Calcula unos 5 minutos.
 
-Obtendrás una frase que suena a castellano, pero que probablemente no dice nada con sentido. El
-teclado predice solo a partir de las últimas palabras y con muy poco entrenamiento. Un LLM hace lo
-mismo, pero teniendo en cuenta todo el texto anterior y con un entrenamiento enormemente mayor. La
-diferencia de escala es lo que convierte un juguete en una herramienta.
+1. **Con el teclado del móvil.** Abre una nota y escribe "El basilisco". Después, pulsa diez veces
+   seguidas la sugerencia central del teclado.
+
+   Obtendrás una frase que suena a castellano, pero que probablemente no dice nada con sentido. El
+   teclado predice solo a partir de las últimas palabras y con muy poco entrenamiento. Un LLM hace
+   lo mismo, pero teniendo en cuenta todo el texto anterior y con un entrenamiento enormemente
+   mayor. La diferencia de escala es lo que convierte un juguete en una herramienta.
+
+2. **Con un chatbot.** Un chatbot no te muestra sus probabilidades, pero puedes pedirle que complete
+   una frase. Abre una conversación nueva y escribe:
+
+   ```text
+   Completa cada frase con la continuación que te parezca más natural, sin explicaciones:
+   1. Quedo a la espera de su
+   2. El basilisco petrifica con su
+   3. El autor del compendio El Bestiario de Confluencia es
+   ```
+
+   Fíjate en las dos primeras: son las continuaciones más frecuentes. En la tercera, comprueba si se
+   inventa un nombre o si te dice que no lo sabe. Si repites la petición en otra conversación nueva,
+   puede que la tercera respuesta cambie.
 
 ## Resumen
 

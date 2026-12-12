@@ -20,15 +20,16 @@ Las tareas marcadas con **(autor)** las hace el autor del curso; el resto las pr
 ## 3. Preparación del piloto
 
 - [x] 3.1 Crear `piloto.md` en la carpeta del change con la plantilla de ficha de medición (métricas de la decisión 2), la tabla de reglas de decisión (decisión 3), el formulario común de lectores (decisión 4, con lectores anónimos "Lector A, B, C..." y su perfil) y la sección vacía "Para el siguiente change"; verificar que contiene todas las métricas, reglas y campos del formulario del diseño
-- [ ] 3.2 **(autor)** Reunir a los lectores sin perfil técnico y registrarlos en `piloto.md` como "Lector A, B, C..." con su perfil, sin nombres; verificar que hay al menos dos lectores no técnicos además del autor
+- [x] 3.2 **(autor)** Reunir a los lectores y registrarlos en `piloto.md` como "Lector A, B, C..." con su perfil, sin nombres; verificar que hay al menos un lector no técnico además del autor. El autor decidió en la revisión temprana cerrar el piloto con dos lectores (uno no técnico y uno técnico júnior), porque no encuentra más; si aparecen más lectores, sus comentarios se incorporan más adelante, fuera del piloto
 
 ## 4. Lecciones de la revisión temprana
 
 - [x] 4.1 Redactar `01-tres-chatbots-una-pregunta.md` (`practica`): la misma pregunta sobre *El Bestiario* a varios chatbots en dos rondas, sin contexto y con la premisa enlazada desde `proyectos/el-bestiario/`, con los tres tipos de respuesta previstos (admite que no sabe, se va a otra obra, inventa) y la lección que explica cada uno; añadir sus términos a `curso/glosario.md` y rellenar su ficha en `piloto.md`; verificar el escenario "Gancho práctico", el *frontmatter* completo y que la ficha incluye minutos de actividad
 - [x] 4.2 Redactar `02-de-los-sistemas-simbolicos-a-la-ia-generativa.md`, con la línea temporal en Markdown y las fechas en que se populariza cada nivel (años 50, años 90, 2012, 2022); añadir sus términos al glosario y rellenar su ficha; verificar que las fechas coinciden con la ficha del dibujo de la lección 03 en el diseño
 - [x] 4.3 Redactar `04-predecir-la-siguiente-palabra.md`, con el ejemplo "El basilisco petrifica con su..." y su tabla de probabilidades en Markdown; añadir sus términos al glosario y rellenar su ficha (incluido si pedía dibujo o interacción); verificar que los `prerrequisitos` siguen el criterio conceptual
-- [ ] 4.4 **(autor)** Entregar las lecciones 01, 02 y 04 a los lectores y pasar sus formularios a `piloto.md`; verificar que cada lección tiene al menos un formulario de un lector no técnico
-- [ ] 4.5 Hacer la revisión temprana: completar las fichas de 01, 02 y 04 con el tiempo medido y las dificultades, aplicar las reglas de decisión y, si alguna se activa, ajustar la plantilla, la guía y las tres lecciones antes de seguir; verificar que `piloto.md` registra qué reglas se activaron y qué se cambió
+- [x] 4.4 **(autor)** Entregar las lecciones 01, 02 y 04 a los lectores y pasar sus formularios a `piloto.md`; verificar que cada lección tiene al menos un formulario de un lector no técnico
+- [x] 4.5 Hacer la revisión temprana: completar las fichas de 01, 02 y 04 con el tiempo medido y las dificultades, aplicar las reglas de decisión y, si alguna se activa, ajustar la plantilla, la guía y las tres lecciones antes de seguir; verificar que `piloto.md` registra qué reglas se activaron y qué se cambió
+- [x] 4.6 Redactar `00-si-nunca-has-usado-un-chatbot.md` (`herramienta`, `volatil`), decidida en la revisión temprana: qué es un chatbot, opciones de Estados Unidos, Europa y China, cómo funciona para el usuario, cómo empezar a usarlo y tipos de resultados; enlazarla desde la lección 01 en lugar de nombrar chatbots allí, y rellenar su ficha; verificar el escenario "Lecciones del módulo" y que la lección 01 ya no nombra chatbots concretos
 
 ## 5. Resto de lecciones del módulo
 
@@ -41,7 +42,7 @@ Las tareas marcadas con **(autor)** las hace el autor del curso; el resto las pr
 - [ ] 5.7 Redactar `10-quien-es-quien-hoy.md` (`herramienta`, `volatil`, con fecha `revisado`), con los modelos y proveedores concretos; glosario y ficha; verificar el escenario "Concepto y herramienta en el panorama de modelos"
 - [ ] 5.8 Redactar `11-impacto-en-el-trabajo.md`; glosario y ficha; verificar que no se solapa con el Módulo 6 ni con la Parte VII y anotar en la ficha los solapes detectados
 - [ ] 5.9 Redactar `12-impacto-en-la-sociedad.md`, de forma descriptiva y con enlaces al módulo o la parte donde se desarrolla cada fenómeno, sin adelantar su contenido; glosario y ficha; verificar el escenario "Límite del impacto en la sociedad"
-- [ ] 5.10 Redactar `13-repaso.md` con `editorial/plantilla-repaso.md`, con al menos una pregunta por lección y las soluciones al final; verificar que cada lección 01 a 12 tiene al menos una pregunta
+- [ ] 5.10 Redactar `13-repaso.md` con `editorial/plantilla-repaso.md`, con al menos una pregunta por lección y las soluciones al final; verificar que cada lección 00 a 12 tiene al menos una pregunta
 
 ## 6. Dibujos de las lecciones 03 y 06
 
@@ -52,14 +53,14 @@ Las tareas marcadas con **(autor)** las hace el autor del curso; el resto las pr
 
 ## 7. Índice del módulo y glosario
 
-- [ ] 7.1 Actualizar `curso/01-usar-la-ia/01-que-es-la-ia-hoy/README.md` con la lista ordenada de las 13 lecciones enlazadas; verificar que coincide con el escenario "Lecciones del módulo" y que ningún enlace está roto
+- [ ] 7.1 Actualizar `curso/01-usar-la-ia/01-que-es-la-ia-hoy/README.md` con la lista ordenada de las 14 lecciones enlazadas, de la 00 a la 13; verificar que coincide con el escenario "Lecciones del módulo" y que ningún enlace está roto
 - [ ] 7.2 Revisar `curso/glosario.md`: orden alfabético, término en inglés y definición en todas las entradas, y enlaces desde las lecciones; verificar que el recuento de términos coincide con la suma de las fichas
-- [ ] 7.3 Revisar los `prerrequisitos` de las 13 lecciones como conjunto; verificar que todos usan identificadores `01-01-LL` existentes, que no hay ciclos y que ninguno es solo la lección anterior sin dependencia conceptual
+- [ ] 7.3 Revisar los `prerrequisitos` de las 14 lecciones como conjunto; verificar que todos usan identificadores `01-01-LL` existentes, que no hay ciclos y que ninguno es solo la lección anterior sin dependencia conceptual
 
 ## 8. Revisión final del piloto
 
 - [ ] 8.1 **(autor)** Entregar el módulo completo a los lectores y pasar sus formularios a `piloto.md`; verificar que todas las lecciones tienen formularios
-- [ ] 8.2 Completar las fichas con el tiempo medido y las dificultades, y hacer la revisión de módulo: cobertura (cada tema de la spec con lección y el repaso con una pregunta por lección), distribución de tamaños, solapes con el Módulo 6, la Parte V y la Parte VII, esfuerzo total y comparación de la velocidad de 200 palabras por minuto con el tiempo medido; verificar que `piloto.md` recoge cada punto
+- [ ] 8.2 Completar las fichas con el tiempo medido y las dificultades, y hacer la revisión de módulo: cobertura (cada tema de la spec con lección y el repaso con una pregunta por lección), distribución de tamaños, solapes con el Módulo 6, la Parte V y la Parte VII, esfuerzo total y comparación de la velocidad de referencia de 150 palabras por minuto con el tiempo medido; verificar que `piloto.md` recoge cada punto
 - [ ] 8.3 Aplicar las reglas de decisión del diseño y registrar en `piloto.md` cada señal activada y la decisión tomada; si una decisión cambia la lista de lecciones, actualizar la delta de `parte-1-usar-la-ia`; verificar que cada señal activada tiene su decisión
 - [ ] 8.4 Incorporar las reglas nuevas a las deltas de las specs transversales, a la guía de estilo y a las plantillas, y aplicarlas a las lecciones del módulo; verificar que ninguna lección incumple las reglas añadidas
 - [ ] 8.5 Decidir el tipo de fichero definitivo de los diagramas y actualizar el requisito "Imágenes y diagramas" de la delta de `estructura-curso` y la guía de estilo; verificar que ambos dicen lo mismo y dejan de presentar el reparto como provisional

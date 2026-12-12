@@ -24,7 +24,7 @@ Recursos relacionados:
 - [ ] Tiene las secciones de la plantilla y "Pruébalo" si es de tipo `practica`.
 - [ ] Hay varios ejemplos: del proyecto conductor, del mundo real y, si ayuda, un contraejemplo.
 - [ ] Las prácticas de proyecto conductor incluyen el recuadro "En tu empresa, esto es...".
-- [ ] Las prácticas que usan contenido concreto del canon incluyen el aviso "Si trabajas con tu propio mundo...".
+- [ ] Desde el Módulo 3 de la Parte I, las prácticas que usan contenido concreto del canon incluyen el aviso "Si trabajas con tu propio mundo...".
 - [ ] Las imágenes están en `img/`, llevan texto alternativo y son editables.
 - [ ] Todo el material externo tiene licencia limpia y su atribución.
 
@@ -137,7 +137,9 @@ Además:
 
 - **Una lección, un concepto.** Si necesitas desarrollar una segunda idea principal, divide la
   lección en dos.
-- **Extensión.** Entre 5 y 15 minutos de lectura.
+- **Extensión.** Entre 5 y 15 minutos de lectura. A la velocidad de referencia de 150 palabras por
+  minuto, entre 750 y 2.250 palabras, sin contar el *frontmatter* ni los comentarios. El tiempo de
+  las actividades de "Pruébalo" va aparte y se indica en la propia actividad.
 - **Ruta.** `curso/NN-parte/NN-modulo/NN-leccion.md`, con *slugs* en castellano, en minúsculas, sin
   tildes y separados por guiones.
 - **Markdown o MDX.** Las lecciones son `.md`. Usa `.mdx` solo si la lección necesita un componente
@@ -239,16 +241,18 @@ mundo con IA.
 - **Todas las prácticas funcionan con el canon.** Escribe cada práctica para el canon. Si el alumno
   lo amplía o lo sustituye por un mundo propio, adaptar la práctica es responsabilidad suya, y el
   curso no ofrece versiones alternativas de ninguna práctica.
-- **Aviso en las prácticas ligadas al canon.** Si una práctica usa contenido concreto del canon,
-  como nombres, fichas o datos de criaturas, incluye dentro de "Pruébalo" este recuadro, con el
-  mismo formato que "En tu empresa, esto es...":
+- **Aviso en las prácticas ligadas al canon.** A partir del Módulo 3 de la Parte I, donde el alumno
+  aprende a ampliar el canon, si una práctica usa contenido concreto del canon, como nombres, fichas
+  o datos de criaturas, incluye dentro de "Pruébalo" este recuadro, con el mismo formato que "En tu
+  empresa, esto es...":
 
   ```markdown
   > **Si trabajas con tu propio mundo...**
   > Esta práctica usa criaturas y datos concretos del canon. Tendrás que adaptarla a tu versión.
   ```
 
-  Si la práctica funciona con cualquier mundo de fantasía, no lleva ningún aviso.
+  Si la práctica funciona con cualquier mundo de fantasía, o es de los Módulos 1 o 2 de la Parte I,
+  no lleva ningún aviso.
 
 ## Licencia limpia de los materiales
 

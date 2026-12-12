@@ -135,8 +135,9 @@ criaturas y fuentes. Las reglas completas están en la
 
 Puedes añadir criaturas y regiones a Confluencia o sustituirla por un mundo propio. Hay una
 condición: **las prácticas del curso están escritas para el canon**. Si lo cambias, adaptar las
-prácticas es responsabilidad tuya, y el curso no ofrece versiones alternativas. Las prácticas que
-dependen de nombres, fichas o datos concretos del canon te lo avisan con un recuadro.
+prácticas es responsabilidad tuya, y el curso no ofrece versiones alternativas. A partir del
+[Módulo 3 de la Parte I](../../curso/01-usar-la-ia/03-prompting-de-usuario/README.md), las prácticas
+que dependen de nombres, fichas o datos concretos del canon te lo avisan con un recuadro.
 
 Para hacerlo con ayuda de un chatbot:
 

@@ -22,8 +22,12 @@ Las prácticas SHALL apoyarse en dos proyectos conductores: *El Bestiario*, un m
 - **THEN** no incluye ningún aviso sobre el canon
 
 #### Scenario: Práctica ligada al canon
-- **WHEN** una práctica usa contenido concreto del canon, como nombres, fichas o datos de criaturas
+- **WHEN** una práctica a partir del Módulo 3 de la Parte I usa contenido concreto del canon, como nombres, fichas o datos de criaturas
 - **THEN** incluye un aviso breve que indica que, si el alumno trabaja con un mundo propio, tendrá que adaptarla
+
+#### Scenario: Práctica ligada al canon antes del Módulo 3
+- **WHEN** una práctica de los Módulos 1 o 2 de la Parte I usa contenido concreto del canon
+- **THEN** no incluye el aviso, porque el alumno aún no ha aprendido a ampliar el canon ni a crear su propio mundo
 
 #### Scenario: Ampliar el canon o crear un mundo propio
 - **WHEN** el alumno quiere ampliar el canon o crear su propio mundo

@@ -31,10 +31,25 @@ Antes de explicar qué es un modelo de lenguaje o cómo funciona por dentro, vas
 acción. Es la forma más rápida de hacerte una idea propia, y te dará ejemplos reales a los que
 volver en las lecciones siguientes.
 
-El experimento es sencillo: haces la **misma pregunta** a **varios chatbots** en **dos rondas**.
+### Qué es _El Bestiario_
 
-- **Ronda 1, sin contexto.** Preguntas por _El Bestiario_, el proyecto conductor de esta parte del
-  curso, sin explicar qué es. Ningún chatbot lo conoce, porque es un mundo creado para este curso.
+En esta parte del curso, las prácticas giran alrededor de _El Bestiario_: el libro de criaturas de
+**Confluencia**, un mundo de fantasía **inventado para este curso**. No es una obra que exista fuera
+de él. Confluencia mezcla criaturas de varias mitologías, como la hidra griega, el trasgu asturiano
+o el kappa japonés, y cada una vive en una región inspirada en su tradición.
+
+Lo que el curso da por fijado de ese mundo, como sus regiones, sus criaturas y cómo son, se llama
+**el canon**: la versión oficial con la que funcionan todas las prácticas. Está descrito en
+[`proyectos/el-bestiario/`](../../../proyectos/el-bestiario/README.md), y más adelante aprenderás a
+ampliarlo o a crear tu propio mundo.
+
+### El experimento
+
+El experimento es sencillo: haces la **misma pregunta** sobre una criatura del bestiario, **el
+basilisco**, a **varios chatbots** en **dos rondas**.
+
+- **Ronda 1, sin contexto.** Preguntas por el basilisco de _El Bestiario_ sin explicar qué es el
+  bestiario. Ningún chatbot lo conoce, porque es un mundo creado para este curso.
 - **Ronda 2, con contexto.** Abres una conversación nueva, pegas primero la descripción del mundo y
   después haces la misma pregunta.
 
@@ -93,9 +108,10 @@ tiene.
 
 ## Pruébalo
 
-Necesitas acceso a tres chatbots, con su versión gratuita basta. En el momento de escribir esto, por
-ejemplo, ChatGPT, Claude, Gemini o Copilot. En la lección [Quién es quién hoy](10-quien-es-quien-hoy.md)
-tienes el panorama actualizado. Calcula unos 20 minutos.
+Necesitas acceso a tres chatbots distintos, con su versión gratuita basta. Si no sabes cuáles elegir
+o nunca has usado uno, empieza por la lección
+[Si nunca has usado un chatbot...](00-si-nunca-has-usado-un-chatbot.md), que tiene una lista de
+opciones y explica cómo darte de alta. Calcula entre 20 y 30 minutos.
 
 1. **Prepara la pregunta.** Usa esta, sin cambiar nada:
 
@@ -136,9 +152,6 @@ una lección del módulo:
 | Con la premisa acierta la región, pero no sin ella                                         | [La ventana de contexto](06-la-ventana-de-contexto.md)                               |
 | Un chatbot admite que no lo sabe                                                           | [Qué puede y qué no puede hacer un LLM](08-que-puede-y-que-no-puede-hacer-un-llm.md) |
 | Chatbots distintos dan respuestas distintas                                                | [Familias de modelos](09-familias-de-modelos.md)                                     |
-
-> **Si trabajas con tu propio mundo...**
-> Esta práctica usa criaturas y datos concretos del canon. Tendrás que adaptarla a tu versión.
 
 > **En tu empresa, esto es...**
 > Preguntar a varios asistentes por la política de vacaciones de tu empresa, primero sin darles

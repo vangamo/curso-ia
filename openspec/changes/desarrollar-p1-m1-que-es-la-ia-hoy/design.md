@@ -11,7 +11,7 @@ La motivación está en `proposal.md`, en la sección "Por qué". El punto de pa
 ## Objetivos / Fuera de alcance
 
 **Objetivos:**
-- Redactar las 13 lecciones del módulo y crear el canon mínimo de *El Bestiario*, de forma que cumplan las specs modificadas por este change.
+- Redactar las 14 lecciones del módulo y crear el canon mínimo de *El Bestiario*, de forma que cumplan las specs modificadas por este change.
 - Medir el piloto con datos comparables para que la revisión final decida con criterios fijados de antemano, y no por impresiones.
 - Fijar los formatos visuales del curso con un caso real antes de que los usen los demás módulos.
 
@@ -33,7 +33,7 @@ Al terminar cada lección se rellena una ficha en `piloto.md`, dentro de la carp
 
 | Métrica | Cómo se obtiene |
 | --- | --- |
-| Palabras y minutos de lectura | Recuento sin *frontmatter* ni comentarios, a 200 palabras por minuto |
+| Palabras y minutos de lectura | Recuento sin *frontmatter* ni comentarios, a 150 palabras por minuto |
 | Minutos de actividad (solo prácticas) | Estimación al hacer la actividad, aparte del tiempo de lectura |
 | ¿Un solo concepto? | Sí, o qué segunda idea apareció |
 | Secciones forzadas | Las que se rellenaron por cumplir la plantilla |
@@ -46,7 +46,7 @@ Al terminar cada lección se rellena una ficha en `piloto.md`, dentro de la carp
 | Tiempo medido por los lectores | Media de los tiempos de lectura y de actividad que anotan los lectores (decisión 4) |
 | Dificultades de los lectores | Puntos donde se perdieron y términos que no entendieron (decisión 4) |
 
-Con 200 palabras por minuto, el límite de 5 a 15 minutos de lectura equivale a entre 1.000 y 3.000 palabras. El tiempo de actividad de las prácticas no cuenta en ese límite, pero se mide para decidir si las lecciones deben mostrar ambos tiempos. La velocidad de 200 palabras por minuto es una estimación inicial: la revisión la compara con el tiempo medido por los lectores y, si difieren de forma clara, corrige la velocidad y el rango de palabras equivalente.
+Con 150 palabras por minuto, el límite de 5 a 15 minutos de lectura equivale a entre 750 y 2.250 palabras. El tiempo de actividad de las prácticas no cuenta en ese límite, pero se mide para decidir si las lecciones deben mostrar ambos tiempos. La estimación inicial era de 200 palabras por minuto. La revisión temprana la comparó con el tiempo medido por los lectores, que leyeron a unas 140 palabras por minuto, y la bajó a 150 de forma provisional. La revisión final la confirma o la vuelve a corregir.
 
 A nivel de módulo, la revisión comprueba además la cobertura (cada tema de la spec tiene lección, cada lección contribuye al objetivo y el repaso tiene al menos una pregunta por lección), la distribución de tamaños, los solapes con el Módulo 6, la Parte V y la Parte VII, y el esfuerzo total, para estimar los Módulos 2 a 6.
 
@@ -54,8 +54,8 @@ A nivel de módulo, la revisión comprueba además la cobertura (cada tema de la
 
 | Señal | Decisión en la revisión |
 | --- | --- |
-| Más de 3.000 palabras o dos ideas principales | Dividir la lección |
-| Menos de 1.000 palabras | Fusionar la lección o revisar el mínimo de 5 minutos |
+| Más de 2.250 palabras o dos ideas principales | Dividir la lección |
+| Menos de 750 palabras | Fusionar la lección o revisar el mínimo de 5 minutos |
 | Sección forzada en la mitad o más de las lecciones de un tipo | Hacerla opcional para ese tipo en la plantilla |
 | Fuga de volatilidad | Mover el contenido a la lección de herramienta |
 | La misma duda de metadatos repetida | Aclarar la regla en la guía de estilo |
@@ -145,19 +145,25 @@ Las reglas de licencia y de respeto cultural están en la spec `estilo-editorial
 - **Fuentes.** Textos antiguos y fuentes abiertas como Wikidata (CC0).
 - **Material del canon en este change.** `proyectos/el-bestiario/README.md` con una premisa corta, pensada para pegarla en un chatbot; una descripción ampliada; y una sección breve para ampliar el canon o crear un mundo propio con IA, que remite a los Módulos 3 y 4 para hacerlo con más técnica.
 - **Nombre del mundo.** Lo propone Claude, comprobando que no coincide con obras o marcas conocidas, y lo aprueba el autor.
-- **Aviso en prácticas ligadas al canon.** Recuadro con el mismo formato que "En tu empresa, esto es...", dentro de "Pruébalo": "**Si trabajas con tu propio mundo...** Esta práctica usa criaturas y datos concretos del canon. Tendrás que adaptarla a tu versión." Solo se usa cuando la práctica depende de contenido concreto del canon (nombres, fichas o datos); las prácticas abiertas no lo llevan.
+- **Aviso en prácticas ligadas al canon.** Recuadro con el mismo formato que "En tu empresa, esto es...", dentro de "Pruébalo": "**Si trabajas con tu propio mundo...** Esta práctica usa criaturas y datos concretos del canon. Tendrás que adaptarla a tu versión." Solo se usa cuando la práctica depende de contenido concreto del canon (nombres, fichas o datos), y a partir del Módulo 3 de la Parte I, donde el alumno aprende a ampliar el canon; antes no tiene sentido, porque nadie trabaja todavía con un mundo propio. Las prácticas abiertas no lo llevan.
 
 - *Alternativa descartada:* una sola mitología. Da un mundo más homogéneo, pero menos criaturas y menos volumen de datos para las Partes III y IV.
 
 ### 10. Formato de las lecciones
 Las lecciones son `.md` y solo pasan a `.mdx` cuando necesitan un componente interactivo (spec `estructura-curso`, requisito "Nomenclatura de carpetas y ficheros"). Así casi todo el curso sigue siendo Markdown portable, y MDX queda disponible donde aporte.
 
+### 11. Lección 00 de introducción a los chatbots
+La revisión temprana mostró que la práctica inicial da por hecho que el alumno sabe usar un chatbot, y que nombrar chatbots concretos dentro de una lección `estable` es una fuga de volatilidad. Se añade una lección previa, "Si nunca has usado un chatbot...", de tipo `herramienta` y `volatil`: qué es un chatbot, qué opciones hay en Estados Unidos, Europa y China, cómo funciona desde el punto de vista del usuario, cómo empezar a usarlo y qué resultados se le pueden pedir. Lleva el número 00 porque es una introducción que puede saltarse quien ya usa chatbots, y así no cambian la numeración, los identificadores ni las referencias de las demás lecciones. "Quién es quién hoy" mantiene el panorama detallado, y las funciones avanzadas de los chatbots (proyectos, memoria, tareas programadas) se desarrollan en el Módulo 2.
+
+- *Alternativa descartada:* renumerar el módulo del 01 al 14. Obligaría a cambiar los identificadores, los nombres de los dibujos y las fichas y formularios ya recogidos en el piloto.
+- *Alternativa descartada:* dejar la introducción a un artículo externo. El alumno sin experiencia no podría hacer la primera práctica con el material del curso.
+
 ## Riesgos / Compromisos
 
 - [En la ronda 1 del gancho, los chatbots pueden responder sin inventar nada, por ejemplo hablando del *Bestiario* de Cortázar o de los bestiarios medievales] → La lección prevé los tres tipos de respuesta (admite que no lo sabe, se va a otra obra o inventa) y cada uno remite a la lección que lo explica.
 - [Las lecciones 09 y 10 dependen de un panorama de modelos que cambia cada pocos meses] → Separación entre concepto y herramienta; solo la 10 es `volatil`, y su fecha `revisado` permite priorizar su actualización.
 - [Un piloto de un solo módulo puede no ser representativo de los demás] → Las reglas se ajustan en cada revisión de módulo, no solo en esta.
-- [Pocos lectores reales dan una muestra pequeña y variable] → Se usan para detectar dificultades repetidas y desviaciones claras de tiempo, no como medida precisa; las reglas solo se activan con señales que se repiten.
+- [Pocos lectores reales dan una muestra pequeña y variable. El piloto se cierra con dos lectores, uno no técnico y uno técnico júnior, además del autor] → Se usan para detectar dificultades repetidas y desviaciones claras de tiempo, no como medida precisa; las reglas solo se activan con señales que se repiten.
 - [Los dibujos y el texto pueden desincronizarse] → El borrador en JSON se genera cuando el texto de la lección está cerrado, y las fechas y los ejemplos se comprueban en la revisión.
 - [Sacar el SRD deja sin estadísticas de partida a las prácticas de datos de las Partes III y IV] → Los atributos son propios del curso y los datos se generarán en la Parte III; se decide en el change correspondiente.
 

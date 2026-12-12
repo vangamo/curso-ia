@@ -32,6 +32,7 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Acción | *Action* | Paso de un flujo que deja algo hecho fuera de la plataforma, como añadir una fila a una hoja de cálculo o enviar un correo. |
 | Agente | *Agent* | Sistema de IA que, para cumplir un encargo, decide por su cuenta varios pasos seguidos, cada uno a partir del resultado del anterior. |
 | Agente de código | *Coding agent* | Agente que escribe un programa, lo ejecuta, lee los errores y lo corrige hasta que funciona. |
 | Agente de navegador | *Browser agent* | Agente que usa páginas web como una persona: las abre, hace clic, escribe en los formularios y navega entre ellas. |
@@ -41,6 +42,7 @@ letra, en orden alfabético con las demás:
 | Aprendizaje automático | *Machine learning* | Enfoque de la IA en el que la máquina aprende patrones a partir de ejemplos, en lugar de seguir reglas escritas por personas. |
 | Aprendizaje profundo | *Deep learning* | Tipo de aprendizaje automático que usa redes neuronales de muchas capas. |
 | Artefacto | *Artifact* | Nombre que dan algunos *chatbots* a su espacio de edición: un panel junto a la conversación con un documento, un programa o una aplicación que se puede editar y ver funcionar. |
+| Automatización | *Automation* | Conjunto de pasos fijos que una plataforma ejecuta por ti cada vez que salta un disparador. A diferencia de un agente, no decide sus pasos. |
 
 ### B
 
@@ -57,6 +59,7 @@ letra, en orden alfabético con las demás:
 | --- | --- | --- |
 | Cadena de pensamiento | *Chain of thought* | Técnica que pide al modelo escribir su razonamiento paso a paso antes de dar la respuesta. Los modelos de razonamiento lo hacen por su cuenta. |
 | *Chatbot* | *Chatbot* | Programa con el que conversas por escrito o por voz. Los actuales funcionan con un LLM. |
+| Conector | *Connector* | Pieza de una plataforma de flujos que le permite trabajar con una aplicación concreta, con sus disparadores y acciones. |
 | Contexto | *Context* | Información que recibe el modelo junto a tu pregunta, como la conversación anterior o un documento que has pegado, y en la que se apoya para responder. |
 | Conversación temporal | *Temporary chat* | Conversación que no se guarda en el historial ni crea recuerdos en la memoria del *chatbot*. Algunos productos la llaman de incógnito. |
 
@@ -66,11 +69,13 @@ letra, en orden alfabético con las demás:
 | --- | --- | --- |
 | *Deepfake* | *Deepfake* | Imagen, audio o vídeo generado o manipulado con IA para que parezca real, por ejemplo una persona diciendo algo que nunca dijo. |
 | Delimitador | *Delimiter* | Marca, como unas etiquetas o comillas triples, que separa en un *prompt* el material de las instrucciones. |
+| Disparador | *Trigger* | Suceso o momento que pone en marcha un flujo, como un formulario recibido o una hora fijada. |
 
 ### E
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Ejecución | *Run*, *execution* | Cada vez que un flujo se pone en marcha y recorre sus pasos. La plataforma guarda un historial de ejecuciones. |
 | Entrenamiento | *Training* | Proceso en el que un modelo ajusta su funcionamiento a partir de muchos ejemplos. Un LLM se entrena para predecir la siguiente palabra de enormes cantidades de texto. |
 | Espacio de edición | *Canvas*, *artifacts* | Panel junto a la conversación donde vive el resultado que haces con el *chatbot*, como un documento o un programa, y que se edita en lugar de repetirse en cada respuesta. |
 
@@ -80,6 +85,7 @@ letra, en orden alfabético con las demás:
 | --- | --- | --- |
 | Fecha de corte | *Knowledge cutoff* | Fecha hasta la que llegan los datos con los que se entrenó un modelo. El modelo no conoce lo ocurrido después, salvo que se lo des o lo busque. |
 | *Few-shot* | *Few-shot* | Técnica que incluye en el *prompt* varios ejemplos del resultado esperado. Con un ejemplo se llama *one-shot*, y sin ninguno, *zero-shot*. |
+| Flujo | *Workflow* | Descripción de una tarea en piezas que una plataforma puede ejecutar: un disparador, unos pasos y unas acciones. |
 | Formato de salida | *Output format* | Forma que se pide a la respuesta del modelo: tipo de texto, longitud, tono y estructura. |
 
 ### G

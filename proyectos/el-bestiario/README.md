@@ -169,4 +169,6 @@ En la Parte I aprendes a hacer esto con más técnica: en el
 [Módulo 3](../../curso/01-usar-la-ia/03-prompting-de-usuario/README.md) creas *prompts* que generan
 fichas de criaturas, y en el [Módulo 4](../../curso/01-usar-la-ia/04-agentes-desde-el-usuario/README.md)
 usas un agente para escribir la guía completa del mundo, con la
-[plantilla de la guía](guia/_plantilla.md).
+[plantilla de la guía](guia/_plantilla.md). En el
+[Módulo 5](../../curso/01-usar-la-ia/05-automatizacion-sin-codigo/README.md) automatizas la revisión
+de las propuestas de criatura con las reglas de [Qué no entra en el canon](#qué-no-entra-en-el-canon).

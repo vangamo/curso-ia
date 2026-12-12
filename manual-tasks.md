@@ -415,3 +415,92 @@ pantalla" del `piloto.md` de este change.
 - [ ] `01-04-06` Comprobar en tu navegador las etiquetas de la tabla de agentes de navegador, que se tomaron de la ayuda oficial en inglés
 - [ ] `01-04-15` Hacer la práctica con tu agente con subagentes y anotar en `piloto.md` el tiempo real y lo que no coincida con los pasos
 - [ ] `01-04-15` Revisar la plantilla de la guía del mundo, `proyectos/el-bestiario/guia/_plantilla.md`
+
+# Módulo 5 de la Parte I: Automatización sin código
+
+Change: `openspec/changes/desarrollar-p1-m5-automatizacion-sin-codigo/` (su `piloto.md`). No hay
+revisión temprana: entrega las lecciones cuando estén redactadas. En la práctica (09), cada lector
+automatiza una tarea suya o el flujo de propuestas de criatura, y una semana después dice si sigue
+activa.
+
+## Módulo 5: esquemas de pantalla
+
+Mismo procedimiento que los esquemas del Módulo 2, con las fichas de "Fichas de los esquemas de
+pantalla" del `piloto.md` de este change.
+
+- [ ] `01-05-04` Dibujar y exportar el esquema `img/04-escenario-make.excalidraw` y `.svg`
+- [ ] `01-05-04` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+- [ ] `01-05-06` Dibujar y exportar el esquema `img/06-simple-text-prompt-make.excalidraw` y `.svg`
+- [ ] `01-05-06` Anotar el tiempo de dibujo del esquema en su ficha de `piloto.md`
+
+## Módulo 5: entregar las lecciones a los lectores
+
+### Lector E
+
+- [ ] `01-05-01` Entregar "Qué tareas se pueden automatizar" al Lector E
+- [ ] `01-05-02` Entregar "Disparadores, pasos y acciones" al Lector E
+- [ ] `01-05-03` Entregar "Plataformas de flujos" al Lector E
+- [ ] `01-05-04` Entregar "Las plataformas de flujos de hoy" al Lector E
+- [ ] `01-05-05` Entregar "Un paso con LLM" al Lector E
+- [ ] `01-05-06` Entregar "El paso con LLM en las plataformas de hoy" al Lector E
+- [ ] `01-05-07` Entregar "Cuando el flujo falla" al Lector E
+- [ ] `01-05-08` Entregar "El punto de control humano en un flujo" al Lector E
+- [ ] `01-05-09` Entregar "Crea tu automatización" al Lector E
+- [ ] `01-05-10` Entregar "Repaso: Automatización sin código" al Lector E
+
+### Lector A
+
+- [ ] `01-05-01` Entregar "Qué tareas se pueden automatizar" al Lector A
+- [ ] `01-05-02` Entregar "Disparadores, pasos y acciones" al Lector A
+- [ ] `01-05-03` Entregar "Plataformas de flujos" al Lector A
+- [ ] `01-05-04` Entregar "Las plataformas de flujos de hoy" al Lector A
+- [ ] `01-05-05` Entregar "Un paso con LLM" al Lector A
+- [ ] `01-05-06` Entregar "El paso con LLM en las plataformas de hoy" al Lector A
+- [ ] `01-05-07` Entregar "Cuando el flujo falla" al Lector A
+- [ ] `01-05-08` Entregar "El punto de control humano en un flujo" al Lector A
+- [ ] `01-05-09` Entregar "Crea tu automatización" al Lector A
+- [ ] `01-05-10` Entregar "Repaso: Automatización sin código" al Lector A
+
+## Módulo 5: recoger los formularios de los lectores
+
+### Lector E
+
+- [ ] `01-05-01` Recoger el formulario del Lector E sobre "Qué tareas se pueden automatizar" y pasarlo a `piloto.md`
+- [ ] `01-05-02` Recoger el formulario del Lector E sobre "Disparadores, pasos y acciones" y pasarlo a `piloto.md`
+- [ ] `01-05-03` Recoger el formulario del Lector E sobre "Plataformas de flujos" y pasarlo a `piloto.md`
+- [ ] `01-05-04` Recoger el formulario del Lector E sobre "Las plataformas de flujos de hoy" y pasarlo a `piloto.md`
+- [ ] `01-05-05` Recoger el formulario del Lector E sobre "Un paso con LLM" y pasarlo a `piloto.md`
+- [ ] `01-05-06` Recoger el formulario del Lector E sobre "El paso con LLM en las plataformas de hoy" y pasarlo a `piloto.md`
+- [ ] `01-05-07` Recoger el formulario del Lector E sobre "Cuando el flujo falla" y pasarlo a `piloto.md`
+- [ ] `01-05-08` Recoger el formulario del Lector E sobre "El punto de control humano en un flujo" y pasarlo a `piloto.md`
+- [ ] `01-05-09` Recoger el formulario del Lector E sobre "Crea tu automatización" y pasarlo a `piloto.md`
+- [ ] `01-05-10` Recoger el formulario del Lector E sobre "Repaso: Automatización sin código" y pasarlo a `piloto.md`
+
+### Lector A
+
+- [ ] `01-05-01` Recoger el formulario del Lector A sobre "Qué tareas se pueden automatizar" y pasarlo a `piloto.md`
+- [ ] `01-05-02` Recoger el formulario del Lector A sobre "Disparadores, pasos y acciones" y pasarlo a `piloto.md`
+- [ ] `01-05-03` Recoger el formulario del Lector A sobre "Plataformas de flujos" y pasarlo a `piloto.md`
+- [ ] `01-05-04` Recoger el formulario del Lector A sobre "Las plataformas de flujos de hoy" y pasarlo a `piloto.md`
+- [ ] `01-05-05` Recoger el formulario del Lector A sobre "Un paso con LLM" y pasarlo a `piloto.md`
+- [ ] `01-05-06` Recoger el formulario del Lector A sobre "El paso con LLM en las plataformas de hoy" y pasarlo a `piloto.md`
+- [ ] `01-05-07` Recoger el formulario del Lector A sobre "Cuando el flujo falla" y pasarlo a `piloto.md`
+- [ ] `01-05-08` Recoger el formulario del Lector A sobre "El punto de control humano en un flujo" y pasarlo a `piloto.md`
+- [ ] `01-05-09` Recoger el formulario del Lector A sobre "Crea tu automatización" y pasarlo a `piloto.md`
+- [ ] `01-05-10` Recoger el formulario del Lector A sobre "Repaso: Automatización sin código" y pasarlo a `piloto.md`
+
+## Módulo 5: revisión del autor
+
+- [ ] `01-05-01` Revisar "Qué tareas se pueden automatizar" y anotar tus comentarios
+- [ ] `01-05-02` Revisar "Disparadores, pasos y acciones" y anotar tus comentarios
+- [ ] `01-05-03` Revisar "Plataformas de flujos" y anotar tus comentarios
+- [ ] `01-05-04` Revisar "Las plataformas de flujos de hoy" y anotar tus comentarios
+- [ ] `01-05-05` Revisar "Un paso con LLM" y anotar tus comentarios
+- [ ] `01-05-06` Revisar "El paso con LLM en las plataformas de hoy" y anotar tus comentarios
+- [ ] `01-05-07` Revisar "Cuando el flujo falla" y anotar tus comentarios
+- [ ] `01-05-08` Revisar "El punto de control humano en un flujo" y anotar tus comentarios
+- [ ] `01-05-09` Revisar "Crea tu automatización" y anotar tus comentarios
+- [ ] `01-05-10` Revisar "Repaso: Automatización sin código" y anotar tus comentarios
+- [ ] `01-05-04` Comprobar en Make, Zapier, n8n, Power Automate e IFTTT los datos de la tabla de plataformas, tomados de su ayuda y sus páginas de precios
+- [ ] `01-05-09` Hacer la práctica en Make con el flujo de propuestas de criatura y anotar en `piloto.md` el tiempo real y las etiquetas de los módulos que no coincidan con la lección
+- [ ] `01-05-09` Una semana después, comprobar que tu automatización sigue activa y anotar cuántas ejecuciones y créditos ha gastado

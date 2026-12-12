@@ -166,6 +166,9 @@ metadatos pueden saltarse lecciones sin romper la comprensión.
   lección en `prerrequisitos`.
 - Si otra lección solo va antes en el orden de lectura y su concepto no hace falta para entender la
   tuya, no la incluyas.
+- Una glosa breve, de una o dos frases, cuenta como volver a explicar el concepto si basta para
+  seguir tu lección. Si tu lección necesita el concepto a fondo, por ejemplo para comparar o calcular
+  con él, incluye la lección aunque lo glose.
 
 Por ejemplo, "La ventana de contexto" depende de "Tokens: cómo lee un LLM", porque mide la ventana en
 *tokens*. En cambio, "Tipos de IA" no depende de "De los sistemas simbólicos a la IA generativa",
@@ -176,13 +179,13 @@ aunque vaya después.
 Usa una imagen solo cuando una tabla, una lista o un texto marcado no basten. Una línea temporal, una
 comparación o un ejemplo troceado se resuelven con Markdown.
 
-Este reparto de formatos es **provisional**: se prueba con los dibujos del Módulo 1 de la Parte I y
-se confirma o se cambia en la revisión de ese módulo.
+Este reparto se confirmó en la revisión del Módulo 1 de la Parte I, a partir de los dibujos de ese
+módulo.
 
 | Recurso | Formato |
 | --- | --- |
 | Estructura y flujo: cajas, flechas o pasos | Mermaid, escrito dentro de la propia lección |
-| Ilustración conceptual, como una metáfora espacial | Excalidraw, como `img/LL-slug.excalidraw.svg` |
+| Ilustración conceptual, como una metáfora espacial | Excalidraw: fuente `img/LL-slug.excalidraw` e imagen `img/LL-slug.svg` |
 | Datos y gráficas | Generadas desde código |
 | Tabla o texto | Markdown |
 | Interacción | Componente MDX, en una lección `.mdx` |
@@ -191,11 +194,12 @@ se confirma o se cambia en la revisión de ese módulo.
   que usa la imagen.
 - **Texto alternativo.** Toda imagen lleva un texto alternativo que describe lo que muestra y la idea
   que transmite, no solo su título.
-- **Formatos editables.** El `.excalidraw.svg` es la imagen que enlaza la lección. Excalidraw puede
-  volver a abrirlo para editarlo. No uses PNG para dibujos ni diagramas.
+- **Formatos editables.** Todo dibujo o diagrama se puede editar: Mermaid es texto, y cada dibujo de
+  Excalidraw tiene su fichero fuente. No uses PNG para dibujos ni diagramas.
 - **Ficheros fuente de Excalidraw.** El fichero fuente `img/LL-slug.excalidraw` se queda en el
-  proyecto junto a su `.excalidraw.svg` y se sube al control de versiones. Es el fichero que se edita:
-  tras cada cambio, vuelve a exportar el `.excalidraw.svg` para que los dos sigan coincidiendo.
+  proyecto y se sube al control de versiones. Es el fichero que se edita. La lección enlaza la imagen
+  `img/LL-slug.svg`, exportada de ese fuente. Tras cada cambio, vuelve a exportar el `.svg` para que
+  los dos sigan coincidiendo.
 
 ### Convenciones de los dibujos de Excalidraw
 
@@ -206,7 +210,8 @@ se confirma o se cambia en la revisión de ese módulo.
   fondo oscuro, mientras que un texto suelto sobre fondo transparente desaparece en modo oscuro.
 - **Tipografía.** Excalifont para los títulos y una tipografía legible para las frases largas. Poco
   trazo a mano en las formas.
-- **Exportación.** Fondo transparente y la opción de incluir la escena activada.
+- **Exportación.** Como SVG, con fondo transparente y sin incluir la escena, porque la escena ya está
+  en el fichero fuente.
 - **Coherencia con el texto.** Las fechas y los ejemplos del dibujo coinciden con los de la lección.
   Si la lección cambia, el dibujo también.
 

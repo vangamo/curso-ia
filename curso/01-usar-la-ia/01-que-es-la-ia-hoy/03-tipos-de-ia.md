@@ -35,7 +35,7 @@ jerarquía, entenderás mejor qué puede hacer cada herramienta y qué no.
 
 ### Cinco círculos, uno dentro de otro
 
-![Cinco elipses anidadas. De fuera a dentro: inteligencia artificial, aprendizaje automático, aprendizaje profundo, IA generativa y LLM. Cada nivel es un tipo más específico del anterior.](img/03-tipos-de-ia.excalidraw.svg)
+![Cinco elipses anidadas. De fuera a dentro: inteligencia artificial, aprendizaje automático, aprendizaje profundo, IA generativa y LLM. Cada nivel es un tipo más específico del anterior.](img/03-tipos-de-ia.svg)
 
 **Inteligencia artificial (IA).** Es el círculo más grande: cualquier sistema que hace tareas que
 asociamos a la inteligencia humana, como razonar, reconocer, decidir o conversar. Incluye sistemas

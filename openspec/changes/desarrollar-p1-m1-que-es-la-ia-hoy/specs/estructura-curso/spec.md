@@ -18,11 +18,15 @@ Los materiales comunes de cada proyecto conductor SHALL vivir en la carpeta `pro
 - **THEN** lo añade en la carpeta del proyecto dentro de `proyectos/` y actualiza su `README.md`
 
 ### Requirement: Imágenes y diagramas
-Las imágenes de las lecciones SHALL guardarse en una carpeta `img/` dentro de la carpeta del módulo, SHALL llevar texto alternativo y SHALL ser editables: los diagramas de estructura y flujo, como Mermaid dentro de la lección, y las ilustraciones conceptuales, como ficheros `.excalidraw.svg` con la escena incluida. Cuando una tabla, una lista o un texto marcado basten, no SHALL usarse una imagen.
+Las imágenes de las lecciones SHALL guardarse en una carpeta `img/` dentro de la carpeta del módulo, SHALL llevar texto alternativo y SHALL ser editables: los diagramas de estructura y flujo, como Mermaid dentro de la lección, y las ilustraciones conceptuales, como un fichero fuente `.excalidraw` guardado en el control de versiones junto a la imagen `.svg` que se exporta de él. Cuando una tabla, una lista o un texto marcado basten, no SHALL usarse una imagen.
 
 #### Scenario: Ilustración conceptual
 - **WHEN** una lección necesita una ilustración conceptual, como una metáfora espacial
-- **THEN** usa un fichero `img/LL-slug.excalidraw.svg`, donde `LL` es el número de la lección, exportado con la escena incluida y con fondo transparente
+- **THEN** guarda la fuente en `img/LL-slug.excalidraw` y enlaza la imagen `img/LL-slug.svg`, exportada de esa fuente sin la escena incluida y con fondo transparente, donde `LL` es el número de la lección
+
+#### Scenario: Cambio en una ilustración conceptual
+- **WHEN** se modifica una ilustración conceptual
+- **THEN** se edita el fichero `.excalidraw` y se vuelve a exportar el `.svg`, de forma que los dos coinciden
 
 #### Scenario: Diagrama de estructura o flujo
 - **WHEN** una lección necesita un diagrama de cajas, flechas o pasos
@@ -52,6 +56,10 @@ Cada lección SHALL tener un identificador con formato `PP-MM-LL` (parte, módul
 #### Scenario: Lección anterior sin dependencia conceptual
 - **WHEN** otra lección solo precede a la lección en el orden de lectura y su concepto no hace falta para entenderla
 - **THEN** no se incluye en el campo `prerrequisitos`
+
+#### Scenario: Concepto glosado de pasada
+- **WHEN** una lección usa un concepto que se explica en otra lección y lo vuelve a explicar en una o dos frases que bastan para seguirla
+- **THEN** no incluye esa otra lección en `prerrequisitos`, salvo que necesite el concepto a fondo, por ejemplo para comparar o calcular con él
 
 ### Requirement: Nomenclatura de carpetas y ficheros
 El contenido SHALL vivir bajo la carpeta `curso/` con la ruta `curso/NN-parte/NN-modulo/NN-leccion.md`, donde `NN` es un número de dos dígitos que fija el orden y el resto es un *slug* en castellano, en minúsculas, sin tildes y separado por guiones. Una lección SHALL usar la extensión `.mdx` en lugar de `.md` solo cuando necesite un componente interactivo.

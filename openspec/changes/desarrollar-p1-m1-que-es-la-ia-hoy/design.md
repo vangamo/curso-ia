@@ -81,22 +81,23 @@ El campo `prerrequisitos` recoge las lecciones que explican los conceptos que ha
 - *Alternativa descartada:* usar como prerrequisito la lección anterior. Convertiría cada módulo en una cadena obligatoria y anularía los itinerarios.
 
 ### 6. Cada formato visual para lo suyo
-Este reparto es **provisional**: se aplica a los dibujos de este módulo y se confirma o se cambia en la revisión final, a partir de la experiencia de producirlos y publicarlos. Las ilustraciones de este módulo sirven de prueba del formato.
+Este reparto empezó siendo **provisional** y se confirmó en la revisión final (tarea 8.5), a partir de la experiencia de producir los dibujos de este módulo. La revisión cambió el tipo de fichero de las ilustraciones: el fuente `.excalidraw` se guarda en el control de versiones y la lección enlaza un `.svg` exportado sin la escena.
 
 Los requisitos están en la spec `estructura-curso`, requisito "Imágenes y diagramas". El reparto es este:
 
 | Recurso | Formato | En este módulo |
 | --- | --- | --- |
 | Estructura y flujo | Mermaid, con estilo "dibujado a mano" donde el tipo de diagrama lo admita | No se usa; se estrena en el Módulo 4 |
-| Ilustración conceptual | Excalidraw, como `.excalidraw.svg` con la escena incluida | Lecciones 03 y 06 |
+| Ilustración conceptual | Excalidraw: fuente `.excalidraw` e imagen `.svg` exportada sin la escena | Lecciones 03 y 06 |
 | Datos y gráficas | Generadas desde código | No se usa; Partes II a IV |
 | Tabla o texto | Markdown | Lecciones 02, 04 y 05 |
 | Interacción | Componente MDX | Solo si el piloto lo pide |
 
-Mermaid es mantenible y se edita como texto, pero no sirve para metáforas espaciales como círculos anidados o una ventana que se desliza; Excalidraw cubre ese hueco. El formato `.excalidraw.svg` evita guardar un fichero fuente aparte: Astro lo muestra como imagen y Excalidraw lo vuelve a abrir para editarlo.
+Mermaid es mantenible y se edita como texto, pero no sirve para metáforas espaciales como círculos anidados o una ventana que se desliza; Excalidraw cubre ese hueco. Al principio se eligió el formato `.excalidraw.svg` con la escena incluida, para no guardar un fichero fuente aparte. Pero el autor dibuja con la extensión de Excalidraw para VS Code, que guarda el fuente `.excalidraw`, y decidió conservarlo en el control de versiones. Con el fuente guardado, la escena dentro del SVG sobraba, así que el SVG se exporta sin ella y pesa menos. Astro lo muestra como cualquier imagen.
 
 - *Alternativa descartada:* solo Mermaid. No cubre las ilustraciones conceptuales de las Partes I, II y IV.
-- *Alternativa descartada:* PNG. No es editable y obliga a guardar la fuente aparte.
+- *Alternativa descartada:* PNG. No escala sin perder calidad y no se puede editar sin el fuente.
+- *Alternativa descartada:* `.excalidraw.svg` con la escena incluida y sin fuente aparte. Era la opción inicial. Se descartó en la revisión final porque el autor trabaja con el fuente `.excalidraw`, y mantener la escena en los dos ficheros la duplica.
 - *Alternativa descartada:* animaciones. Su coste de producción y mantenimiento no se justifica en la Parte I: las secuencias de viñetas y las herramientas interactivas externas, como las de tokenización, cubren la necesidad. El piloto mide si alguna lección la pediría.
 
 **Reparto del trabajo.** Claude prepara un boceto y una ficha de cada dibujo y, cuando el texto de la lección está cerrado, un borrador en JSON importable. El autor lo dibuja o lo pule en Excalidraw y lo exporta.
@@ -106,12 +107,12 @@ Mermaid es mantenible y se edita como texto, pero no sirve para metáforas espac
 - **Colores por función**, con la paleta por defecto de Excalidraw: violeta para el concepto principal, azul para la entrada o el usuario, verde para la salida o el modelo, naranja para *El Bestiario* y gris para lo descartado o lo que queda fuera.
 - **Todo el texto dentro de formas con relleno.** El relleno pastel se lee igual sobre fondo claro y oscuro, mientras que un texto suelto sobre fondo transparente desaparece en modo oscuro.
 - **Tipografía.** Excalifont para títulos y una tipografía legible para las frases largas. Poco grado de trazo a mano en las formas.
-- **Exportación.** Fondo transparente y "incluir escena" activado, como `img/LL-slug.excalidraw.svg` dentro de la carpeta del módulo.
+- **Exportación.** Fondo transparente y sin incluir la escena, como `img/LL-slug.svg` dentro de la carpeta del módulo, junto a su fuente `img/LL-slug.excalidraw`.
 - Las fechas y los ejemplos de un dibujo coinciden con el texto de la lección. Si la lección cambia, el dibujo también.
 
 ### 8. Fichas de los dibujos del módulo
 
-**Lección 03, "Tipos de IA"** (`img/03-tipos-de-ia.excalidraw.svg`). Cinco elipses anidadas, de fuera a dentro:
+**Lección 03, "Tipos de IA"** (`img/03-tipos-de-ia.svg`). Cinco elipses anidadas, de fuera a dentro:
 
 | Nivel | Descripción | Ejemplo | Se populariza |
 | --- | --- | --- | --- |
@@ -125,7 +126,7 @@ Las elipses van en un degradado de violeta, de claro (fuera) a intenso (dentro);
 
 Texto alternativo: "Cinco elipses anidadas. De fuera a dentro: inteligencia artificial, aprendizaje automático, aprendizaje profundo, IA generativa y LLM. Cada nivel es un tipo más específico del anterior."
 
-**Lección 06, "La ventana de contexto"** (`img/06-ventana-de-contexto.excalidraw.svg`). Tres viñetas en una sola escena, una debajo de otra:
+**Lección 06, "La ventana de contexto"** (`img/06-ventana-de-contexto.svg`). Tres viñetas en una sola escena, una debajo de otra:
 
 1. "La conversación cabe en la ventana": premisa, pregunta 1 y respuesta 1 dentro del marco.
 2. "La ventana se llena": se añaden la pregunta 2 y la respuesta 2.

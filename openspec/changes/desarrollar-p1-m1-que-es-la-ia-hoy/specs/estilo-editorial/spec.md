@@ -37,6 +37,21 @@ Las prácticas SHALL apoyarse en dos proyectos conductores: *El Bestiario*, un m
 - **WHEN** se elige una criatura o un ser para el canon de *El Bestiario*
 - **THEN** procede del folclore o de mitologías históricas, y no se presentan como criaturas o monstruos figuras sagradas de religiones vivas
 
+### Requirement: Glosario común
+El curso SHALL mantener un glosario único con los términos técnicos usados en las lecciones, y cada término SHALL definirse de forma coherente en todo el curso. La primera aparición de cada término en un módulo, en orden de lectura, SHALL enlazar al glosario, y el `README.md` de cada módulo SHALL incluir una lista breve de sus términos clave.
+
+#### Scenario: Término nuevo
+- **WHEN** una lección introduce un término técnico que no figura en el glosario
+- **THEN** el término se añade al glosario con su definición
+
+#### Scenario: Primera aparición en el módulo
+- **WHEN** un término del glosario aparece por primera vez en un módulo, en orden de lectura
+- **THEN** esa aparición enlaza al glosario, y las siguientes apariciones del módulo no
+
+#### Scenario: Términos clave del módulo
+- **WHEN** se consulta el `README.md` de un módulo
+- **THEN** incluye una sección "Términos clave" con una lista breve, no completa, de los términos más importantes del módulo, enlazados al glosario
+
 ### Requirement: Licencia limpia de los materiales
 Los materiales de los proyectos conductores SHALL tener licencia que permita su uso comercial: mitologías y obras de Arthur Conan Doyle en dominio público, y fuentes abiertas como Wikidata. No SHALL usarse texto protegido ni marcas registradas de terceros.
 

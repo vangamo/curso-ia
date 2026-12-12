@@ -8,7 +8,8 @@ tipo: teoria                # teoria | practica | herramienta | caso
 esencial: pendiente         # pendiente | true | false (se decide en la revisión final del curso)
 prerrequisitos: []          # identificadores PP-MM-LL, por ejemplo [02-01-03, 02-01-04]. Solo las lecciones
                             # que explican conceptos que esta usa sin volver a explicarlos, no las que
-                            # simplemente la preceden en el orden de lectura
+                            # simplemente la preceden en el orden de lectura. Una glosa
+                            # breve que baste para seguir la lección cuenta como volver a explicarlo
 volatilidad: estable        # estable | volatil (volatil en lecciones de herramienta o producto)
 revisado: AAAA-MM           # año y mes de la última revisión de actualidad
 ---

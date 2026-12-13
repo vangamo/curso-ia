@@ -105,6 +105,38 @@ def cosine_similarity(a: list[float], b: list[float]) -> float:
 La lección muestra solo los fragmentos necesarios. El programa completo va en `codigo/`, con la
 misma ruta que la lección, y la lección lo enlaza. Consulta [`codigo/README.md`](../codigo/README.md).
 
+**Un solo proyecto para todo el curso.** `codigo/` es un proyecto de uv con un `pyproject.toml`, que
+declara la versión de Python y las dependencias de todas las prácticas, y un `uv.lock`, que fija sus
+versiones. Una práctica que necesita una dependencia nueva la añade a ese proyecto con `uv add`; si
+es muy pesada, como PyTorch, en un grupo opcional. Los programas se ejecutan desde `codigo/` con
+`uv run python <ruta>`.
+
+**Programas completos.** Usan anotaciones de tipos en los parámetros y en lo que devuelven de cada
+función y no contienen claves ni otros secretos: las claves se leen del entorno o de `codigo/.env`,
+que nunca se sube al repositorio.
+
+**Llamadas a un LLM.** Pasan por la capa de proveedores del curso, `codigo/comun/llm.py`, que elige
+el proveedor con la variable de entorno `LLM_PROVIDER`. La excepción son las lecciones que enseñan
+precisamente a usar el SDK o la API de un proveedor.
+
+```python
+from comun.llm import ask
+
+# El proveedor sale de LLM_PROVIDER; el programa no cambia si el alumno cambia de proveedor
+answer = ask("¿Dónde vive el cuélebre?")
+```
+
+**Pruebas.** Cada programa de `codigo/` tiene al menos una prueba con pytest en su carpeta
+(`test_<programa>.py`), que se ejecuta sin clave ni coste:
+
+- Si el programa llama a un LLM, la prueba usa el proveedor falso de la capa (`FakeProvider`) y
+  comprueba lo que hace el programa (qué herramienta llama, cuándo se detiene), no el texto exacto
+  del modelo.
+- Una prueba que llama a un proveedor real se marca con `@pytest.mark.real` y se omite si falta la
+  clave. `uv run pytest` no ejecuta esas pruebas; `uv run pytest -m real` ejecuta solo esas.
+- Las prácticas que dependen del equipo del alumno, como Docker o la memoria disponible, prueban su
+  lógica, no la máquina.
+
 **Prácticas sin código.** Si ninguna práctica de un módulo necesita programas ni datos propios, como
 las que se hacen en el propio *chatbot*, la práctica no usa `codigo/`. La sección "Código" del
 `README.md` del módulo dice entonces "Este módulo no tiene código: sus prácticas se hacen en el
@@ -121,6 +153,15 @@ La excepción son las lecciones de tipo `herramienta` dedicadas a un producto co
 llevan `volatilidad: volatil`. Explica los conceptos y las herramientas en lecciones distintas: el
 concepto con `volatilidad: estable` y la herramienta con `volatilidad: volatil`, para poder
 actualizar la herramienta sin tocar el concepto.
+
+**Herramientas asentadas.** Python, la línea de comandos, Git y las órdenes básicas de Docker no
+cambian en años: se explican en lecciones de concepto con `volatilidad: estable`, que pueden mostrar
+sus órdenes. La instalación, las interfaces gráficas, los planes y los precios de lo que las rodea
+(uv, GitHub, VS Code, Docker Desktop) van en lecciones de herramienta.
+
+**En el código.** Una práctica que llama a un LLM funciona sin cambiar el código con cualquiera de
+los proveedores de la capa del curso: entre ellos hay uno con plan gratuito de API, que es el
+predeterminado, uno europeo y uno local (Ollama). La lección dice cómo cambiar de proveedor.
 
 ## Criterio de decisión
 

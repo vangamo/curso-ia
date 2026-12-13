@@ -1,0 +1,14 @@
+# Opcional: da la GPU de NVIDIA al servicio de Ollama (Parte II, Módulo 4, lección 09).
+# Solo en Linux con NVIDIA Container Toolkit, o en Windows con Docker Desktop y WSL 2.
+#
+#   docker compose -f compose.yaml -f compose.gpu.yaml up -d
+
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

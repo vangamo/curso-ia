@@ -1,0 +1,37 @@
+# Entorno del curso: el proyecto de Python y un LLM local (Parte II, Módulo 4, lección 11).
+#
+#   docker compose up -d                                   # levanta los dos servicios
+#   docker compose exec ollama ollama pull lfm3:1.7b       # descarga el modelo, una vez
+#   docker compose exec curso uv run pytest                # pruebas dentro del contenedor
+#   docker compose down                                    # para y borra los contenedores
+
+services:
+  curso:
+    build: .
+    image: curso-ia-avanzada:local
+    volumes:
+      # El repositorio del anfitrión, montado: lo que editas se ve al momento en el
+      # contenedor. Se monta entero porque los programas leen las fichas de proyectos/.
+      - ..:/curso
+    env_file:
+      # Tus claves, si las tienes; el contenedor funciona también sin .env
+      - path: .env
+        required: false
+    environment:
+      # El LLM local está en el otro servicio, al que se llega por su nombre
+      OLLAMA_HOST: http://ollama:11434
+    depends_on:
+      - ollama
+
+  ollama:
+    image: ollama/ollama:0.40.22
+    volumes:
+      # Los modelos descargados se guardan en un volumen y sobreviven a "down"
+      - modelos:/root/.ollama
+    ports:
+      # Publicado solo en tu equipo, para usarlo también desde fuera del contenedor.
+      # Si ya tienes Ollama instalado, el 11434 estará ocupado: usa otro con OLLAMA_PORT.
+      - "127.0.0.1:${OLLAMA_PORT:-11434}:11434"
+
+volumes:
+  modelos:

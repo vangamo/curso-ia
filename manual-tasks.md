@@ -592,3 +592,423 @@ pantalla" del `piloto.md` de este change.
 - [ ] `01-06-06` Revisar las afirmaciones legales sobre propiedad intelectual con las fuentes anotadas en su ficha de `piloto.md`
 - [ ] `01-06-07` Revisar las afirmaciones sobre la obligación europea de transparencia con las fuentes anotadas en su ficha de `piloto.md`
 - [ ] `01-06-08` Hacer la práctica con tu propia lista y anotar en `piloto.md` el tiempo real y qué cambió en el caso al que la aplicaste
+
+# Parte II: Bases técnicas
+
+Change: `openspec/changes/desarrollar-p2-bases-tecnicas/` (su `piloto.md`). Los identificadores son
+`02-MM-LL`. El Lector E solo lee los Módulos 1 y 2; el Lector A, toda la parte. Antes de entregar
+una lección con código, comprueba que `uv run pytest` pasa desde `codigo/`.
+
+## Parte II: claves y pruebas con proveedores reales
+
+- [ ] Crear una clave de API de Gemini (plan gratuito) y guardarla en `codigo/.env`, según `codigo/.env.example`
+- [ ] Ejecutar `uv run pytest -m real` desde `codigo/` con Gemini y anotar el resultado en la sección "Datos de producto" de `piloto.md`
+- [ ] Ejecutar `uv run pytest -m real` con un segundo proveedor (Mistral AI u Ollama en el contenedor del Módulo 4) y anotarlo en la misma sección
+- [ ] Confirmar en la consola de Mistral AI el identificador de su modelo pequeño actual y anotarlo en `piloto.md`
+
+## Parte II: ilustraciones y esquemas de pantalla
+
+Mismo procedimiento que los esquemas de la Parte I, con la ficha de "Fichas de las ilustraciones y los
+esquemas" del `piloto.md` de este change. Cada imagen va en la carpeta `img/` de su módulo.
+
+- [ ] `02-02-02` Dibujar y exportar la ilustración `img/02-vectores.excalidraw` y `.svg`
+- [ ] `02-02-02` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+- [ ] `02-02-04` Dibujar y exportar la ilustración `img/04-similitud-del-coseno.excalidraw` y `.svg`
+- [ ] `02-02-04` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+- [ ] `02-02-08` Dibujar y exportar la ilustración `img/08-el-gradiente.excalidraw` y `.svg`
+- [ ] `02-02-08` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+- [ ] `02-04-02` Dibujar y exportar la ilustración `img/02-imagen-y-contenedor.excalidraw` y `.svg`
+- [ ] `02-04-02` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+- [ ] `02-03-06` Dibujar y exportar el esquema de pantalla `img/06-pull-request-github.excalidraw` y `.svg`
+- [ ] `02-03-06` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+- [ ] `02-03-08` Dibujar y exportar el esquema de pantalla `img/08-depurador-vs-code.excalidraw` y `.svg`
+- [ ] `02-03-08` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+
+## Parte II, Módulo 1: entregar las lecciones a los lectores
+
+### Lector E
+
+- [ ] `02-01-00` Entregar "Prueba de nivel" al Lector E
+- [ ] `02-01-01` Entregar "Qué es programar y por qué Python" al Lector E
+- [ ] `02-01-02` Entregar "Instalar Python y ejecutar tu primer programa" al Lector E
+- [ ] `02-01-03` Entregar "Valores, tipos y variables" al Lector E
+- [ ] `02-01-04` Entregar "Tu primera llamada a un LLM" al Lector E
+- [ ] `02-01-05` Entregar "Listas y diccionarios" al Lector E
+- [ ] `02-01-06` Entregar "Condiciones y bucles" al Lector E
+- [ ] `02-01-07` Entregar "Funciones" al Lector E
+- [ ] `02-01-08` Entregar "Leer y escribir ficheros" al Lector E
+- [ ] `02-01-09` Entregar "Errores y excepciones" al Lector E
+- [ ] `02-01-10` Entregar "Módulos y paquetes" al Lector E
+- [ ] `02-01-11` Entregar "Entornos virtuales y dependencias" al Lector E
+- [ ] `02-01-12` Entregar "Gestionar dependencias con uv" al Lector E
+- [ ] `02-01-13` Entregar "Clases y objetos" al Lector E
+- [ ] `02-01-14` Entregar "Cómo funciona una API de LLM" al Lector E
+- [ ] `02-01-15` Entregar "Las API de LLM de hoy" al Lector E
+- [ ] `02-01-16` Entregar "Una conversación desde Python" al Lector E
+- [ ] `02-01-17` Entregar "Herramientas: el modelo pide, tu código ejecuta" al Lector E
+- [ ] `02-01-18` Entregar "Comprobar tu código con pruebas" al Lector E
+- [ ] `02-01-19` Entregar "NumPy: cálculos con arrays" al Lector E
+- [ ] `02-01-20` Entregar "pandas: tablas de datos" al Lector E
+- [ ] `02-01-21` Entregar "Aprender Python con un asistente de IA" al Lector E
+- [ ] `02-01-22` Entregar "Programa tu bucle agéntico" al Lector E
+- [ ] `02-01-23` Entregar "Repaso" al Lector E
+
+### Lector A
+
+- [ ] `02-01-00` Entregar "Prueba de nivel" al Lector A
+- [ ] `02-01-01` Entregar "Qué es programar y por qué Python" al Lector A
+- [ ] `02-01-02` Entregar "Instalar Python y ejecutar tu primer programa" al Lector A
+- [ ] `02-01-03` Entregar "Valores, tipos y variables" al Lector A
+- [ ] `02-01-04` Entregar "Tu primera llamada a un LLM" al Lector A
+- [ ] `02-01-05` Entregar "Listas y diccionarios" al Lector A
+- [ ] `02-01-06` Entregar "Condiciones y bucles" al Lector A
+- [ ] `02-01-07` Entregar "Funciones" al Lector A
+- [ ] `02-01-08` Entregar "Leer y escribir ficheros" al Lector A
+- [ ] `02-01-09` Entregar "Errores y excepciones" al Lector A
+- [ ] `02-01-10` Entregar "Módulos y paquetes" al Lector A
+- [ ] `02-01-11` Entregar "Entornos virtuales y dependencias" al Lector A
+- [ ] `02-01-12` Entregar "Gestionar dependencias con uv" al Lector A
+- [ ] `02-01-13` Entregar "Clases y objetos" al Lector A
+- [ ] `02-01-14` Entregar "Cómo funciona una API de LLM" al Lector A
+- [ ] `02-01-15` Entregar "Las API de LLM de hoy" al Lector A
+- [ ] `02-01-16` Entregar "Una conversación desde Python" al Lector A
+- [ ] `02-01-17` Entregar "Herramientas: el modelo pide, tu código ejecuta" al Lector A
+- [ ] `02-01-18` Entregar "Comprobar tu código con pruebas" al Lector A
+- [ ] `02-01-19` Entregar "NumPy: cálculos con arrays" al Lector A
+- [ ] `02-01-20` Entregar "pandas: tablas de datos" al Lector A
+- [ ] `02-01-21` Entregar "Aprender Python con un asistente de IA" al Lector A
+- [ ] `02-01-22` Entregar "Programa tu bucle agéntico" al Lector A
+- [ ] `02-01-23` Entregar "Repaso" al Lector A
+
+## Parte II, Módulo 1: recoger los formularios de los lectores
+
+### Lector E
+
+- [ ] `02-01-00` Recoger el formulario del Lector E sobre "Prueba de nivel" y pasarlo a `piloto.md`
+- [ ] `02-01-01` Recoger el formulario del Lector E sobre "Qué es programar y por qué Python" y pasarlo a `piloto.md`
+- [ ] `02-01-02` Recoger el formulario del Lector E sobre "Instalar Python y ejecutar tu primer programa" y pasarlo a `piloto.md`
+- [ ] `02-01-03` Recoger el formulario del Lector E sobre "Valores, tipos y variables" y pasarlo a `piloto.md`
+- [ ] `02-01-04` Recoger el formulario del Lector E sobre "Tu primera llamada a un LLM" y pasarlo a `piloto.md`
+- [ ] `02-01-05` Recoger el formulario del Lector E sobre "Listas y diccionarios" y pasarlo a `piloto.md`
+- [ ] `02-01-06` Recoger el formulario del Lector E sobre "Condiciones y bucles" y pasarlo a `piloto.md`
+- [ ] `02-01-07` Recoger el formulario del Lector E sobre "Funciones" y pasarlo a `piloto.md`
+- [ ] `02-01-08` Recoger el formulario del Lector E sobre "Leer y escribir ficheros" y pasarlo a `piloto.md`
+- [ ] `02-01-09` Recoger el formulario del Lector E sobre "Errores y excepciones" y pasarlo a `piloto.md`
+- [ ] `02-01-10` Recoger el formulario del Lector E sobre "Módulos y paquetes" y pasarlo a `piloto.md`
+- [ ] `02-01-11` Recoger el formulario del Lector E sobre "Entornos virtuales y dependencias" y pasarlo a `piloto.md`
+- [ ] `02-01-12` Recoger el formulario del Lector E sobre "Gestionar dependencias con uv" y pasarlo a `piloto.md`
+- [ ] `02-01-13` Recoger el formulario del Lector E sobre "Clases y objetos" y pasarlo a `piloto.md`
+- [ ] `02-01-14` Recoger el formulario del Lector E sobre "Cómo funciona una API de LLM" y pasarlo a `piloto.md`
+- [ ] `02-01-15` Recoger el formulario del Lector E sobre "Las API de LLM de hoy" y pasarlo a `piloto.md`
+- [ ] `02-01-16` Recoger el formulario del Lector E sobre "Una conversación desde Python" y pasarlo a `piloto.md`
+- [ ] `02-01-17` Recoger el formulario del Lector E sobre "Herramientas: el modelo pide, tu código ejecuta" y pasarlo a `piloto.md`
+- [ ] `02-01-18` Recoger el formulario del Lector E sobre "Comprobar tu código con pruebas" y pasarlo a `piloto.md`
+- [ ] `02-01-19` Recoger el formulario del Lector E sobre "NumPy: cálculos con arrays" y pasarlo a `piloto.md`
+- [ ] `02-01-20` Recoger el formulario del Lector E sobre "pandas: tablas de datos" y pasarlo a `piloto.md`
+- [ ] `02-01-21` Recoger el formulario del Lector E sobre "Aprender Python con un asistente de IA" y pasarlo a `piloto.md`
+- [ ] `02-01-22` Recoger el formulario del Lector E sobre "Programa tu bucle agéntico" y pasarlo a `piloto.md`
+- [ ] `02-01-23` Recoger el formulario del Lector E sobre "Repaso" y pasarlo a `piloto.md`
+
+### Lector A
+
+- [ ] `02-01-00` Recoger el formulario del Lector A sobre "Prueba de nivel" y pasarlo a `piloto.md`
+- [ ] `02-01-01` Recoger el formulario del Lector A sobre "Qué es programar y por qué Python" y pasarlo a `piloto.md`
+- [ ] `02-01-02` Recoger el formulario del Lector A sobre "Instalar Python y ejecutar tu primer programa" y pasarlo a `piloto.md`
+- [ ] `02-01-03` Recoger el formulario del Lector A sobre "Valores, tipos y variables" y pasarlo a `piloto.md`
+- [ ] `02-01-04` Recoger el formulario del Lector A sobre "Tu primera llamada a un LLM" y pasarlo a `piloto.md`
+- [ ] `02-01-05` Recoger el formulario del Lector A sobre "Listas y diccionarios" y pasarlo a `piloto.md`
+- [ ] `02-01-06` Recoger el formulario del Lector A sobre "Condiciones y bucles" y pasarlo a `piloto.md`
+- [ ] `02-01-07` Recoger el formulario del Lector A sobre "Funciones" y pasarlo a `piloto.md`
+- [ ] `02-01-08` Recoger el formulario del Lector A sobre "Leer y escribir ficheros" y pasarlo a `piloto.md`
+- [ ] `02-01-09` Recoger el formulario del Lector A sobre "Errores y excepciones" y pasarlo a `piloto.md`
+- [ ] `02-01-10` Recoger el formulario del Lector A sobre "Módulos y paquetes" y pasarlo a `piloto.md`
+- [ ] `02-01-11` Recoger el formulario del Lector A sobre "Entornos virtuales y dependencias" y pasarlo a `piloto.md`
+- [ ] `02-01-12` Recoger el formulario del Lector A sobre "Gestionar dependencias con uv" y pasarlo a `piloto.md`
+- [ ] `02-01-13` Recoger el formulario del Lector A sobre "Clases y objetos" y pasarlo a `piloto.md`
+- [ ] `02-01-14` Recoger el formulario del Lector A sobre "Cómo funciona una API de LLM" y pasarlo a `piloto.md`
+- [ ] `02-01-15` Recoger el formulario del Lector A sobre "Las API de LLM de hoy" y pasarlo a `piloto.md`
+- [ ] `02-01-16` Recoger el formulario del Lector A sobre "Una conversación desde Python" y pasarlo a `piloto.md`
+- [ ] `02-01-17` Recoger el formulario del Lector A sobre "Herramientas: el modelo pide, tu código ejecuta" y pasarlo a `piloto.md`
+- [ ] `02-01-18` Recoger el formulario del Lector A sobre "Comprobar tu código con pruebas" y pasarlo a `piloto.md`
+- [ ] `02-01-19` Recoger el formulario del Lector A sobre "NumPy: cálculos con arrays" y pasarlo a `piloto.md`
+- [ ] `02-01-20` Recoger el formulario del Lector A sobre "pandas: tablas de datos" y pasarlo a `piloto.md`
+- [ ] `02-01-21` Recoger el formulario del Lector A sobre "Aprender Python con un asistente de IA" y pasarlo a `piloto.md`
+- [ ] `02-01-22` Recoger el formulario del Lector A sobre "Programa tu bucle agéntico" y pasarlo a `piloto.md`
+- [ ] `02-01-23` Recoger el formulario del Lector A sobre "Repaso" y pasarlo a `piloto.md`
+
+## Parte II, Módulo 1: revisión del autor
+
+- [ ] `02-01-00` Revisar "Prueba de nivel" y anotar tus comentarios
+- [ ] `02-01-01` Revisar "Qué es programar y por qué Python" y anotar tus comentarios
+- [ ] `02-01-02` Revisar "Instalar Python y ejecutar tu primer programa" y anotar tus comentarios
+- [ ] `02-01-03` Revisar "Valores, tipos y variables" y anotar tus comentarios
+- [ ] `02-01-04` Revisar "Tu primera llamada a un LLM" y anotar tus comentarios
+- [ ] `02-01-05` Revisar "Listas y diccionarios" y anotar tus comentarios
+- [ ] `02-01-06` Revisar "Condiciones y bucles" y anotar tus comentarios
+- [ ] `02-01-07` Revisar "Funciones" y anotar tus comentarios
+- [ ] `02-01-08` Revisar "Leer y escribir ficheros" y anotar tus comentarios
+- [ ] `02-01-09` Revisar "Errores y excepciones" y anotar tus comentarios
+- [ ] `02-01-10` Revisar "Módulos y paquetes" y anotar tus comentarios
+- [ ] `02-01-11` Revisar "Entornos virtuales y dependencias" y anotar tus comentarios
+- [ ] `02-01-12` Revisar "Gestionar dependencias con uv" y anotar tus comentarios
+- [ ] `02-01-13` Revisar "Clases y objetos" y anotar tus comentarios
+- [ ] `02-01-14` Revisar "Cómo funciona una API de LLM" y anotar tus comentarios
+- [ ] `02-01-15` Revisar "Las API de LLM de hoy" y anotar tus comentarios
+- [ ] `02-01-16` Revisar "Una conversación desde Python" y anotar tus comentarios
+- [ ] `02-01-17` Revisar "Herramientas: el modelo pide, tu código ejecuta" y anotar tus comentarios
+- [ ] `02-01-18` Revisar "Comprobar tu código con pruebas" y anotar tus comentarios
+- [ ] `02-01-19` Revisar "NumPy: cálculos con arrays" y anotar tus comentarios
+- [ ] `02-01-20` Revisar "pandas: tablas de datos" y anotar tus comentarios
+- [ ] `02-01-21` Revisar "Aprender Python con un asistente de IA" y anotar tus comentarios
+- [ ] `02-01-22` Revisar "Programa tu bucle agéntico" y anotar tus comentarios
+- [ ] `02-01-23` Revisar "Repaso" y anotar tus comentarios
+- [ ] Punto de control del Módulo 1 (Python para IA): anotar las decisiones en `piloto.md`
+
+## Parte II, Módulo 2: entregar las lecciones a los lectores
+
+### Lector E
+
+- [ ] `02-02-01` Entregar "Las matemáticas que usa la IA" al Lector E
+- [ ] `02-02-02` Entregar "Vectores: una criatura en números" al Lector E
+- [ ] `02-02-03` Entregar "Distancia y producto escalar" al Lector E
+- [ ] `02-02-04` Entregar "Similitud del coseno" al Lector E
+- [ ] `02-02-05` Entregar "Matrices: muchas criaturas a la vez" al Lector E
+- [ ] `02-02-06` Entregar "Escalar los datos antes de comparar" al Lector E
+- [ ] `02-02-07` Entregar "Derivadas: cuánto cambia una función" al Lector E
+- [ ] `02-02-08` Entregar "El gradiente" al Lector E
+- [ ] `02-02-09` Entregar "Descenso de gradiente: aprender bajando la pendiente" al Lector E
+- [ ] `02-02-10` Entregar "Probabilidad: la incertidumbre en números" al Lector E
+- [ ] `02-02-11` Entregar "De puntuaciones a probabilidades: softmax" al Lector E
+- [ ] `02-02-12` Entregar "Describir datos: media, dispersión y correlación" al Lector E
+- [ ] `02-02-13` Entregar "Qué criaturas se parecen" al Lector E
+- [ ] `02-02-14` Entregar "Repaso" al Lector E
+
+### Lector A
+
+- [ ] `02-02-01` Entregar "Las matemáticas que usa la IA" al Lector A
+- [ ] `02-02-02` Entregar "Vectores: una criatura en números" al Lector A
+- [ ] `02-02-03` Entregar "Distancia y producto escalar" al Lector A
+- [ ] `02-02-04` Entregar "Similitud del coseno" al Lector A
+- [ ] `02-02-05` Entregar "Matrices: muchas criaturas a la vez" al Lector A
+- [ ] `02-02-06` Entregar "Escalar los datos antes de comparar" al Lector A
+- [ ] `02-02-07` Entregar "Derivadas: cuánto cambia una función" al Lector A
+- [ ] `02-02-08` Entregar "El gradiente" al Lector A
+- [ ] `02-02-09` Entregar "Descenso de gradiente: aprender bajando la pendiente" al Lector A
+- [ ] `02-02-10` Entregar "Probabilidad: la incertidumbre en números" al Lector A
+- [ ] `02-02-11` Entregar "De puntuaciones a probabilidades: softmax" al Lector A
+- [ ] `02-02-12` Entregar "Describir datos: media, dispersión y correlación" al Lector A
+- [ ] `02-02-13` Entregar "Qué criaturas se parecen" al Lector A
+- [ ] `02-02-14` Entregar "Repaso" al Lector A
+
+## Parte II, Módulo 2: recoger los formularios de los lectores
+
+### Lector E
+
+- [ ] `02-02-01` Recoger el formulario del Lector E sobre "Las matemáticas que usa la IA" y pasarlo a `piloto.md`
+- [ ] `02-02-02` Recoger el formulario del Lector E sobre "Vectores: una criatura en números" y pasarlo a `piloto.md`
+- [ ] `02-02-03` Recoger el formulario del Lector E sobre "Distancia y producto escalar" y pasarlo a `piloto.md`
+- [ ] `02-02-04` Recoger el formulario del Lector E sobre "Similitud del coseno" y pasarlo a `piloto.md`
+- [ ] `02-02-05` Recoger el formulario del Lector E sobre "Matrices: muchas criaturas a la vez" y pasarlo a `piloto.md`
+- [ ] `02-02-06` Recoger el formulario del Lector E sobre "Escalar los datos antes de comparar" y pasarlo a `piloto.md`
+- [ ] `02-02-07` Recoger el formulario del Lector E sobre "Derivadas: cuánto cambia una función" y pasarlo a `piloto.md`
+- [ ] `02-02-08` Recoger el formulario del Lector E sobre "El gradiente" y pasarlo a `piloto.md`
+- [ ] `02-02-09` Recoger el formulario del Lector E sobre "Descenso de gradiente: aprender bajando la pendiente" y pasarlo a `piloto.md`
+- [ ] `02-02-10` Recoger el formulario del Lector E sobre "Probabilidad: la incertidumbre en números" y pasarlo a `piloto.md`
+- [ ] `02-02-11` Recoger el formulario del Lector E sobre "De puntuaciones a probabilidades: softmax" y pasarlo a `piloto.md`
+- [ ] `02-02-12` Recoger el formulario del Lector E sobre "Describir datos: media, dispersión y correlación" y pasarlo a `piloto.md`
+- [ ] `02-02-13` Recoger el formulario del Lector E sobre "Qué criaturas se parecen" y pasarlo a `piloto.md`
+- [ ] `02-02-14` Recoger el formulario del Lector E sobre "Repaso" y pasarlo a `piloto.md`
+
+### Lector A
+
+- [ ] `02-02-01` Recoger el formulario del Lector A sobre "Las matemáticas que usa la IA" y pasarlo a `piloto.md`
+- [ ] `02-02-02` Recoger el formulario del Lector A sobre "Vectores: una criatura en números" y pasarlo a `piloto.md`
+- [ ] `02-02-03` Recoger el formulario del Lector A sobre "Distancia y producto escalar" y pasarlo a `piloto.md`
+- [ ] `02-02-04` Recoger el formulario del Lector A sobre "Similitud del coseno" y pasarlo a `piloto.md`
+- [ ] `02-02-05` Recoger el formulario del Lector A sobre "Matrices: muchas criaturas a la vez" y pasarlo a `piloto.md`
+- [ ] `02-02-06` Recoger el formulario del Lector A sobre "Escalar los datos antes de comparar" y pasarlo a `piloto.md`
+- [ ] `02-02-07` Recoger el formulario del Lector A sobre "Derivadas: cuánto cambia una función" y pasarlo a `piloto.md`
+- [ ] `02-02-08` Recoger el formulario del Lector A sobre "El gradiente" y pasarlo a `piloto.md`
+- [ ] `02-02-09` Recoger el formulario del Lector A sobre "Descenso de gradiente: aprender bajando la pendiente" y pasarlo a `piloto.md`
+- [ ] `02-02-10` Recoger el formulario del Lector A sobre "Probabilidad: la incertidumbre en números" y pasarlo a `piloto.md`
+- [ ] `02-02-11` Recoger el formulario del Lector A sobre "De puntuaciones a probabilidades: softmax" y pasarlo a `piloto.md`
+- [ ] `02-02-12` Recoger el formulario del Lector A sobre "Describir datos: media, dispersión y correlación" y pasarlo a `piloto.md`
+- [ ] `02-02-13` Recoger el formulario del Lector A sobre "Qué criaturas se parecen" y pasarlo a `piloto.md`
+- [ ] `02-02-14` Recoger el formulario del Lector A sobre "Repaso" y pasarlo a `piloto.md`
+
+## Parte II, Módulo 2: revisión del autor
+
+- [ ] `02-02-01` Revisar "Las matemáticas que usa la IA" y anotar tus comentarios
+- [ ] `02-02-02` Revisar "Vectores: una criatura en números" y anotar tus comentarios
+- [ ] `02-02-03` Revisar "Distancia y producto escalar" y anotar tus comentarios
+- [ ] `02-02-04` Revisar "Similitud del coseno" y anotar tus comentarios
+- [ ] `02-02-05` Revisar "Matrices: muchas criaturas a la vez" y anotar tus comentarios
+- [ ] `02-02-06` Revisar "Escalar los datos antes de comparar" y anotar tus comentarios
+- [ ] `02-02-07` Revisar "Derivadas: cuánto cambia una función" y anotar tus comentarios
+- [ ] `02-02-08` Revisar "El gradiente" y anotar tus comentarios
+- [ ] `02-02-09` Revisar "Descenso de gradiente: aprender bajando la pendiente" y anotar tus comentarios
+- [ ] `02-02-10` Revisar "Probabilidad: la incertidumbre en números" y anotar tus comentarios
+- [ ] `02-02-11` Revisar "De puntuaciones a probabilidades: softmax" y anotar tus comentarios
+- [ ] `02-02-12` Revisar "Describir datos: media, dispersión y correlación" y anotar tus comentarios
+- [ ] `02-02-13` Revisar "Qué criaturas se parecen" y anotar tus comentarios
+- [ ] `02-02-14` Revisar "Repaso" y anotar tus comentarios
+- [ ] Punto de control del Módulo 2 (Matemáticas para IA): anotar las decisiones en `piloto.md`
+
+## Parte II, Módulo 3: entregar las lecciones a los lectores
+
+### Lector A
+
+- [ ] `02-03-01` Entregar "La línea de comandos" al Lector A
+- [ ] `02-03-02` Entregar "Control de versiones con Git" al Lector A
+- [ ] `02-03-03` Entregar "Commits e historial" al Lector A
+- [ ] `02-03-04` Entregar "Ramas y fusiones" al Lector A
+- [ ] `02-03-05` Entregar "Repositorios remotos y pull requests" al Lector A
+- [ ] `02-03-06` Entregar "GitHub y sus alternativas hoy" al Lector A
+- [ ] `02-03-07` Entregar "El editor y la depuración" al Lector A
+- [ ] `02-03-08` Entregar "VS Code y sus alternativas hoy" al Lector A
+- [ ] `02-03-09` Entregar "Notebooks frente a scripts" al Lector A
+- [ ] `02-03-10` Entregar "HTTP, REST y JSON" al Lector A
+- [ ] `02-03-11` Entregar "SDKs: lo que hacen por ti" al Lector A
+- [ ] `02-03-12` Entregar "Secretos y variables de entorno" al Lector A
+- [ ] `02-03-13` Entregar "Desarrollo asistido por IA" al Lector A
+- [ ] `02-03-14` Entregar "Publica tu Bestiario en GitHub" al Lector A
+- [ ] `02-03-15` Entregar "Repaso" al Lector A
+
+## Parte II, Módulo 3: recoger los formularios de los lectores
+
+### Lector A
+
+- [ ] `02-03-01` Recoger el formulario del Lector A sobre "La línea de comandos" y pasarlo a `piloto.md`
+- [ ] `02-03-02` Recoger el formulario del Lector A sobre "Control de versiones con Git" y pasarlo a `piloto.md`
+- [ ] `02-03-03` Recoger el formulario del Lector A sobre "Commits e historial" y pasarlo a `piloto.md`
+- [ ] `02-03-04` Recoger el formulario del Lector A sobre "Ramas y fusiones" y pasarlo a `piloto.md`
+- [ ] `02-03-05` Recoger el formulario del Lector A sobre "Repositorios remotos y pull requests" y pasarlo a `piloto.md`
+- [ ] `02-03-06` Recoger el formulario del Lector A sobre "GitHub y sus alternativas hoy" y pasarlo a `piloto.md`
+- [ ] `02-03-07` Recoger el formulario del Lector A sobre "El editor y la depuración" y pasarlo a `piloto.md`
+- [ ] `02-03-08` Recoger el formulario del Lector A sobre "VS Code y sus alternativas hoy" y pasarlo a `piloto.md`
+- [ ] `02-03-09` Recoger el formulario del Lector A sobre "Notebooks frente a scripts" y pasarlo a `piloto.md`
+- [ ] `02-03-10` Recoger el formulario del Lector A sobre "HTTP, REST y JSON" y pasarlo a `piloto.md`
+- [ ] `02-03-11` Recoger el formulario del Lector A sobre "SDKs: lo que hacen por ti" y pasarlo a `piloto.md`
+- [ ] `02-03-12` Recoger el formulario del Lector A sobre "Secretos y variables de entorno" y pasarlo a `piloto.md`
+- [ ] `02-03-13` Recoger el formulario del Lector A sobre "Desarrollo asistido por IA" y pasarlo a `piloto.md`
+- [ ] `02-03-14` Recoger el formulario del Lector A sobre "Publica tu Bestiario en GitHub" y pasarlo a `piloto.md`
+- [ ] `02-03-15` Recoger el formulario del Lector A sobre "Repaso" y pasarlo a `piloto.md`
+
+## Parte II, Módulo 3: revisión del autor
+
+- [ ] `02-03-01` Revisar "La línea de comandos" y anotar tus comentarios
+- [ ] `02-03-02` Revisar "Control de versiones con Git" y anotar tus comentarios
+- [ ] `02-03-03` Revisar "Commits e historial" y anotar tus comentarios
+- [ ] `02-03-04` Revisar "Ramas y fusiones" y anotar tus comentarios
+- [ ] `02-03-05` Revisar "Repositorios remotos y pull requests" y anotar tus comentarios
+- [ ] `02-03-06` Revisar "GitHub y sus alternativas hoy" y anotar tus comentarios
+- [ ] `02-03-07` Revisar "El editor y la depuración" y anotar tus comentarios
+- [ ] `02-03-08` Revisar "VS Code y sus alternativas hoy" y anotar tus comentarios
+- [ ] `02-03-09` Revisar "Notebooks frente a scripts" y anotar tus comentarios
+- [ ] `02-03-10` Revisar "HTTP, REST y JSON" y anotar tus comentarios
+- [ ] `02-03-11` Revisar "SDKs: lo que hacen por ti" y anotar tus comentarios
+- [ ] `02-03-12` Revisar "Secretos y variables de entorno" y anotar tus comentarios
+- [ ] `02-03-13` Revisar "Desarrollo asistido por IA" y anotar tus comentarios
+- [ ] `02-03-14` Revisar "Publica tu Bestiario en GitHub" y anotar tus comentarios
+- [ ] `02-03-15` Revisar "Repaso" y anotar tus comentarios
+- [ ] Punto de control del Módulo 3 (Entorno de desarrollo): anotar las decisiones en `piloto.md`
+
+## Parte II, Módulo 4: entregar las lecciones a los lectores
+
+### Lector A
+
+- [ ] `02-04-01` Entregar "Funciona en mi máquina: el problema de los entornos" al Lector A
+- [ ] `02-04-02` Entregar "Imágenes y contenedores" al Lector A
+- [ ] `02-04-03` Entregar "Docker y sus alternativas hoy" al Lector A
+- [ ] `02-04-04` Entregar "Escribir un Dockerfile" al Lector A
+- [ ] `02-04-05` Entregar "Buenas prácticas de Dockerfile" al Lector A
+- [ ] `02-04-06` Entregar "Volúmenes" al Lector A
+- [ ] `02-04-07` Entregar "Redes y puertos" al Lector A
+- [ ] `02-04-08` Entregar "Docker Compose" al Lector A
+- [ ] `02-04-09` Entregar "La GPU desde un contenedor" al Lector A
+- [ ] `02-04-10` Entregar "Reproducibilidad: versiones, semillas y determinismo" al Lector A
+- [ ] `02-04-11` Entregar "Tu entorno del curso con un LLM local" al Lector A
+- [ ] `02-04-12` Entregar "Repaso" al Lector A
+
+## Parte II, Módulo 4: recoger los formularios de los lectores
+
+### Lector A
+
+- [ ] `02-04-01` Recoger el formulario del Lector A sobre "Funciona en mi máquina: el problema de los entornos" y pasarlo a `piloto.md`
+- [ ] `02-04-02` Recoger el formulario del Lector A sobre "Imágenes y contenedores" y pasarlo a `piloto.md`
+- [ ] `02-04-03` Recoger el formulario del Lector A sobre "Docker y sus alternativas hoy" y pasarlo a `piloto.md`
+- [ ] `02-04-04` Recoger el formulario del Lector A sobre "Escribir un Dockerfile" y pasarlo a `piloto.md`
+- [ ] `02-04-05` Recoger el formulario del Lector A sobre "Buenas prácticas de Dockerfile" y pasarlo a `piloto.md`
+- [ ] `02-04-06` Recoger el formulario del Lector A sobre "Volúmenes" y pasarlo a `piloto.md`
+- [ ] `02-04-07` Recoger el formulario del Lector A sobre "Redes y puertos" y pasarlo a `piloto.md`
+- [ ] `02-04-08` Recoger el formulario del Lector A sobre "Docker Compose" y pasarlo a `piloto.md`
+- [ ] `02-04-09` Recoger el formulario del Lector A sobre "La GPU desde un contenedor" y pasarlo a `piloto.md`
+- [ ] `02-04-10` Recoger el formulario del Lector A sobre "Reproducibilidad: versiones, semillas y determinismo" y pasarlo a `piloto.md`
+- [ ] `02-04-11` Recoger el formulario del Lector A sobre "Tu entorno del curso con un LLM local" y pasarlo a `piloto.md`
+- [ ] `02-04-12` Recoger el formulario del Lector A sobre "Repaso" y pasarlo a `piloto.md`
+
+## Parte II, Módulo 4: revisión del autor
+
+- [ ] `02-04-01` Revisar "Funciona en mi máquina: el problema de los entornos" y anotar tus comentarios
+- [ ] `02-04-02` Revisar "Imágenes y contenedores" y anotar tus comentarios
+- [ ] `02-04-03` Revisar "Docker y sus alternativas hoy" y anotar tus comentarios
+- [ ] `02-04-04` Revisar "Escribir un Dockerfile" y anotar tus comentarios
+- [ ] `02-04-05` Revisar "Buenas prácticas de Dockerfile" y anotar tus comentarios
+- [ ] `02-04-06` Revisar "Volúmenes" y anotar tus comentarios
+- [ ] `02-04-07` Revisar "Redes y puertos" y anotar tus comentarios
+- [ ] `02-04-08` Revisar "Docker Compose" y anotar tus comentarios
+- [ ] `02-04-09` Revisar "La GPU desde un contenedor" y anotar tus comentarios
+- [ ] `02-04-10` Revisar "Reproducibilidad: versiones, semillas y determinismo" y anotar tus comentarios
+- [ ] `02-04-11` Revisar "Tu entorno del curso con un LLM local" y anotar tus comentarios
+- [ ] `02-04-12` Revisar "Repaso" y anotar tus comentarios
+- [ ] Punto de control del Módulo 4 (Docker y entornos reproducibles): anotar las decisiones en `piloto.md`
+
+## Parte II, Módulo 5: entregar las lecciones a los lectores
+
+### Lector A
+
+- [ ] `02-05-01` Entregar "Por qué la IA necesita hardware especial" al Lector A
+- [ ] `02-05-02` Entregar "CPU, GPU, TPU y NPU" al Lector A
+- [ ] `02-05-03` Entregar "Memoria y VRAM" al Lector A
+- [ ] `02-05-04` Entregar "Precisión numérica" al Lector A
+- [ ] `02-05-05` Entregar "Entrenar frente a inferir" al Lector A
+- [ ] `02-05-06` Entregar "La pila de software de IA" al Lector A
+- [ ] `02-05-07` Entregar "El hardware de IA hoy" al Lector A
+- [ ] `02-05-08` Entregar "Batch frente a tiempo real" al Lector A
+- [ ] `02-05-09` Entregar "Colas y workers" al Lector A
+- [ ] `02-05-10` Entregar "Local o en la nube" al Lector A
+- [ ] `02-05-11` Entregar "¿Cabe este modelo en tu equipo?" al Lector A
+- [ ] `02-05-12` Entregar "Repaso" al Lector A
+
+## Parte II, Módulo 5: recoger los formularios de los lectores
+
+### Lector A
+
+- [ ] `02-05-01` Recoger el formulario del Lector A sobre "Por qué la IA necesita hardware especial" y pasarlo a `piloto.md`
+- [ ] `02-05-02` Recoger el formulario del Lector A sobre "CPU, GPU, TPU y NPU" y pasarlo a `piloto.md`
+- [ ] `02-05-03` Recoger el formulario del Lector A sobre "Memoria y VRAM" y pasarlo a `piloto.md`
+- [ ] `02-05-04` Recoger el formulario del Lector A sobre "Precisión numérica" y pasarlo a `piloto.md`
+- [ ] `02-05-05` Recoger el formulario del Lector A sobre "Entrenar frente a inferir" y pasarlo a `piloto.md`
+- [ ] `02-05-06` Recoger el formulario del Lector A sobre "La pila de software de IA" y pasarlo a `piloto.md`
+- [ ] `02-05-07` Recoger el formulario del Lector A sobre "El hardware de IA hoy" y pasarlo a `piloto.md`
+- [ ] `02-05-08` Recoger el formulario del Lector A sobre "Batch frente a tiempo real" y pasarlo a `piloto.md`
+- [ ] `02-05-09` Recoger el formulario del Lector A sobre "Colas y workers" y pasarlo a `piloto.md`
+- [ ] `02-05-10` Recoger el formulario del Lector A sobre "Local o en la nube" y pasarlo a `piloto.md`
+- [ ] `02-05-11` Recoger el formulario del Lector A sobre "¿Cabe este modelo en tu equipo?" y pasarlo a `piloto.md`
+- [ ] `02-05-12` Recoger el formulario del Lector A sobre "Repaso" y pasarlo a `piloto.md`
+
+## Parte II, Módulo 5: revisión del autor
+
+- [ ] `02-05-01` Revisar "Por qué la IA necesita hardware especial" y anotar tus comentarios
+- [ ] `02-05-02` Revisar "CPU, GPU, TPU y NPU" y anotar tus comentarios
+- [ ] `02-05-03` Revisar "Memoria y VRAM" y anotar tus comentarios
+- [ ] `02-05-04` Revisar "Precisión numérica" y anotar tus comentarios
+- [ ] `02-05-05` Revisar "Entrenar frente a inferir" y anotar tus comentarios
+- [ ] `02-05-06` Revisar "La pila de software de IA" y anotar tus comentarios
+- [ ] `02-05-07` Revisar "El hardware de IA hoy" y anotar tus comentarios
+- [ ] `02-05-08` Revisar "Batch frente a tiempo real" y anotar tus comentarios
+- [ ] `02-05-09` Revisar "Colas y workers" y anotar tus comentarios
+- [ ] `02-05-10` Revisar "Local o en la nube" y anotar tus comentarios
+- [ ] `02-05-11` Revisar "¿Cabe este modelo en tu equipo?" y anotar tus comentarios
+- [ ] `02-05-12` Revisar "Repaso" y anotar tus comentarios
+- [ ] Punto de control del Módulo 5 (Hardware y arquitectura): anotar las decisiones en `piloto.md`

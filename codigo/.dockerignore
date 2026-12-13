@@ -1,0 +1,13 @@
+# Lo que no debe entrar en la imagen al construirla (lección 02-04-05)
+
+# Secretos: las claves llegan al contenedor como variables de entorno, nunca en la imagen
+.env
+
+# Entornos y cachés del anfitrión
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# El código de las lecciones se monta como volumen al ejecutar; no hace falta copiarlo
+0*-*/

@@ -8,6 +8,66 @@ Esta carpeta contiene el código de las prácticas del curso. Su estructura repl
 
 La lección muestra solo los fragmentos necesarios y enlaza aquí el programa completo, que puedes ejecutar y probar de forma independiente.
 
+## Preparar el entorno
+
+Todo el código del curso es un único proyecto de Python, gestionado con [uv](https://docs.astral.sh/uv/). La [lección 02-01-02](../curso/02-bases-tecnicas/01-python-para-ia/02-instalar-python-y-ejecutar-tu-primer-programa.md) explica cómo instalar uv. Después, desde esta carpeta:
+
+```bash
+uv sync
+```
+
+Esa orden instala la versión de Python que fija `.python-version` y todas las dependencias, con las versiones exactas de `uv.lock`. Solo hace falta repetirla cuando cambian las dependencias.
+
+Si una práctica llama a un LLM, copia `.env.example` como `.env`, en esta misma carpeta, y escribe la clave de tu proveedor. El fichero `.env` no se sube nunca al repositorio. Las claves y los proveedores se explican en la [lección 02-01-15](../curso/02-bases-tecnicas/01-python-para-ia/15-las-api-de-llm-de-hoy.md).
+
+## Ejecutar un programa
+
+Desde esta carpeta, con la ruta del programa:
+
+```bash
+uv run python 02-bases-tecnicas/01-python-para-ia/22-programa-tu-bucle-agentico/agent.py
+```
+
+## Ejecutar las pruebas
+
+Cada programa tiene sus pruebas en su carpeta. Para ejecutar todas, desde esta carpeta:
+
+```bash
+uv run pytest
+```
+
+Estas pruebas no llaman a ningún proveedor: usan un proveedor falso, así que funcionan gratis y sin clave. Las pruebas que llaman de verdad a un proveedor están marcadas como `real` y se ejecutan aparte. Las de un proveedor sin clave en el entorno se omiten:
+
+```bash
+uv run pytest -m real
+```
+
+Las pruebas de una lección importan su programa por el nombre, por ejemplo `from agent import run_agent`. El fichero [`conftest.py`](conftest.py) de esta carpeta hace que cada prueba encuentre el programa de su propia carpeta, aunque otra lección tenga un programa con el mismo nombre.
+
+## Código común
+
+La carpeta [`comun/`](comun/) tiene el código que usan muchas lecciones, de distintas partes:
+
+- [`comun/llm.py`](comun/llm.py): la capa de proveedores de LLM. Con `ask()` y `chat()`, el mismo programa funciona con Gemini, Mistral AI, Anthropic, OpenAI u Ollama (en local). El proveedor se elige con la variable de entorno `LLM_PROVIDER`. Incluye `FakeProvider`, el proveedor falso de las pruebas.
+- [`comun/canon.py`](comun/canon.py): lee las fichas de *El Bestiario* y las convierte en una tabla de números, para los programas que trabajan con los atributos de juego (Parte II, Módulo 2).
+
+## Entorno con Docker
+
+El [Módulo 4 de la Parte II](../curso/02-bases-tecnicas/04-docker-y-entornos-reproducibles/README.md) monta este mismo proyecto en un contenedor, junto con un LLM local, con el `Dockerfile` y el `compose.yaml` de esta carpeta.
+
+Desde esta carpeta:
+
+```bash
+docker compose up -d                               # el proyecto y Ollama
+docker compose exec ollama ollama pull lfm3:1.7b   # el modelo local, una vez
+docker compose exec curso uv run pytest            # las pruebas, dentro del contenedor
+docker compose down                                # al terminar
+```
+
+- [`Dockerfile`](Dockerfile) y [`.dockerignore`](.dockerignore): la imagen con Python y todas las dependencias. El código no se copia: se monta al ejecutar.
+- [`compose.yaml`](compose.yaml): el servicio `curso`, con el repositorio montado en `/curso`, y el servicio `ollama`, con los modelos en un volumen. Si el puerto 11434 está ocupado, cambia `OLLAMA_PORT` en `.env`.
+- [`compose.gpu.yaml`](compose.gpu.yaml): opcional, da una GPU de NVIDIA a Ollama con `docker compose -f compose.yaml -f compose.gpu.yaml up -d`.
+
 ## Relación con `proyectos/`
 
 Aquí solo está el material que usa una práctica concreta, como su programa o sus datos de ejemplo. Los materiales comunes de un proyecto conductor, que usan varias lecciones, están en [`proyectos/`](../proyectos/). Por ejemplo, el mundo canónico de *El Bestiario* está en [`proyectos/el-bestiario/`](../proyectos/el-bestiario/README.md).

@@ -1,1 +1,10 @@
 *.pdf
+
+# Secretos
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/

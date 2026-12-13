@@ -66,7 +66,7 @@ activadas las aprobaciones.
 
 Codex, Claude Code, Antigravity y Vibe Code trabajan sobre proyectos de código, a menudo guardados en
 GitHub, un servicio para guardar y compartir código. Los usarás a partir de la
-[Parte II](../../02-bases-tecnicas/README.md), cuando el curso empiece a programar. Cuatro diferencias
+[Parte II](../../02-bases-tecnicas/03-entorno-de-desarrollo/13-desarrollo-asistido-por-ia.md), cuando el curso empiece a programar. Cuatro diferencias
 para elegir entonces:
 
 - **Precio de entrada.** Codex en local y Antigravity tienen opciones gratuitas; Claude Code es de pago.

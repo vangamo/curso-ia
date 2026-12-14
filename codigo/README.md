@@ -48,6 +48,12 @@ Las pruebas que necesitan un servicio en marcha, como PostgreSQL o ClickHouse en
 uv run pytest -m servicio
 ```
 
+Las pruebas de Spark (Parte III, Módulo 2) necesitan PySpark y Java, que no están en el proyecto de uv: con `uv run pytest` se saltan. Se ejecutan en el contenedor de Spark de la [lección 05 del Módulo 2](../curso/03-datos/02-big-data-hadoop-y-spark/05-spark-en-tu-equipo.md). Con el contenedor encendido, desde su carpeta, `03-datos/02-big-data-hadoop-y-spark/05-spark-en-tu-equipo/`, ejecuta las pruebas del módulo y las del código común que usa (el contenedor no tiene las bibliotecas de los LLM, así que no ejecutes `comun` entero):
+
+```bash
+docker compose exec spark python -m pytest 03-datos/02-big-data-hadoop-y-spark comun/test_partidas.py comun/test_eventos_spark.py comun/test_corpus.py comun/test_formato.py
+```
+
 ## Grupos opcionales
 
 Algunas lecciones necesitan bibliotecas grandes que no todos los alumnos usarán. Están en grupos opcionales del `pyproject.toml`, que solo se instalan si los pides con `--group`:
@@ -66,6 +72,9 @@ La carpeta [`comun/`](comun/) tiene el código que usan muchas lecciones, de dis
 
 - [`comun/llm.py`](comun/llm.py): la capa de proveedores de LLM. Con `ask()` y `chat()`, el mismo programa funciona con Gemini, Mistral AI, Anthropic, OpenAI u Ollama (en local). El proveedor se elige con la variable de entorno `LLM_PROVIDER`. Incluye `FakeProvider`, el proveedor falso de las pruebas.
 - [`comun/canon.py`](comun/canon.py): lee las fichas de *El Bestiario* y las convierte en una tabla de números, para los programas que trabajan con los atributos de juego (Parte II, Módulo 2).
+- [`comun/partidas.py`](comun/partidas.py): genera los registros de partidas de *El Bestiario*, reproducibles con una semilla (Parte III, Módulo 2). Se ejecuta con `uv run python -m comun.partidas`.
+- [`comun/eventos_spark.py`](comun/eventos_spark.py) y [`comun/corpus.py`](comun/corpus.py): leen con Spark los registros y el catálogo, y leen el corpus de textos, para las lecciones del Módulo 2 de la Parte III.
+- [`comun/formato.py`](comun/formato.py): escribe los números como en castellano (1.234,5) en las salidas de los programas.
 
 ## Entorno con Docker
 

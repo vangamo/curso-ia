@@ -16,3 +16,13 @@ __pycache__/
 codigo/03-datos/**/target/
 codigo/03-datos/**/logs/
 codigo/03-datos/**/.user.yml
+
+# Big Data (Parte III, Módulo 2): los registros de partidas se generan en cada equipo, y Spark deja
+# sus tablas intermedias y su catálogo local donde se ejecuta
+proyectos/el-bestiario/datos/registros/
+proyectos/el-bestiario/datos/eventos/
+# El historial de cada grupo pesa unos 24 MB en CSV: en Git va solo en Parquet
+proyectos/el-bestiario/datos/historial_grupos.csv
+spark-warehouse/
+metastore_db/
+derby.log

@@ -55,7 +55,9 @@ Para crear una ficha nueva, copia la [plantilla de ficha](criaturas/_plantilla.m
 campo, sus valores admitidos y cómo se calcula el nivel de desafío. En el
 [Módulo 3 de la Parte I](../../curso/01-usar-la-ia/03-prompting-de-usuario/README.md) aprendes a
 generar fichas con un *chatbot*, y en la [Parte III](../../curso/03-datos/README.md) se construye a
-partir de ellas el catálogo de criaturas, que está en [`datos/`](datos/README.md).
+partir de ellas el catálogo de criaturas, que está en [`datos/`](datos/README.md), junto a los
+registros de partidas y sus tablas. Los textos mitológicos de dominio público que procesa el
+Módulo 2 de la Parte III están en [`corpus/`](corpus/README.md).
 
 ### Las Islas Áureas (tradición grecorromana)
 

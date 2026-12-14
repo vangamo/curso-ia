@@ -33,6 +33,7 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Acción | *Action* | Paso de un flujo que deja algo hecho fuera de la plataforma, como añadir una fila a una hoja de cálculo o enviar un correo. |
+| Acción (Spark) | *Action* | En Spark, operación que pide un resultado, como contar, mostrar o escribir, y hace que se ejecuten todas las transformaciones pendientes. |
 | Agente | *Agent* | Sistema de IA que, para cumplir un encargo, decide por su cuenta varios pasos seguidos, cada uno a partir del resultado del anterior. |
 | Agente de código | *Coding agent* | Agente que escribe un programa, lo ejecuta, lee los errores y lo corrige hasta que funciona. |
 | Agente de navegador | *Browser agent* | Agente que usa páginas web como una persona: las abre, hace clic, escribe en los formularios y navega entre ellas. |
@@ -53,6 +54,7 @@ letra, en orden alfabético con las demás:
 | Base de datos | *Database* | Programa que guarda datos organizados, normalmente en tablas, y responde a consultas sobre ellos. Las de las aplicaciones leen y escriben registros sueltos; las de análisis resumen muchas filas. |
 | Biblioteca | *Library* | Código escrito por otros, listo para usarlo en tus programas sin escribirlo tú, como NumPy o el SDK de un proveedor. |
 | Biblioteca de *prompts* | *Prompt library* | Colección ordenada de plantillas de *prompt* que ya sabes que funcionan, guardadas con su propósito y un ejemplo de resultado. |
+| Big Data | *Big Data* | Datos que, por su volumen, su velocidad o su variedad, ya no se pueden procesar en un equipo en un tiempo razonable. |
 | Bucle externo | *Outer loop* | Ciclo de alto nivel de un agente: planifica, revisa el resultado contra el encargo y decide si lo da por bueno o vuelve a trabajar. |
 | Bucle interno | *Inner loop* | Ciclo que un agente repite en cada paso: observa lo que tiene, razona qué hacer y actúa con una herramienta. |
 | Búsqueda web | *Web search* | Función de un *chatbot* que consulta páginas de internet y responde apoyándose en ellas, con enlaces a las fuentes. |
@@ -66,6 +68,7 @@ letra, en orden alfabético con las demás:
 | Calidad del dato | *Data quality* | Grado en que unos datos sirven para su uso: están completos, son válidos, no se repiten, son coherentes entre sí y están al día. Se comprueba con reglas en el *pipeline*. |
 | *Chatbot* | *Chatbot* | Programa con el que conversas por escrito o por voz. Los actuales funcionan con un LLM. |
 | Clase | *Class* | Molde que define qué datos (atributos) y qué operaciones (métodos) tienen los objetos de un tipo, como una criatura o un pedido. |
+| Clúster | *Cluster* | Grupo de máquinas conectadas que trabajan juntas como un solo sistema. Cada máquina es un nodo. |
 | Código abierto | *Open source* | Software cuya licencia permite usarlo, estudiarlo, modificarlo y redistribuirlo para cualquier fin, también comercial, como Apache 2.0 o MIT. No lo es el código visible con restricciones de uso. |
 | Código de estado | *Status code* | Número de tres cifras con el que un servidor HTTP indica el resultado de una petición: 2xx si fue bien, 4xx si el error está en la petición y 5xx si está en el servidor. |
 | Cola | *Queue* | Lista de trabajos pendientes, en orden de llegada, de la que los *workers* van sacando trabajos. Desacopla a quien pide un trabajo de quien lo hace. |
@@ -77,6 +80,7 @@ letra, en orden alfabético con las demás:
 | Control de versiones | *Version control* | Forma de guardar el historial de un proyecto como una serie de versiones, para ver qué cambió, volver atrás y trabajar en paralelo. Git es la herramienta más usada. |
 | Controlador | *Driver* | Programa del sistema operativo que sabe comunicarse con un dispositivo concreto, como una GPU. Cada versión soporta unos dispositivos y unas versiones del software que va encima. |
 | Conversación temporal | *Temporary chat* | Conversación que no se guarda en el historial ni crea recuerdos en la memoria del *chatbot*. Algunos productos la llaman de incógnito. |
+| Corpus | *Corpus* | Colección de textos reunida para analizarlos, normalmente con datos de cada texto, como su fuente o su idioma. |
 | Correlación | *Correlation* | Número entre -1 y 1 que mide si dos columnas de datos suben y bajan juntas (cerca de 1), en sentidos opuestos (cerca de -1) o sin relación lineal (cerca de 0). No indica que una cause la otra. |
 | CPU | *Central processing unit* | Procesador principal de un ordenador. Tiene pocos núcleos, muy rápidos y versátiles, y ejecuta cualquier tarea, una detrás de otra. |
 | CSV | *Comma-separated values* | Formato de texto para tablas: una línea por fila, con los valores separados por comas. No guarda tipos ni listas. |
@@ -90,6 +94,7 @@ letra, en orden alfabético con las demás:
 | DAG | *Directed acyclic graph* | Grafo dirigido y sin ciclos: un conjunto de tareas unidas por flechas que indican qué debe terminar antes de empezar otra. Es la forma en que un orquestador describe un *pipeline*. |
 | *Data lake* | *Data lake* | Almacenamiento barato en el que se guardan datos de cualquier tipo tal como llegan, en ficheros, para usarlos después: tablas en Parquet, JSON, imágenes o textos. |
 | *Data warehouse* | *Data warehouse* | Almacén de datos para análisis: guarda tablas limpias y con esquema, normalmente por columnas, y responde con SQL a consultas sobre muchas filas. |
+| *DataFrame* | *DataFrame* | Tabla de datos con columnas con nombre y tipo. En pandas está en la memoria de un proceso; en Spark está repartida en particiones y se calcula de forma perezosa. |
 | Dato personal | *Personal data* | Cualquier información sobre una persona identificada o que se puede identificar, como su nombre, su teléfono, una foto o una combinación de datos que permite saber quién es. |
 | *Deepfake* | *Deepfake* | Imagen, audio o vídeo generado o manipulado con IA para que parezca real, por ejemplo una persona diciendo algo que nunca dijo. |
 | Delimitador | *Delimiter* | Marca, como unas etiquetas o comillas triples, que separa en un *prompt* el material de las instrucciones. |
@@ -104,20 +109,25 @@ letra, en orden alfabético con las demás:
 | Docker Compose | *Docker Compose* | Herramienta que describe varios contenedores, con sus volúmenes, puertos y variables, en un fichero `compose.yaml`, y los arranca juntos. |
 | Dockerfile | *Dockerfile* | Fichero de texto con las instrucciones para construir una imagen, una por línea. |
 | Dominio público | *Public domain* | Situación de una obra cuyos derechos de autor han caducado, de modo que cualquiera puede usarla. Las traducciones y ediciones modernas pueden tener derechos propios. |
+| *Driver* | *Driver* | En Spark, el proceso que ejecuta tu programa, construye el plan y reparte las tareas entre los ejecutores. |
 
 ### E
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Ejecución | *Run*, *execution* | Cada vez que un flujo se pone en marcha y recorre sus pasos. La plataforma guarda un historial de ejecuciones. |
+| Ejecutor | *Executor* | En Spark, proceso que ejecuta sobre sus particiones las tareas que le manda el *driver*, y puede guardar datos en memoria. |
 | ELT | *Extract, Load, Transform* | Forma de *pipeline* que carga los datos tal como vienen y los transforma después dentro del destino, normalmente con SQL. |
 | Entorno virtual | *Virtual environment* | Instalación de Python aislada para un solo proyecto, con sus propias bibliotecas, que no interfiere con otros proyectos ni con el sistema. |
 | Entrenamiento | *Training* | Proceso en el que un modelo ajusta su funcionamiento a partir de muchos ejemplos. Un LLM se entrena para predecir la siguiente palabra de enormes cantidades de texto. |
+| Escalado horizontal | *Horizontal scaling* | Aumentar la capacidad de un sistema añadiendo más máquinas que trabajan juntas. |
+| Escalado vertical | *Vertical scaling* | Aumentar la capacidad de un sistema con una máquina más grande: más memoria, más núcleos o más disco. |
 | Espacio de edición | *Canvas*, *artifacts* | Panel junto a la conversación donde vive el resultado que haces con el *chatbot*, como un documento o un programa, y que se edita en lugar de repetirse en cada respuesta. |
 | Esquema de datos | *Data schema* | Lista de las columnas de una tabla o un fichero, con el tipo de cada una. No confundir con el esquema JSON, que describe la forma de un documento JSON. |
 | Esquema JSON | *JSON Schema* | Descripción estándar de la forma que deben tener unos datos JSON: qué propiedades tienen, de qué tipo y cuáles son obligatorias. Se usa, por ejemplo, para describir los parámetros de una herramienta a un LLM. |
 | Estandarización | *Standardization* | Forma de escalar una columna de datos restándole su media y dividiéndola por su desviación típica. El resultado dice cuántas desviaciones típicas se aleja cada valor de la media. |
 | ETL | *Extract, Transform, Load* | Forma de *pipeline* que transforma los datos en un programa aparte antes de cargarlos, de modo que al destino solo llegan datos limpios. |
+| Evaluación perezosa | *Lazy evaluation* | Forma de trabajar en la que las operaciones se anotan en un plan y no se calculan hasta que se pide un resultado. |
 | Excepción | *Exception* | Aviso que lanza un programa cuando algo sale mal, con el tipo de error y el punto donde ocurrió. Si nadie la captura, el programa se detiene. |
 
 ### F
@@ -147,6 +157,8 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Hadoop | *Hadoop* | Conjunto de herramientas de código abierto para guardar y procesar datos en clústeres de máquinas baratas: HDFS, MapReduce y YARN. |
+| HDFS | *Hadoop Distributed File System* | Sistema de ficheros de Hadoop. Parte cada fichero en bloques y guarda varias copias de cada bloque en máquinas distintas. |
 | Herramienta | *Tool* | Función externa que un chatbot o un agente puede usar para ampliar lo que hace el modelo, como buscar en internet, leer documentos o ejecutar código. |
 | HTTP | *Hypertext Transfer Protocol* | Protocolo con el que un cliente envía peticiones a un servidor y recibe respuestas. Lo usan la web y las API. |
 
@@ -189,6 +201,7 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| MapReduce | *MapReduce* | Modelo de procesamiento distribuido en tres fases: mapeo de cada trozo de los datos, mezcla de los resultados por clave y reducción de cada clave. |
 | Máquina virtual | *Virtual machine* | Ordenador simulado por software, con su propio sistema operativo completo, que se ejecuta dentro de otro. |
 | Marca de agua | *Watermark* | Señal, visible o invisible, que se añade a un contenido generado por IA para poder identificar su origen. |
 | Matriz | *Matrix* | Tabla de números con filas y columnas. Multiplicar una matriz por un vector calcula el producto escalar de cada fila con el vector; las capas de una red neuronal funcionan así. |
@@ -207,6 +220,7 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Nodo | *Node* | Cada una de las máquinas de un clúster. |
 | *Notebook* | *Notebook* | Documento que mezcla celdas de código, sus resultados y texto, y en el que las celdas se ejecutan una a una. El formato más extendido es el de Jupyter. |
 | NPU | *Neural processing unit* | Procesador de bajo consumo, dentro del chip de portátiles y móviles, hecho para ejecutar modelos de IA pequeños gastando poca energía. |
 
@@ -221,11 +235,14 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Palabra vacía | *Stop word* | Palabra muy frecuente que no aporta significado al analizar un texto, como un artículo o una preposición. |
 | Parámetro | *Parameter* | Cada uno de los números que un modelo ajusta durante el entrenamiento. El tamaño de un modelo se mide por su número de parámetros. |
 | Parquet | *Parquet* | Formato de fichero columnar y abierto, el más usado para tablas de datos. Guarda el esquema, comprime por columnas y deja leer solo algunas columnas. |
+| Partición | *Partition* | Trozo de un conjunto de datos que se procesa por separado, en una tarea. También, cada carpeta en que se divide una tabla guardada en ficheros. |
 | *Pipeline* de datos | *Data pipeline* | Secuencia de pasos, escrita como programa, que extrae datos de unas fuentes, los transforma y comprueba, y los carga en un destino. Se puede ejecutar de nuevo y da el mismo resultado. |
 | Plantilla de *prompt* | *Prompt template* | *Prompt* reutilizable con partes fijas y huecos con nombre para lo que cambia en cada uso. |
 | Precisión numérica | *Numerical precision* | Formato con el que se guarda cada número, como FP32, BF16 o INT8. Decide cuántos bytes ocupa cada parámetro y con cuánta exactitud se guarda. |
+| Procesamiento distribuido | *Distributed processing* | Procesar datos repartiendo el trabajo entre varias máquinas, cada una con una parte de los datos, y juntando después los resultados. |
 | Procesamiento por lotes | *Batch processing* | Forma de procesar muchos trabajos juntos, cuando nadie espera cada resultado. Aprovecha mejor el hardware y, con las API por lotes de los proveedores, cuesta menos. |
 | Producto escalar | *Dot product* | Operación entre dos vectores que multiplica sus componentes posición a posición y suma los resultados. Es grande cuando los dos vectores son altos en las mismas posiciones, y sirve también para ponderar datos con pesos. |
 | Programa | *Program* | Lista de instrucciones escritas en un lenguaje de programación, sin ambigüedades, que un ordenador sigue al pie de la letra. |
@@ -260,9 +277,11 @@ letra, en orden alfabético con las demás:
 | Servicio gestionado | *Managed service* | Forma de usar un programa en la que un proveedor lo instala, lo ejecuta y lo mantiene por ti, normalmente en la nube, a cambio de un pago por uso o por suscripción. |
 | Sesgo | *Bias* | Tendencia sistemática de un modelo a favorecer o perjudicar a ciertos grupos o puntos de vista, normalmente aprendida de sus datos de entrenamiento. |
 | Sesgo de automatización | *Automation bias* | Tendencia a dar por buena la respuesta de una máquina, incluso cuando los propios datos o la experiencia dicen otra cosa. |
+| *Shuffle* | *Shuffle* | Paso de un trabajo distribuido que vuelve a repartir los datos entre las particiones según una clave, moviéndolos entre procesos o máquinas. |
 | Similitud del coseno | *Cosine similarity* | Medida del parecido entre dos vectores según el ángulo que forman, sin tener en cuenta su longitud. Vale 1 si apuntan en la misma dirección, 0 si son perpendiculares y -1 si apuntan en sentidos opuestos. |
 | Sistema experto | *Expert system* | Programa de IA simbólica que aplica cientos o miles de reglas escritas por especialistas para resolver tareas acotadas, como un diagnóstico. |
 | Softmax | *Softmax* | Función que convierte un vector de puntuaciones cualesquiera en una distribución de probabilidad, con la exponencial y una división por la suma. Los LLM la usan para obtener la probabilidad de cada posible *token* siguiente. |
+| Spark | *Apache Spark* | Motor de código abierto para procesar grandes volúmenes de datos en un clúster, con *DataFrames*, SQL y *streaming*, que trabaja en memoria. |
 | SQL | *Structured Query Language* | Lenguaje declarativo para consultar y modificar tablas de datos: dices qué resultado quieres y el motor decide cómo calcularlo. Lo usan casi todas las bases de datos. |
 | Subagente | *Subagent* | Agente al que un orquestador encarga una parte de una tarea, con su propio contexto, y que le devuelve un resultado resumido. |
 
@@ -276,6 +295,7 @@ letra, en orden alfabético con las demás:
 | *Token* | *Token* | Trozo de texto con el que trabaja un LLM: una palabra, parte de una palabra o un signo. Los límites y los precios de los modelos se miden en *tokens*. |
 | TOML | *Tom's Obvious Minimal Language* | Formato de texto para ficheros de configuración, con secciones entre corchetes y valores de tipo claro. Es el de `pyproject.toml`. |
 | TPU | *Tensor processing unit* | Procesador de Google diseñado solo para las operaciones de las redes neuronales. Solo se puede usar alquilándolo en la nube de Google. |
+| Transformación (Spark) | *Transformation* | En Spark, operación que describe un *DataFrame* nuevo a partir de otro, como filtrar o agrupar, sin calcularlo todavía. |
 | *Transformer* | *Transformer* | Arquitectura de red neuronal presentada en 2017, muy eficaz con texto, sobre la que se construyen los LLM. |
 
 ### V
@@ -301,6 +321,7 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | YAML | *YAML Ain't Markup Language* | Formato de texto para configuración que marca la estructura con la sangría. Es el de los *frontmatter* y de `compose.yaml`. Convierte solos los valores sin comillas. |
+| YARN | *Yet Another Resource Negotiator* | Gestor de recursos de Hadoop: reparte la memoria y los núcleos del clúster entre las aplicaciones. |
 
 ---
 

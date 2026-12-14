@@ -1095,3 +1095,77 @@ de las lecciones de herramientas (07, 10, 11 y 13) se añadirán aquí si alguna
 - [ ] `03-01-15` Revisar "Orquesta tu pipeline: Prefect o Airflow" y anotar tus comentarios
 - [ ] `03-01-16` Revisar "Repaso" y anotar tus comentarios
 - [ ] Punto de control del Módulo 1 (Ingeniería de datos): anotar las decisiones en `piloto.md`
+
+# Parte III, Módulo 2: Big Data con Hadoop y Spark
+
+Change: `openspec/changes/desarrollar-p3-m2-big-data/` (su `piloto.md`). Los identificadores son
+`03-02-LL`. Solo lo lee el Lector A. Antes de entregar una lección con código, comprueba que
+`uv run pytest` pasa desde `codigo/` y que las pruebas de Spark pasan en el contenedor de la lección 05.
+
+## Parte III, Módulo 2: ilustración
+
+Mismo procedimiento que en el Módulo 1, con la ficha de "Fichas de la ilustración y los esquemas" del
+`piloto.md` de este change. La imagen va en la carpeta `img/` del módulo. Si la prueba de Databricks
+muestra que el texto de la lección 12 no basta, se añadirá aquí su esquema de pantalla.
+
+- [ ] `03-02-04` Dibujar y exportar la ilustración `img/04-arquitectura-de-spark.excalidraw` y `.svg`
+- [ ] `03-02-04` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+
+## Parte III, Módulo 2: prácticas y plataformas en tu equipo
+
+- [ ] `03-02-12` Hacer el camino A de "Procesa los registros de partidas" (Spark en Docker) y anotar en `piloto.md` qué falló o costó
+- [ ] `03-02-12` Hacer el camino B (Databricks Free Edition) siguiendo los pasos que preparó Claude, borrar todo al terminar y anotar en `piloto.md` los nombres de menú, los tiempos, la escala y el resultado de la comparación
+- [ ] `03-02-10` Revisar la tabla de plataformas de "Las plataformas de Big Data hoy" (licencias, planes gratuitos y precios) en sus fuentes oficiales y anotar la fecha en `piloto.md`
+
+## Parte III, Módulo 2: entregar las lecciones a los lectores
+
+### Lector A
+
+- [ ] `03-02-01` Entregar "El problema del Big Data" al Lector A
+- [ ] `03-02-02` Entregar "Procesamiento distribuido" al Lector A
+- [ ] `03-02-03` Entregar "Hadoop: HDFS, MapReduce y por qué existió" al Lector A
+- [ ] `03-02-04` Entregar "La arquitectura de Spark" al Lector A
+- [ ] `03-02-05` Entregar "Spark en tu equipo" al Lector A
+- [ ] `03-02-06` Entregar "DataFrames con PySpark" al Lector A
+- [ ] `03-02-07` Entregar "Spark SQL" al Lector A
+- [ ] `03-02-08` Entregar "Particiones, shuffle y rendimiento" al Lector A
+- [ ] `03-02-09` Entregar "Procesa un corpus de texto con Spark" al Lector A
+- [ ] `03-02-10` Entregar "Las plataformas de Big Data hoy" al Lector A
+- [ ] `03-02-11` Entregar "Cuándo no usar Spark" al Lector A
+- [ ] `03-02-12` Entregar "Procesa los registros de partidas: Spark o Databricks" al Lector A
+- [ ] `03-02-13` Entregar "Repaso" al Lector A
+
+## Parte III, Módulo 2: recoger los formularios de los lectores
+
+### Lector A
+
+- [ ] `03-02-01` Recoger el formulario del Lector A sobre "El problema del Big Data" y pasarlo a `piloto.md`
+- [ ] `03-02-02` Recoger el formulario del Lector A sobre "Procesamiento distribuido" y pasarlo a `piloto.md`
+- [ ] `03-02-03` Recoger el formulario del Lector A sobre "Hadoop: HDFS, MapReduce y por qué existió" y pasarlo a `piloto.md`
+- [ ] `03-02-04` Recoger el formulario del Lector A sobre "La arquitectura de Spark" y pasarlo a `piloto.md`
+- [ ] `03-02-05` Recoger el formulario del Lector A sobre "Spark en tu equipo" y pasarlo a `piloto.md`
+- [ ] `03-02-06` Recoger el formulario del Lector A sobre "DataFrames con PySpark" y pasarlo a `piloto.md`
+- [ ] `03-02-07` Recoger el formulario del Lector A sobre "Spark SQL" y pasarlo a `piloto.md`
+- [ ] `03-02-08` Recoger el formulario del Lector A sobre "Particiones, shuffle y rendimiento" y pasarlo a `piloto.md`
+- [ ] `03-02-09` Recoger el formulario del Lector A sobre "Procesa un corpus de texto con Spark" y pasarlo a `piloto.md`
+- [ ] `03-02-10` Recoger el formulario del Lector A sobre "Las plataformas de Big Data hoy" y pasarlo a `piloto.md`
+- [ ] `03-02-11` Recoger el formulario del Lector A sobre "Cuándo no usar Spark" y pasarlo a `piloto.md`
+- [ ] `03-02-12` Recoger el formulario del Lector A sobre "Procesa los registros de partidas: Spark o Databricks" y pasarlo a `piloto.md`
+- [ ] `03-02-13` Recoger el formulario del Lector A sobre "Repaso" y pasarlo a `piloto.md`
+
+## Parte III, Módulo 2: revisión del autor
+
+- [ ] `03-02-01` Revisar "El problema del Big Data" y anotar tus comentarios
+- [ ] `03-02-02` Revisar "Procesamiento distribuido" y anotar tus comentarios
+- [ ] `03-02-03` Revisar "Hadoop: HDFS, MapReduce y por qué existió" y anotar tus comentarios
+- [ ] `03-02-04` Revisar "La arquitectura de Spark" y anotar tus comentarios
+- [ ] `03-02-05` Revisar "Spark en tu equipo" y anotar tus comentarios
+- [ ] `03-02-06` Revisar "DataFrames con PySpark" y anotar tus comentarios
+- [ ] `03-02-07` Revisar "Spark SQL" y anotar tus comentarios
+- [ ] `03-02-08` Revisar "Particiones, shuffle y rendimiento" y anotar tus comentarios
+- [ ] `03-02-09` Revisar "Procesa un corpus de texto con Spark" y anotar tus comentarios
+- [ ] `03-02-10` Revisar "Las plataformas de Big Data hoy" y anotar tus comentarios
+- [ ] `03-02-11` Revisar "Cuándo no usar Spark" y anotar tus comentarios
+- [ ] `03-02-12` Revisar "Procesa los registros de partidas: Spark o Databricks" y anotar tus comentarios
+- [ ] `03-02-13` Revisar "Repaso" y anotar tus comentarios
+- [ ] Punto de control del Módulo 2 (Big Data con Hadoop y Spark): anotar las decisiones en `piloto.md`

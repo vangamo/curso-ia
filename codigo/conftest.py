@@ -33,3 +33,26 @@ def pytest_pycollect_makemodule(module_path: Path, parent):
         sys.path.remove(folder)
     sys.path.insert(0, folder)
     _forget_lesson_modules()
+
+
+@pytest.fixture(scope="session")
+def spark():
+    """Una sesión de Spark local para las pruebas del Módulo 2 de la Parte III.
+
+    Solo existe dentro del contenedor de Spark: con `uv run pytest`, en el proyecto del curso, no hay
+    PySpark y las pruebas que la piden se saltan. Usa dos hilos y pocas particiones, porque las pruebas
+    trabajan con pocos datos, y apaga la interfaz web para no ocupar el puerto 4040.
+    """
+    pytest.importorskip("pyspark")
+    from pyspark.sql import SparkSession
+
+    session = (
+        SparkSession.builder.master("local[2]")
+        .appName("pruebas-del-curso")
+        .config("spark.sql.shuffle.partitions", "2")
+        .config("spark.ui.enabled", "false")
+        .getOrCreate()
+    )
+    session.sparkContext.setLogLevel("ERROR")
+    yield session
+    session.stop()

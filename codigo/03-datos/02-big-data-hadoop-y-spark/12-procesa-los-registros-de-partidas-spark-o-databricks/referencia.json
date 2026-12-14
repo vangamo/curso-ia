@@ -1,0 +1,58 @@
+{
+  "escalas": {
+    "1": {
+      "lineas": 17230921,
+      "cortadas": 8406,
+      "repetidas": 17125,
+      "eventos": 17205390,
+      "partidas_por_region": {
+        "bosques-de-abedul": 352103,
+        "branas": 355561,
+        "brumas-verdes": 349162,
+        "fiordos-grises": 350384,
+        "islas-aureas": 351805,
+        "islas-del-alba": 351256,
+        "tierra-entre-rios": 347317
+      },
+      "partidas_por_anio": {
+        "2024": 668796,
+        "2025": 765697,
+        "2026": 1023095
+      },
+      "criaturas_mas_vistas": {
+        "each-uisge": 594206,
+        "kappa": 591628,
+        "tsuchigumo": 589854,
+        "ojancanu": 587617,
+        "draugr": 587195
+      }
+    },
+    "0.1": {
+      "lineas": 1763177,
+      "cortadas": 873,
+      "repetidas": 1737,
+      "eventos": 1760567,
+      "partidas_por_region": {
+        "bosques-de-abedul": 35521,
+        "branas": 37220,
+        "brumas-verdes": 36039,
+        "fiordos-grises": 35757,
+        "islas-aureas": 37394,
+        "islas-del-alba": 33875,
+        "tierra-entre-rios": 35584
+      },
+      "partidas_por_anio": {
+        "2024": 68714,
+        "2025": 78729,
+        "2026": 103947
+      },
+      "criaturas_mas_vistas": {
+        "ojancanu": 66033,
+        "each-uisge": 62872,
+        "draugr": 61836,
+        "anzu": 61529,
+        "troles": 60457
+      }
+    }
+  }
+}

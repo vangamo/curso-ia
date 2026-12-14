@@ -1,0 +1,59 @@
+# Spark para el Módulo 2 de la Parte III (lección 05). Desde esta carpeta:
+#
+#   docker compose up -d --build                     # construye la imagen y arranca Spark
+#   docker compose exec spark pyspark                # consola interactiva de PySpark
+#   docker compose exec spark python <programa.py>   # ejecuta un programa (rutas desde codigo/)
+#   docker compose down                              # lo para
+#
+# Mientras haya una aplicación de Spark en marcha, su interfaz web está en http://localhost:4040
+#
+# Opcional, un clúster pequeño en tu equipo (lecciones 04 y 08):
+#
+#   docker compose --profile cluster up -d           # añade un master y dos workers
+#
+# La interfaz del master queda en http://localhost:8090
+
+name: bestiario-spark
+
+x-spark: &spark
+  build: .
+  image: bestiario-spark:local
+  volumes:
+    # El repositorio entero: el código, el catálogo, el corpus y los registros de partidas
+    - ../../../..:/curso
+
+services:
+  spark:
+    <<: *spark
+    # Se queda encendido sin hacer nada: los programas se lanzan con "docker compose exec"
+    command: ["sleep", "infinity"]
+    hostname: spark
+    # Límite de memoria del contenedor: el driver (1,5 GB) más la máquina virtual de Java y Python
+    mem_limit: 3g
+    ports:
+      # Interfaz web de la aplicación. Si el 4040 está ocupado, elige otro con SPARK_UI_PORT
+      - "127.0.0.1:${SPARK_UI_PORT:-4040}:4040"
+
+  spark-master:
+    <<: *spark
+    profiles: ["cluster"]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master"]
+    hostname: spark-master
+    mem_limit: 768m
+    ports:
+      # Interfaz del master. No usa el 8080, que suelen ocupar otros servicios
+      - "127.0.0.1:${SPARK_MASTER_UI_PORT:-8090}:8080"
+
+  spark-worker-1: &worker
+    <<: *spark
+    profiles: ["cluster"]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://spark-master:7077"]
+    depends_on: [spark-master]
+    mem_limit: 1536m
+    environment:
+      # Lo que cada worker ofrece al clúster: un núcleo y 1 GB para sus ejecutores
+      SPARK_WORKER_CORES: "1"
+      SPARK_WORKER_MEMORY: 1g
+
+  spark-worker-2:
+    <<: *worker

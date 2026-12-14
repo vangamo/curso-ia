@@ -55,6 +55,7 @@ letra, en orden alfabético con las demás:
 | Biblioteca | *Library* | Código escrito por otros, listo para usarlo en tus programas sin escribirlo tú, como NumPy o el SDK de un proveedor. |
 | Biblioteca de *prompts* | *Prompt library* | Colección ordenada de plantillas de *prompt* que ya sabes que funcionan, guardadas con su propósito y un ejemplo de resultado. |
 | Big Data | *Big Data* | Datos que, por su volumen, su velocidad o su variedad, ya no se pueden procesar en un equipo en un tiempo razonable. |
+| *Broker* | *Broker* | Cada uno de los servidores de un clúster de Kafka. Guarda las particiones de los *topics*, recibe los mensajes de los productores y los entrega a los consumidores. |
 | Bucle externo | *Outer loop* | Ciclo de alto nivel de un agente: planifica, revisa el resultado contra el encargo y decide si lo da por bueno o vuelve a trabajar. |
 | Bucle interno | *Inner loop* | Ciclo que un agente repite en cada paso: observa lo que tiene, razona qué hacer y actúa con una herramienta. |
 | Búsqueda web | *Web search* | Función de un *chatbot* que consulta páginas de internet y responde apoyándose en ellas, con enlaces a las fuentes. |
@@ -66,15 +67,18 @@ letra, en orden alfabético con las demás:
 | Caché de claves y valores | *KV cache* | Memoria en la que un modelo de lenguaje guarda, de cada *token* ya procesado, los vectores que necesita para generar los siguientes. Crece con el contexto y con cada conversación simultánea. |
 | Cadena de pensamiento | *Chain of thought* | Técnica que pide al modelo escribir su razonamiento paso a paso antes de dar la respuesta. Los modelos de razonamiento lo hacen por su cuenta. |
 | Calidad del dato | *Data quality* | Grado en que unos datos sirven para su uso: están completos, son válidos, no se repiten, son coherentes entre sí y están al día. Se comprueba con reglas en el *pipeline*. |
+| Característica | *Feature* | Dato ya calculado sobre aquello que un modelo predice, como la racha de derrotas de un grupo, que el modelo recibe como entrada. Se calcula igual para entrenar y en producción. |
 | *Chatbot* | *Chatbot* | Programa con el que conversas por escrito o por voz. Los actuales funcionan con un LLM. |
 | Clase | *Class* | Molde que define qué datos (atributos) y qué operaciones (métodos) tienen los objetos de un tipo, como una criatura o un pedido. |
 | Clúster | *Cluster* | Grupo de máquinas conectadas que trabajan juntas como un solo sistema. Cada máquina es un nodo. |
 | Código abierto | *Open source* | Software cuya licencia permite usarlo, estudiarlo, modificarlo y redistribuirlo para cualquier fin, también comercial, como Apache 2.0 o MIT. No lo es el código visible con restricciones de uso. |
 | Código de estado | *Status code* | Número de tres cifras con el que un servidor HTTP indica el resultado de una petición: 2xx si fue bien, 4xx si el error está en la petición y 5xx si está en el servidor. |
 | Cola | *Queue* | Lista de trabajos pendientes, en orden de llegada, de la que los *workers* van sacando trabajos. Desacopla a quien pide un trabajo de quien lo hace. |
+| Cola de mensajes | *Message queue* | Servicio que guarda mensajes hasta que un consumidor los procesa y los confirma; entonces desaparecen. Reparte trabajos entre *workers*, con reintentos y prioridades. RabbitMQ es la más usada. |
 | *Commit* | *Commit* | Instantánea del estado de un proyecto guardada en el historial de Git, con un mensaje, una autoría, una fecha y un identificador único. |
 | Conector | *Connector* | Pieza de una plataforma de flujos que le permite trabajar con una aplicación concreta, con sus disparadores y acciones. |
 | Conflicto | *Merge conflict* | Situación en la que dos ramas cambiaron las mismas líneas y Git no puede decidir solo cuál conservar. Se resuelve editando el fichero. |
+| Consumidor | *Consumer* | Programa que lee mensajes de uno o varios *topics* de Kafka y confirma por qué *offset* va en cada partición. |
 | Contenedor | *Container* | Programa en ejecución aislado del resto del equipo, creado a partir de una imagen, con sus propios ficheros, red y procesos. Comparte el núcleo del sistema del anfitrión. |
 | Contexto | *Context* | Información que recibe el modelo junto a tu pregunta, como la conversación anterior o un documento que has pegado, y en la que se apoya para responder. |
 | Control de versiones | *Version control* | Forma de guardar el historial de un proyecto como una serie de versiones, para ver qué cambió, volver atrás y trabajar en paralelo. Git es la herramienta más usada. |
@@ -128,6 +132,7 @@ letra, en orden alfabético con las demás:
 | Estandarización | *Standardization* | Forma de escalar una columna de datos restándole su media y dividiéndola por su desviación típica. El resultado dice cuántas desviaciones típicas se aleja cada valor de la media. |
 | ETL | *Extract, Transform, Load* | Forma de *pipeline* que transforma los datos en un programa aparte antes de cargarlos, de modo que al destino solo llegan datos limpios. |
 | Evaluación perezosa | *Lazy evaluation* | Forma de trabajar en la que las operaciones se anotan en un plan y no se calculan hasta que se pide un resultado. |
+| Evento | *Event* | Registro de algo que ha ocurrido, con su hora y sus datos, como el final de un encuentro. No se modifica: si algo cambia, se publica otro evento. |
 | Excepción | *Exception* | Aviso que lanza un programa cuando algo sale mal, con el tipo de error y el punto donde ocurrió. Si nadie la captura, el programa se detiene. |
 
 ### F
@@ -149,9 +154,11 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Garantía de entrega | *Delivery guarantee* | Lo que promete un sistema sobre cuántas veces se procesa cada mensaje: como mucho una vez (puede perder), al menos una vez (puede repetir) o exactamente una vez. |
 | Generación de imágenes | *Image generation* | Creación de una imagen nueva a partir de una descripción en texto, o modificación de una existente, por un modelo de IA. |
 | GPU | *Graphics processing unit* | Procesador con miles de núcleos sencillos que hacen cálculos en paralelo. Nació para los gráficos y es la pieza clave para entrenar y ejecutar modelos de IA. |
 | Gradiente | *Gradient* | Vector con las derivadas de una función respecto a cada una de sus variables. Apunta en la dirección en la que la función sube más deprisa. |
+| Grupo de consumidores | *Consumer group* | Consumidores de Kafka con el mismo nombre de grupo, que se reparten las particiones de un *topic*: cada partición la lee uno solo. Cada grupo lleva su propia posición. |
 
 ### H
 
@@ -187,6 +194,13 @@ letra, en orden alfabético con las demás:
 | JSON | *JavaScript Object Notation* | Formato de texto para guardar e intercambiar datos estructurados, con listas y pares de clave y valor. Es el formato habitual de las API. |
 | JSON Lines | *JSON Lines* | Formato de texto con un registro JSON completo en cada línea. Permite añadir registros al final y leerlos de uno en uno. |
 
+### K
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| Kafka | *Apache Kafka* | Plataforma de código abierto que guarda flujos de eventos en registros de solo anexado, repartidos en particiones y replicados en un clúster, para que muchos programas los escriban y los lean. |
+| KRaft | *Kafka Raft* | Forma en que Kafka guarda los datos de su propio clúster (*topics*, particiones, líderes) con un grupo de controladores, sin ZooKeeper. Es la única desde Kafka 4.0. |
+
 ### L
 
 | Término | En inglés | Definición |
@@ -194,6 +208,7 @@ letra, en orden alfabético con las demás:
 | *Lakehouse* | *Lakehouse* | Arquitectura que guarda los datos en ficheros abiertos, como en un *data lake*, y añade encima un formato de tabla que permite tratarlos con SQL, cambios y versiones, como en un *data warehouse*. |
 | Latencia | *Latency* | Tiempo que pasa desde que se pide algo hasta que llega la respuesta. En un LLM se distingue la latencia hasta el primer *token* y hasta la respuesta completa. |
 | Lectura lateral | *Lateral reading* | Técnica de verificación que consiste en salir de una página o de una respuesta y consultar otras fuentes sobre ese dato y sobre quien lo publica. |
+| Líder | *Leader* | Réplica de una partición de Kafka que recibe las escrituras y las lecturas. Las demás réplicas la copian, y si su *broker* cae, una de ellas pasa a ser la líder. |
 | Lienzo | *Canvas* | Nombre que dan algunos *chatbots* a su espacio de edición. |
 | LLM | *Large language model* | Modelo de lenguaje de gran tamaño, entrenado con cantidades enormes de texto. En castellano no hay una traducción asentada. Es el tipo de modelo que hay detrás de los *chatbots* actuales. |
 
@@ -204,6 +219,7 @@ letra, en orden alfabético con las demás:
 | MapReduce | *MapReduce* | Modelo de procesamiento distribuido en tres fases: mapeo de cada trozo de los datos, mezcla de los resultados por clave y reducción de cada clave. |
 | Máquina virtual | *Virtual machine* | Ordenador simulado por software, con su propio sistema operativo completo, que se ejecuta dentro de otro. |
 | Marca de agua | *Watermark* | Señal, visible o invisible, que se añade a un contenido generado por IA para poder identificar su origen. |
+| Marca de agua (*streaming*) | *Watermark* | En un flujo, la hora de evento hasta la que se da por hecho que ya han llegado todos los eventos: la más alta vista menos un margen. Decide cuándo se cierra una ventana. |
 | Matriz | *Matrix* | Tabla de números con filas y columnas. Multiplicar una matriz por un vector calcula el producto escalar de cada fila con el vector; las capas de una red neuronal funcionan así. |
 | Memoria | *Memory* | Función de algunos chatbots que guarda datos sobre ti y los añade al contexto de cada conversación nueva. El modelo, por sí solo, no recuerda nada entre conversaciones. |
 | Memoria unificada | *Unified memory* | Memoria única que comparten la CPU y la GPU de un equipo, sin VRAM separada. Permite que la GPU use casi toda la memoria del equipo. |
@@ -228,6 +244,7 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| *Offset* | *Offset* | Número de orden de un mensaje dentro de su partición, que empieza en 0. Un consumidor recuerda por dónde va confirmando un *offset*. |
 | Orquestador | *Orchestrator* | Agente que divide un encargo en partes, las encarga a subagentes y reúne y revisa sus resultados. |
 | Orquestador de *pipelines* | *Workflow orchestrator* | Programa que ejecuta las tareas de un *pipeline* en el orden de su DAG, a la hora programada, con reintentos, avisos y un registro de cada ejecución. |
 
@@ -238,13 +255,14 @@ letra, en orden alfabético con las demás:
 | Palabra vacía | *Stop word* | Palabra muy frecuente que no aporta significado al analizar un texto, como un artículo o una preposición. |
 | Parámetro | *Parameter* | Cada uno de los números que un modelo ajusta durante el entrenamiento. El tamaño de un modelo se mide por su número de parámetros. |
 | Parquet | *Parquet* | Formato de fichero columnar y abierto, el más usado para tablas de datos. Guarda el esquema, comprime por columnas y deja leer solo algunas columnas. |
-| Partición | *Partition* | Trozo de un conjunto de datos que se procesa por separado, en una tarea. También, cada carpeta en que se divide una tabla guardada en ficheros. |
+| Partición | *Partition* | Trozo de un conjunto de datos que se procesa por separado, en una tarea. También, cada carpeta en que se divide una tabla guardada en ficheros. En Kafka, cada uno de los registros de solo anexado en que se divide un *topic*, con su propio orden. |
 | *Pipeline* de datos | *Data pipeline* | Secuencia de pasos, escrita como programa, que extrae datos de unas fuentes, los transforma y comprueba, y los carga en un destino. Se puede ejecutar de nuevo y da el mismo resultado. |
 | Plantilla de *prompt* | *Prompt template* | *Prompt* reutilizable con partes fijas y huecos con nombre para lo que cambia en cada uso. |
 | Precisión numérica | *Numerical precision* | Formato con el que se guarda cada número, como FP32, BF16 o INT8. Decide cuántos bytes ocupa cada parámetro y con cuánta exactitud se guarda. |
 | Procesamiento distribuido | *Distributed processing* | Procesar datos repartiendo el trabajo entre varias máquinas, cada una con una parte de los datos, y juntando después los resultados. |
 | Procesamiento por lotes | *Batch processing* | Forma de procesar muchos trabajos juntos, cuando nadie espera cada resultado. Aprovecha mejor el hardware y, con las API por lotes de los proveedores, cuesta menos. |
 | Producto escalar | *Dot product* | Operación entre dos vectores que multiplica sus componentes posición a posición y suma los resultados. Es grande cuando los dos vectores son altos en las mismas posiciones, y sirve también para ponderar datos con pesos. |
+| Productor | *Producer* | Programa que escribe mensajes en un *topic* de Kafka, con una clave opcional que decide su partición. |
 | Programa | *Program* | Lista de instrucciones escritas en un lenguaje de programación, sin ambigüedades, que un ordenador sigue al pie de la letra. |
 | *Prompt* | *Prompt* | Texto con el que se le pide algo a un modelo. Incluye el mensaje y todo lo que el modelo recibe con él, como la conversación anterior, los documentos o las instrucciones guardadas. |
 | *Prompt* de sistema | *System prompt* | Instrucciones que una aplicación da al modelo al principio de cada conversación, con el rol `system`, para fijar su comportamiento, su tono o sus límites. La persona usuaria no las ve. |
@@ -259,11 +277,16 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| RabbitMQ | *RabbitMQ* | Cola de mensajes de código abierto muy extendida, con enrutado de mensajes por tipo, prioridades y reintentos. Desde la versión 3.9 tiene también *streams*, registros que se pueden releer. |
 | Rama | *Branch* | Línea de desarrollo independiente dentro de un repositorio, que permite trabajar en un cambio sin tocar la versión principal hasta fusionarlo. |
 | Red neuronal | *Neural network* | Modelo formado por muchas unidades sencillas conectadas en capas, que ajustan sus conexiones a partir de ejemplos. Se inspira de forma libre en el cerebro. |
+| Reequilibrio | *Rebalance* | Nuevo reparto de las particiones entre los consumidores de un grupo, cuando uno entra o sale. |
 | Registro de imágenes | *Container registry* | Servidor que guarda imágenes para compartirlas y descargarlas, como Docker Hub. |
+| Registro de solo anexado | *Append-only log* | Secuencia de mensajes en la que solo se añade al final y nada se modifica. Cada mensaje tiene su posición, y cada lector puede leer desde la que quiera. |
+| Réplica | *Replica* | Cada copia de una partición de Kafka, en un *broker* distinto. Una es la líder; las demás la copian para que no se pierdan datos si un *broker* cae. |
 | Repositorio | *Repository* | Carpeta de un proyecto junto con todo su historial de versiones. |
 | Repositorio remoto | *Remote* | Copia de un repositorio en otro sitio, normalmente un servidor, con la que se sincroniza el repositorio local para compartir el trabajo. |
+| Retraso del consumidor | *Consumer lag* | Mensajes que a un grupo de consumidores le faltan por leer: la diferencia entre el último *offset* de cada partición y el que ha confirmado. Si crece sin parar, el grupo no da abasto. |
 | Rol | *Role* | Punto de vista o perfil desde el que se pide al modelo que responda, como "editor de una revista" o "técnico de soporte". |
 | Ruta | *Path* | Dirección de un fichero o una carpeta. Es absoluta si empieza en la raíz del disco, y relativa si parte de la carpeta en la que estás. |
 
@@ -283,6 +306,7 @@ letra, en orden alfabético con las demás:
 | Softmax | *Softmax* | Función que convierte un vector de puntuaciones cualesquiera en una distribución de probabilidad, con la exponencial y una división por la suma. Los LLM la usan para obtener la probabilidad de cada posible *token* siguiente. |
 | Spark | *Apache Spark* | Motor de código abierto para procesar grandes volúmenes de datos en un clúster, con *DataFrames*, SQL y *streaming*, que trabaja en memoria. |
 | SQL | *Structured Query Language* | Lenguaje declarativo para consultar y modificar tablas de datos: dices qué resultado quieres y el motor decide cómo calcularlo. Lo usan casi todas las bases de datos. |
+| *Streaming* | *Streaming* | Forma de procesar los datos según llegan, evento a evento o en microlotes de segundos, en lugar de esperar a tenerlos todos. También se dice procesamiento en flujo. |
 | Subagente | *Subagent* | Agente al que un orquestador encarga una parte de una tarea, con su propio contexto, y que le devuelve un resultado resumido. |
 
 ### T
@@ -292,8 +316,12 @@ letra, en orden alfabético con las demás:
 | Tarea programada | *Scheduled task* | Petición que un *chatbot* ejecuta solo a una hora fijada, una vez o de forma periódica, y cuyo resultado te notifica. |
 | Tasa de aprendizaje | *Learning rate* | Número que decide el tamaño de cada paso del descenso de gradiente. Si es demasiado pequeña, el entrenamiento es lento; si es demasiado grande, oscila o diverge. |
 | Terminal | *Terminal* | Programa en el que se escriben órdenes de texto para el ordenador. Dentro funciona una *shell*, como PowerShell o bash, que interpreta esas órdenes. |
+| Tiempo de evento | *Event time* | Hora a la que ocurrió un evento, la que lleva el propio evento. Calcular con ella da el mismo resultado aunque los eventos lleguen tarde o se procesen otra vez. |
+| Tiempo de proceso | *Processing time* | Hora a la que un programa procesa un evento. Depende de cuándo llega, así que cambia con los retrasos y los reinicios. |
 | *Token* | *Token* | Trozo de texto con el que trabaja un LLM: una palabra, parte de una palabra o un signo. Los límites y los precios de los modelos se miden en *tokens*. |
 | TOML | *Tom's Obvious Minimal Language* | Formato de texto para ficheros de configuración, con secciones entre corchetes y valores de tipo claro. Es el de `pyproject.toml`. |
+| *Topic* | *Topic* | Nombre bajo el que Kafka guarda un flujo de mensajes del mismo tipo, como las partidas, repartido en particiones. |
+| *Topic* compactado | *Compacted topic* | *Topic* de Kafka que, en lugar de borrar los mensajes por antigüedad, guarda al menos el último de cada clave. Sirve para guardar el estado actual de cada clave. |
 | TPU | *Tensor processing unit* | Procesador de Google diseñado solo para las operaciones de las redes neuronales. Solo se puede usar alquilándolo en la nube de Google. |
 | Transformación (Spark) | *Transformation* | En Spark, operación que describe un *DataFrame* nuevo a partir de otro, como filtrar o agrupar, sin calcularlo todavía. |
 | *Transformer* | *Transformer* | Arquitectura de red neuronal presentada en 2017, muy eficaz con texto, sobre la que se construyen los LLM. |
@@ -305,6 +333,7 @@ letra, en orden alfabético con las demás:
 | Variable | *Variable* | Nombre que apunta a un valor en un programa, para poder usarlo más adelante. |
 | Variable de entorno | *Environment variable* | Valor con nombre que el sistema entrega a un programa al arrancar. Se usa para la configuración y las claves, que así no van escritas en el código. |
 | Vector | *Vector* | Lista ordenada de números en la que cada posición mide una cosa. Se puede ver como una flecha con una dirección, que indica el perfil, y una longitud, que indica el tamaño. La IA representa casi todos sus datos como vectores. |
+| Ventana | *Window* | En un flujo, periodo de tiempo de evento en que se agrupan los eventos para calcular, como cada hora. Las hay fijas, deslizantes y de sesión. |
 | Ventana de contexto | *Context window* | Cantidad máxima de texto, medida en *tokens*, que un modelo puede leer de una vez, incluida toda la conversación. |
 | Vocabulario | *Vocabulary* | Lista cerrada de *tokens* que conoce un modelo y con la que representa cualquier texto. |
 | Volumen | *Volume* | Almacenamiento gestionado por Docker que se monta en un contenedor y conserva los datos aunque el contenedor se borre. |

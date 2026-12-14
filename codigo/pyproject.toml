@@ -26,6 +26,9 @@ dependencies = [
     "prefect>=3.9",
     "psycopg[binary]>=3.3",
     "clickhouse-connect>=1.14",
+    # Streaming (Parte III, Módulo 3)
+    "confluent-kafka>=2.16",
+    "pika>=1.5",
 ]
 
 [dependency-groups]

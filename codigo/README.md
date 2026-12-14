@@ -54,6 +54,20 @@ Las pruebas de Spark (Parte III, Módulo 2) necesitan PySpark y Java, que no est
 docker compose exec spark python -m pytest 03-datos/02-big-data-hadoop-y-spark comun/test_partidas.py comun/test_eventos_spark.py comun/test_corpus.py comun/test_formato.py
 ```
 
+Las del Módulo 3 de la Parte III necesitan Kafka. Arráncalo desde la carpeta de la [lección 04 del Módulo 3](../curso/03-datos/03-streaming-con-kafka/04-kafka-en-tu-equipo.md), `03-datos/03-streaming-con-kafka/04-kafka-en-tu-equipo/`, con `docker compose up -d`; para la prueba de la lección 10, también RabbitMQ, con `docker compose --profile rabbitmq up -d rabbitmq`, y espera unos 30 segundos a que acepte conexiones. Después, desde esta carpeta:
+
+```bash
+uv run pytest -m servicio 03-datos/03-streaming-con-kafka
+```
+
+Las de Spark Structured Streaming se ejecutan en el contenedor de Spark de ese mismo `compose.yaml`, que se arranca con `docker compose --profile spark up -d --build`. Desde la carpeta de la lección 04:
+
+```bash
+docker compose exec spark python -m pytest -m servicio 03-datos/03-streaming-con-kafka
+```
+
+En el contenedor, las pruebas que usan el cliente de Kafka de Python se saltan, y en tu equipo, las de Spark: cada una se ejecuta donde tiene lo que necesita.
+
 ## Grupos opcionales
 
 Algunas lecciones necesitan bibliotecas grandes que no todos los alumnos usarán. Están en grupos opcionales del `pyproject.toml`, que solo se instalan si los pides con `--group`:
@@ -74,6 +88,9 @@ La carpeta [`comun/`](comun/) tiene el código que usan muchas lecciones, de dis
 - [`comun/canon.py`](comun/canon.py): lee las fichas de *El Bestiario* y las convierte en una tabla de números, para los programas que trabajan con los atributos de juego (Parte II, Módulo 2).
 - [`comun/partidas.py`](comun/partidas.py): genera los registros de partidas de *El Bestiario*, reproducibles con una semilla (Parte III, Módulo 2). Se ejecuta con `uv run python -m comun.partidas`.
 - [`comun/eventos_spark.py`](comun/eventos_spark.py) y [`comun/corpus.py`](comun/corpus.py): leen con Spark los registros y el catálogo, y leen el corpus de textos, para las lecciones del Módulo 2 de la Parte III.
+- [`comun/flujo.py`](comun/flujo.py): envía a Kafka un día de partidas como un flujo de eventos, al ritmo del juego, con desorden, repeticiones y, si se pide, un parche que desequilibra una criatura (Parte III, Módulo 3). Se ejecuta con `uv run python -m comun.flujo`.
+- [`comun/caracteristicas.py`](comun/caracteristicas.py): calcula las características de cada grupo de jugadores, igual en flujo y por lotes, con la marca de agua y la deduplicación (Parte III, Módulo 3).
+- [`comun/kafka.py`](comun/kafka.py): la conexión con Kafka, en tu equipo (`127.0.0.1:9092`) o, con `KAFKA_USAR_NUBE=1` y las variables `KAFKA_NUBE_*` de `.env`, en la nube; y `recreate_topic()`, que deja un *topic* vacío (Parte III, Módulo 3).
 - [`comun/formato.py`](comun/formato.py): escribe los números como en castellano (1.234,5) en las salidas de los programas.
 
 ## Entorno con Docker

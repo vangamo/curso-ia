@@ -1,0 +1,17 @@
+{
+  "dia": "2026-07-18",
+  "con_parche": {
+    "grupos": 4412,
+    "encuentros": 27290,
+    "victorias": 14138,
+    "grupos_con_racha_de_derrotas_de_5_o_mas": 255,
+    "alertas": ["basilisco 18:00", "basilisco 19:00", "basilisco 20:00", "basilisco 21:00"]
+  },
+  "sin_parche": {
+    "grupos": 4412,
+    "encuentros": 27290,
+    "victorias": 14350,
+    "grupos_con_racha_de_derrotas_de_5_o_mas": 251,
+    "alertas": []
+  }
+}

@@ -1169,3 +1169,77 @@ muestra que el texto de la lección 12 no basta, se añadirá aquí su esquema d
 - [ ] `03-02-12` Revisar "Procesa los registros de partidas: Spark o Databricks" y anotar tus comentarios
 - [ ] `03-02-13` Revisar "Repaso" y anotar tus comentarios
 - [ ] Punto de control del Módulo 2 (Big Data con Hadoop y Spark): anotar las decisiones en `piloto.md`
+
+# Parte III, Módulo 3: Streaming con Kafka
+
+Change: `openspec/changes/desarrollar-p3-m3-streaming-con-kafka/` (su `piloto.md`). Los identificadores
+son `03-03-LL`. Solo lo lee el Lector A. Antes de entregar una lección con código, comprueba que
+`uv run pytest` pasa desde `codigo/`, que las pruebas con Kafka pasan con `uv run pytest -m servicio`
+y que las de Spark pasan en el contenedor de la lección 04.
+
+## Parte III, Módulo 3: ilustración
+
+Mismo procedimiento que en el Módulo 1, con la ficha de "Fichas de la ilustración y los esquemas" del
+`piloto.md` de este change. La imagen va en la carpeta `img/` del módulo.
+
+- [ ] `03-03-03` Dibujar y exportar la ilustración `img/03-arquitectura-de-kafka.excalidraw` y `.svg`
+- [ ] `03-03-03` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+
+## Parte III, Módulo 3: prácticas y plataformas en tu equipo
+
+- [ ] `03-03-12` Hacer el camino A de "Características y alertas en tiempo real" (Kafka y Spark en Docker) y anotar en `piloto.md` qué falló o costó, y la memoria que usó tu equipo
+- [ ] `03-03-12` Hacer el camino B (Aiven, plan gratuito) siguiendo los pasos que preparó Claude y anotar en `piloto.md` si pidió tarjeta, los nombres de menú, los tiempos, la velocidad usada y la salida de `comprueba.py --sin-alertas`
+- [ ] `03-03-10` Revisar las tablas de "Las plataformas de streaming hoy" (licencias, planes gratuitos y precios) en sus fuentes oficiales y anotar la fecha en `piloto.md`
+
+## Parte III, Módulo 3: entregar las lecciones a los lectores
+
+### Lector A
+
+- [ ] `03-03-01` Entregar "Lotes y flujos" al Lector A
+- [ ] `03-03-02` Entregar "Eventos y el registro de solo anexado" al Lector A
+- [ ] `03-03-03` Entregar "La arquitectura de Kafka" al Lector A
+- [ ] `03-03-04` Entregar "Kafka en tu equipo" al Lector A
+- [ ] `03-03-05` Entregar "Productores" al Lector A
+- [ ] `03-03-06` Entregar "Consumidores y grupos de consumidores" al Lector A
+- [ ] `03-03-07` Entregar "El tiempo, las ventanas y el estado" al Lector A
+- [ ] `03-03-08` Entregar "Entregas repetidas y desorden" al Lector A
+- [ ] `03-03-09` Entregar "Spark Structured Streaming" al Lector A
+- [ ] `03-03-10` Entregar "Las plataformas de streaming hoy" al Lector A
+- [ ] `03-03-11` Entregar "El streaming en los sistemas de IA" al Lector A
+- [ ] `03-03-12` Entregar "Características y alertas en tiempo real" al Lector A
+- [ ] `03-03-13` Entregar "Repaso" al Lector A
+
+## Parte III, Módulo 3: recoger los formularios de los lectores
+
+### Lector A
+
+- [ ] `03-03-01` Recoger el formulario del Lector A sobre "Lotes y flujos" y pasarlo a `piloto.md`
+- [ ] `03-03-02` Recoger el formulario del Lector A sobre "Eventos y el registro de solo anexado" y pasarlo a `piloto.md`
+- [ ] `03-03-03` Recoger el formulario del Lector A sobre "La arquitectura de Kafka" y pasarlo a `piloto.md`
+- [ ] `03-03-04` Recoger el formulario del Lector A sobre "Kafka en tu equipo" y pasarlo a `piloto.md`
+- [ ] `03-03-05` Recoger el formulario del Lector A sobre "Productores" y pasarlo a `piloto.md`
+- [ ] `03-03-06` Recoger el formulario del Lector A sobre "Consumidores y grupos de consumidores" y pasarlo a `piloto.md`
+- [ ] `03-03-07` Recoger el formulario del Lector A sobre "El tiempo, las ventanas y el estado" y pasarlo a `piloto.md`
+- [ ] `03-03-08` Recoger el formulario del Lector A sobre "Entregas repetidas y desorden" y pasarlo a `piloto.md`
+- [ ] `03-03-09` Recoger el formulario del Lector A sobre "Spark Structured Streaming" y pasarlo a `piloto.md`
+- [ ] `03-03-10` Recoger el formulario del Lector A sobre "Las plataformas de streaming hoy" y pasarlo a `piloto.md`
+- [ ] `03-03-11` Recoger el formulario del Lector A sobre "El streaming en los sistemas de IA" y pasarlo a `piloto.md`
+- [ ] `03-03-12` Recoger el formulario del Lector A sobre "Características y alertas en tiempo real" y pasarlo a `piloto.md`
+- [ ] `03-03-13` Recoger el formulario del Lector A sobre "Repaso" y pasarlo a `piloto.md`
+
+## Parte III, Módulo 3: revisión del autor
+
+- [ ] `03-03-01` Revisar "Lotes y flujos" y anotar tus comentarios
+- [ ] `03-03-02` Revisar "Eventos y el registro de solo anexado" y anotar tus comentarios
+- [ ] `03-03-03` Revisar "La arquitectura de Kafka" y anotar tus comentarios
+- [ ] `03-03-04` Revisar "Kafka en tu equipo" y anotar tus comentarios
+- [ ] `03-03-05` Revisar "Productores" y anotar tus comentarios
+- [ ] `03-03-06` Revisar "Consumidores y grupos de consumidores" y anotar tus comentarios
+- [ ] `03-03-07` Revisar "El tiempo, las ventanas y el estado" y anotar tus comentarios
+- [ ] `03-03-08` Revisar "Entregas repetidas y desorden" y anotar tus comentarios
+- [ ] `03-03-09` Revisar "Spark Structured Streaming" y anotar tus comentarios
+- [ ] `03-03-10` Revisar "Las plataformas de streaming hoy" y anotar tus comentarios
+- [ ] `03-03-11` Revisar "El streaming en los sistemas de IA" y anotar tus comentarios
+- [ ] `03-03-12` Revisar "Características y alertas en tiempo real" y anotar tus comentarios
+- [ ] `03-03-13` Revisar "Repaso" y anotar tus comentarios
+- [ ] Punto de control del Módulo 3 (Streaming con Kafka): anotar las decisiones en `piloto.md`

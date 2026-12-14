@@ -23,6 +23,9 @@ proyectos/el-bestiario/datos/registros/
 proyectos/el-bestiario/datos/eventos/
 # El historial de cada grupo pesa unos 24 MB en CSV: en Git va solo en Parquet
 proyectos/el-bestiario/datos/historial_grupos.csv
+# Streaming (Parte III, Módulo 3): el día "verdadero" que escribe el productor y los puntos de control
+# y salidas de los trabajos de Spark Structured Streaming
+proyectos/el-bestiario/datos/flujo/
 spark-warehouse/
 metastore_db/
 derby.log

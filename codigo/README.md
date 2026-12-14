@@ -42,6 +42,22 @@ Estas pruebas no llaman a ningún proveedor: usan un proveedor falso, así que f
 uv run pytest -m real
 ```
 
+Las pruebas que necesitan un servicio en marcha, como PostgreSQL o ClickHouse en Docker, están marcadas como `servicio`. Arranca antes el servicio, como explica su lección, y ejecútalas con:
+
+```bash
+uv run pytest -m servicio
+```
+
+## Grupos opcionales
+
+Algunas lecciones necesitan bibliotecas grandes que no todos los alumnos usarán. Están en grupos opcionales del `pyproject.toml`, que solo se instalan si los pides con `--group`:
+
+- `dbt`: dbt con DuckDB, para la [lección 07 del Módulo 1 de la Parte III](../curso/03-datos/01-ingenieria-de-datos/07-las-herramientas-de-etl-y-elt-hoy.md). Por ejemplo, `uv run --group dbt pytest 03-datos/01-ingenieria-de-datos/07-las-herramientas-de-etl-y-elt-hoy`.
+- `bigquery`: el cliente de BigQuery, para el camino B de la [lección 11 del Módulo 1 de la Parte III](../curso/03-datos/01-ingenieria-de-datos/11-un-warehouse-columnar-clickhouse-o-bigquery.md).
+
+Sin el grupo, sus pruebas se saltan.
+
+
 Las pruebas de una lección importan su programa por el nombre, por ejemplo `from agent import run_agent`. El fichero [`conftest.py`](conftest.py) de esta carpeta hace que cada prueba encuentre el programa de su propia carpeta, aunque otra lección tenga un programa con el mismo nombre.
 
 ## Código común

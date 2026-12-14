@@ -1,0 +1,26 @@
+# PostgreSQL para la lección 10 (Parte III, Módulo 1). Desde esta carpeta:
+#
+#   docker compose up -d       # arranca PostgreSQL
+#   docker compose down        # lo para; los datos siguen en el volumen
+#   docker compose down -v     # lo para y borra también los datos
+
+name: bestiario-postgres
+
+services:
+  postgres:
+    image: postgres:18.7-trixie
+    environment:
+      # Usuario, contraseña y base de datos que se crean al arrancar por primera vez.
+      # Una contraseña así solo vale porque el puerto se publica solo en tu equipo (127.0.0.1).
+      POSTGRES_USER: bestiario
+      POSTGRES_PASSWORD: bestiario
+      POSTGRES_DB: bestiario
+    ports:
+      # Si ya tienes un PostgreSQL en el 5432, elige otro puerto con POSTGRES_PORT
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      # Desde la versión 18, la imagen guarda los datos en /var/lib/postgresql
+      - datos:/var/lib/postgresql
+
+volumes:
+  datos:

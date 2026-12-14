@@ -50,6 +50,7 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| Base de datos | *Database* | Programa que guarda datos organizados, normalmente en tablas, y responde a consultas sobre ellos. Las de las aplicaciones leen y escriben registros sueltos; las de análisis resumen muchas filas. |
 | Biblioteca | *Library* | Código escrito por otros, listo para usarlo en tus programas sin escribirlo tú, como NumPy o el SDK de un proveedor. |
 | Biblioteca de *prompts* | *Prompt library* | Colección ordenada de plantillas de *prompt* que ya sabes que funcionan, guardadas con su propósito y un ejemplo de resultado. |
 | Bucle externo | *Outer loop* | Ciclo de alto nivel de un agente: planifica, revisa el resultado contra el encargo y decide si lo da por bueno o vuelve a trabajar. |
@@ -62,8 +63,10 @@ letra, en orden alfabético con las demás:
 | --- | --- | --- |
 | Caché de claves y valores | *KV cache* | Memoria en la que un modelo de lenguaje guarda, de cada *token* ya procesado, los vectores que necesita para generar los siguientes. Crece con el contexto y con cada conversación simultánea. |
 | Cadena de pensamiento | *Chain of thought* | Técnica que pide al modelo escribir su razonamiento paso a paso antes de dar la respuesta. Los modelos de razonamiento lo hacen por su cuenta. |
+| Calidad del dato | *Data quality* | Grado en que unos datos sirven para su uso: están completos, son válidos, no se repiten, son coherentes entre sí y están al día. Se comprueba con reglas en el *pipeline*. |
 | *Chatbot* | *Chatbot* | Programa con el que conversas por escrito o por voz. Los actuales funcionan con un LLM. |
 | Clase | *Class* | Molde que define qué datos (atributos) y qué operaciones (métodos) tienen los objetos de un tipo, como una criatura o un pedido. |
+| Código abierto | *Open source* | Software cuya licencia permite usarlo, estudiarlo, modificarlo y redistribuirlo para cualquier fin, también comercial, como Apache 2.0 o MIT. No lo es el código visible con restricciones de uso. |
 | Código de estado | *Status code* | Número de tres cifras con el que un servidor HTTP indica el resultado de una petición: 2xx si fue bien, 4xx si el error está en la petición y 5xx si está en el servidor. |
 | Cola | *Queue* | Lista de trabajos pendientes, en orden de llegada, de la que los *workers* van sacando trabajos. Desacopla a quien pide un trabajo de quien lo hace. |
 | *Commit* | *Commit* | Instantánea del estado de un proyecto guardada en el historial de Git, con un mensaje, una autoría, una fecha y un identificador único. |
@@ -76,6 +79,7 @@ letra, en orden alfabético con las demás:
 | Conversación temporal | *Temporary chat* | Conversación que no se guarda en el historial ni crea recuerdos en la memoria del *chatbot*. Algunos productos la llaman de incógnito. |
 | Correlación | *Correlation* | Número entre -1 y 1 que mide si dos columnas de datos suben y bajan juntas (cerca de 1), en sentidos opuestos (cerca de -1) o sin relación lineal (cerca de 0). No indica que una cause la otra. |
 | CPU | *Central processing unit* | Procesador principal de un ordenador. Tiene pocos núcleos, muy rápidos y versátiles, y ejecuta cualquier tarea, una detrás de otra. |
+| CSV | *Comma-separated values* | Formato de texto para tablas: una línea por fila, con los valores separados por comas. No guarda tipos ni listas. |
 | Cuantización | *Quantization* | Conversión de los pesos de un modelo ya entrenado a un formato con menos bits, normalmente enteros, para que ocupe menos memoria y vaya más rápido, con poca pérdida de calidad. |
 | CUDA | *CUDA* | Plataforma de NVIDIA para usar sus GPU en cálculos generales, no solo gráficos. Casi todo el software de IA se ha construido sobre ella. |
 
@@ -83,6 +87,9 @@ letra, en orden alfabético con las demás:
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| DAG | *Directed acyclic graph* | Grafo dirigido y sin ciclos: un conjunto de tareas unidas por flechas que indican qué debe terminar antes de empezar otra. Es la forma en que un orquestador describe un *pipeline*. |
+| *Data lake* | *Data lake* | Almacenamiento barato en el que se guardan datos de cualquier tipo tal como llegan, en ficheros, para usarlos después: tablas en Parquet, JSON, imágenes o textos. |
+| *Data warehouse* | *Data warehouse* | Almacén de datos para análisis: guarda tablas limpias y con esquema, normalmente por columnas, y responde con SQL a consultas sobre muchas filas. |
 | Dato personal | *Personal data* | Cualquier información sobre una persona identificada o que se puede identificar, como su nombre, su teléfono, una foto o una combinación de datos que permite saber quién es. |
 | *Deepfake* | *Deepfake* | Imagen, audio o vídeo generado o manipulado con IA para que parezca real, por ejemplo una persona diciendo algo que nunca dijo. |
 | Delimitador | *Delimiter* | Marca, como unas etiquetas o comillas triples, que separa en un *prompt* el material de las instrucciones. |
@@ -103,11 +110,14 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Ejecución | *Run*, *execution* | Cada vez que un flujo se pone en marcha y recorre sus pasos. La plataforma guarda un historial de ejecuciones. |
+| ELT | *Extract, Load, Transform* | Forma de *pipeline* que carga los datos tal como vienen y los transforma después dentro del destino, normalmente con SQL. |
 | Entorno virtual | *Virtual environment* | Instalación de Python aislada para un solo proyecto, con sus propias bibliotecas, que no interfiere con otros proyectos ni con el sistema. |
 | Entrenamiento | *Training* | Proceso en el que un modelo ajusta su funcionamiento a partir de muchos ejemplos. Un LLM se entrena para predecir la siguiente palabra de enormes cantidades de texto. |
 | Espacio de edición | *Canvas*, *artifacts* | Panel junto a la conversación donde vive el resultado que haces con el *chatbot*, como un documento o un programa, y que se edita en lugar de repetirse en cada respuesta. |
+| Esquema de datos | *Data schema* | Lista de las columnas de una tabla o un fichero, con el tipo de cada una. No confundir con el esquema JSON, que describe la forma de un documento JSON. |
 | Esquema JSON | *JSON Schema* | Descripción estándar de la forma que deben tener unos datos JSON: qué propiedades tienen, de qué tipo y cuáles son obligatorias. Se usa, por ejemplo, para describir los parámetros de una herramienta a un LLM. |
 | Estandarización | *Standardization* | Forma de escalar una columna de datos restándole su media y dividiéndola por su desviación típica. El resultado dice cuántas desviaciones típicas se aleja cada valor de la media. |
+| ETL | *Extract, Transform, Load* | Forma de *pipeline* que transforma los datos en un programa aparte antes de cargarlos, de modo que al destino solo llegan datos limpios. |
 | Excepción | *Exception* | Aviso que lanza un programa cuando algo sale mal, con el tipo de error y el punto donde ocurrió. Si nadie la captura, el programa se detiene. |
 
 ### F
@@ -118,6 +128,7 @@ letra, en orden alfabético con las demás:
 | *Few-shot* | *Few-shot* | Técnica que incluye en el *prompt* varios ejemplos del resultado esperado. Con un ejemplo se llama *one-shot*, y sin ninguno, *zero-shot*. |
 | Fichero de bloqueo | *Lockfile* | Fichero que fija la versión exacta de todas las dependencias de un proyecto, para que se instalen siempre las mismas. |
 | Flujo | *Workflow* | Descripción de una tarea en piezas que una plataforma puede ejecutar: un disparador, unos pasos y unas acciones. |
+| Formato columnar | *Columnar format* | Forma de guardar una tabla en la que los valores de cada columna van juntos. Comprime mejor y permite leer solo las columnas necesarias, lo que conviene al análisis. |
 | Formato de salida | *Output format* | Forma que se pide a la respuesta del modelo: tipo de texto, longitud, tono y estructura. |
 | *Framework* | *Framework* | Biblioteca que da la estructura para construir algo. Un *framework* de IA, como PyTorch, ofrece las operaciones y capas para construir, entrenar y ejecutar modelos, en CPU o GPU. |
 | Función | *Function* | Trozo de programa con nombre que recibe unos datos, hace un trabajo y devuelve un resultado; se escribe una vez y se usa tantas veces como haga falta. |
@@ -147,6 +158,7 @@ letra, en orden alfabético con las demás:
 | IA general | *Artificial general intelligence (AGI)* | IA hipotética que igualaría a una persona en cualquier tarea intelectual. Hoy es un objetivo y un tema de debate, no una realidad. |
 | IA generativa | *Generative AI* | Sistemas de IA que crean contenido nuevo, como texto, imágenes, música o código. |
 | IA simbólica | *Symbolic AI* | Enfoque de la IA basado en reglas y símbolos escritos por personas. Dominó desde los años 50 hasta los 80. |
+| Idempotencia | *Idempotency* | Propiedad de una operación que, ejecutada varias veces con los mismos datos, deja el mismo resultado que ejecutada una vez. Permite reintentar un paso sin miedo. |
 | Imagen | *Image* | Plantilla de solo lectura con los ficheros de un sistema mínimo, las bibliotecas y el programa, a partir de la cual se crean contenedores. Se construye en capas. |
 | Inferencia | *Inference* | Uso de un modelo ya entrenado para obtener una respuesta o una predicción. Cada vez que escribes a un chatbot, el modelo hace inferencia. |
 | Instrucciones personalizadas | *Custom instructions* | Texto fijo que un *chatbot* tiene en cuenta en todas tus conversaciones, o en las de un proyecto, para no repetir quién eres ni cómo quieres las respuestas. No cambian el modelo. |
@@ -161,11 +173,13 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | JSON | *JavaScript Object Notation* | Formato de texto para guardar e intercambiar datos estructurados, con listas y pares de clave y valor. Es el formato habitual de las API. |
+| JSON Lines | *JSON Lines* | Formato de texto con un registro JSON completo en cada línea. Permite añadir registros al final y leerlos de uno en uno. |
 
 ### L
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
+| *Lakehouse* | *Lakehouse* | Arquitectura que guarda los datos en ficheros abiertos, como en un *data lake*, y añade encima un formato de tabla que permite tratarlos con SQL, cambios y versiones, como en un *data warehouse*. |
 | Latencia | *Latency* | Tiempo que pasa desde que se pide algo hasta que llega la respuesta. En un LLM se distingue la latencia hasta el primer *token* y hasta la respuesta completa. |
 | Lectura lateral | *Lateral reading* | Técnica de verificación que consiste en salir de una página o de una respuesta y consultar otras fuentes sobre ese dato y sobre quien lo publica. |
 | Lienzo | *Canvas* | Nombre que dan algunos *chatbots* a su espacio de edición. |
@@ -201,12 +215,15 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Orquestador | *Orchestrator* | Agente que divide un encargo en partes, las encarga a subagentes y reúne y revisa sus resultados. |
+| Orquestador de *pipelines* | *Workflow orchestrator* | Programa que ejecuta las tareas de un *pipeline* en el orden de su DAG, a la hora programada, con reintentos, avisos y un registro de cada ejecución. |
 
 ### P
 
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | Parámetro | *Parameter* | Cada uno de los números que un modelo ajusta durante el entrenamiento. El tamaño de un modelo se mide por su número de parámetros. |
+| Parquet | *Parquet* | Formato de fichero columnar y abierto, el más usado para tablas de datos. Guarda el esquema, comprime por columnas y deja leer solo algunas columnas. |
+| *Pipeline* de datos | *Data pipeline* | Secuencia de pasos, escrita como programa, que extrae datos de unas fuentes, los transforma y comprueba, y los carga en un destino. Se puede ejecutar de nuevo y da el mismo resultado. |
 | Plantilla de *prompt* | *Prompt template* | *Prompt* reutilizable con partes fijas y huecos con nombre para lo que cambia en cada uso. |
 | Precisión numérica | *Numerical precision* | Formato con el que se guarda cada número, como FP32, BF16 o INT8. Decide cuántos bytes ocupa cada parámetro y con cuánta exactitud se guarda. |
 | Procesamiento por lotes | *Batch processing* | Forma de procesar muchos trabajos juntos, cuando nadie espera cada resultado. Aprovecha mejor el hardware y, con las API por lotes de los proveedores, cuesta menos. |
@@ -240,11 +257,13 @@ letra, en orden alfabético con las demás:
 | SDK | *Software development kit* | Biblioteca oficial que ofrece un servicio para usarlo desde un lenguaje de programación, como el SDK de Python de un proveedor de LLM. |
 | Secreto | *Secret* | Dato que da acceso a algo, como una clave de API o una contraseña. Nunca se escribe en el código ni se guarda en el historial de un repositorio. |
 | Semilla | *Seed* | Número inicial de un generador de números pseudoaleatorios. Con la misma semilla y la misma versión del generador, se obtiene siempre la misma secuencia. |
+| Servicio gestionado | *Managed service* | Forma de usar un programa en la que un proveedor lo instala, lo ejecuta y lo mantiene por ti, normalmente en la nube, a cambio de un pago por uso o por suscripción. |
 | Sesgo | *Bias* | Tendencia sistemática de un modelo a favorecer o perjudicar a ciertos grupos o puntos de vista, normalmente aprendida de sus datos de entrenamiento. |
 | Sesgo de automatización | *Automation bias* | Tendencia a dar por buena la respuesta de una máquina, incluso cuando los propios datos o la experiencia dicen otra cosa. |
 | Similitud del coseno | *Cosine similarity* | Medida del parecido entre dos vectores según el ángulo que forman, sin tener en cuenta su longitud. Vale 1 si apuntan en la misma dirección, 0 si son perpendiculares y -1 si apuntan en sentidos opuestos. |
 | Sistema experto | *Expert system* | Programa de IA simbólica que aplica cientos o miles de reglas escritas por especialistas para resolver tareas acotadas, como un diagnóstico. |
 | Softmax | *Softmax* | Función que convierte un vector de puntuaciones cualesquiera en una distribución de probabilidad, con la exponencial y una división por la suma. Los LLM la usan para obtener la probabilidad de cada posible *token* siguiente. |
+| SQL | *Structured Query Language* | Lenguaje declarativo para consultar y modificar tablas de datos: dices qué resultado quieres y el motor decide cómo calcularlo. Lo usan casi todas las bases de datos. |
 | Subagente | *Subagent* | Agente al que un orquestador encarga una parte de una tarea, con su propio contexto, y que le devuelve un resultado resumido. |
 
 ### T
@@ -255,6 +274,7 @@ letra, en orden alfabético con las demás:
 | Tasa de aprendizaje | *Learning rate* | Número que decide el tamaño de cada paso del descenso de gradiente. Si es demasiado pequeña, el entrenamiento es lento; si es demasiado grande, oscila o diverge. |
 | Terminal | *Terminal* | Programa en el que se escriben órdenes de texto para el ordenador. Dentro funciona una *shell*, como PowerShell o bash, que interpreta esas órdenes. |
 | *Token* | *Token* | Trozo de texto con el que trabaja un LLM: una palabra, parte de una palabra o un signo. Los límites y los precios de los modelos se miden en *tokens*. |
+| TOML | *Tom's Obvious Minimal Language* | Formato de texto para ficheros de configuración, con secciones entre corchetes y valores de tipo claro. Es el de `pyproject.toml`. |
 | TPU | *Tensor processing unit* | Procesador de Google diseñado solo para las operaciones de las redes neuronales. Solo se puede usar alquilándolo en la nube de Google. |
 | *Transformer* | *Transformer* | Arquitectura de red neuronal presentada en 2017, muy eficaz con texto, sobre la que se construyen los LLM. |
 
@@ -275,6 +295,12 @@ letra, en orden alfabético con las demás:
 | Término | En inglés | Definición |
 | --- | --- | --- |
 | *Worker* | *Worker* | Programa que saca trabajos de una cola, los hace y guarda el resultado, una y otra vez. Para hacer más trabajo, se arrancan más *workers*. |
+
+### Y
+
+| Término | En inglés | Definición |
+| --- | --- | --- |
+| YAML | *YAML Ain't Markup Language* | Formato de texto para configuración que marca la estructura con la sangría. Es el de los *frontmatter* y de `compose.yaml`. Convierte solos los valores sin comillas. |
 
 ---
 

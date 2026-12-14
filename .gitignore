@@ -8,3 +8,11 @@
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
+
+# Datos generados (Parte III, Módulo 1): las bases de DuckDB se regeneran con el pipeline,
+# y dbt escribe sus resultados en target/, sus registros en logs/ y un identificador en .user.yml
+*.duckdb
+*.duckdb.wal
+codigo/03-datos/**/target/
+codigo/03-datos/**/logs/
+codigo/03-datos/**/.user.yml

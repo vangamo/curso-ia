@@ -1,0 +1,15 @@
+version: 2
+
+# Los datos de origen: el catálogo que escribe el pipeline de la lección 14.
+# Ya está "cargado": dbt lo lee directamente del fichero Parquet.
+sources:
+  - name: bestiario
+    meta:
+      external_location: "../../../../../proyectos/el-bestiario/datos/{name}.parquet"
+    tables:
+      - name: catalogo
+        columns:
+          - name: id
+            data_tests:
+              - unique
+              - not_null

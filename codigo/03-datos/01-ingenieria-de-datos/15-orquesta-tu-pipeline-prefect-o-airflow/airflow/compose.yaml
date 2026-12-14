@@ -1,0 +1,32 @@
+# Airflow para el camino B de la lección 15 (Parte III, Módulo 1). Desde esta carpeta:
+#
+#   docker compose up -d --build   # construye la imagen y arranca Airflow (la primera vez, unos minutos)
+#   docker compose down            # lo para
+#
+# La interfaz web queda en http://localhost:8080
+
+name: bestiario-airflow
+
+services:
+  airflow:
+    build: .
+    image: bestiario-airflow:local
+    # "standalone": todo Airflow en un solo contenedor, con una base de datos SQLite.
+    # Sirve para aprender y probar en tu equipo; en una empresa, cada pieza va por separado.
+    command: standalone
+    # En Linux, pon en AIRFLOW_UID tu identificador de usuario (id -u) para poder escribir en el repositorio
+    user: "${AIRFLOW_UID:-50000}:0"
+    environment:
+      # Dónde están los DAG: la carpeta dags/ de aquí, dentro del repositorio montado
+      AIRFLOW__CORE__DAGS_FOLDER: /curso/codigo/03-datos/01-ingenieria-de-datos/15-orquesta-tu-pipeline-prefect-o-airflow/airflow/dags
+      # Sin los DAG de ejemplo que trae Airflow
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      # Sin pantalla de acceso: todos entran como administrador. Solo vale porque el puerto
+      # se publica solo en tu equipo (127.0.0.1)
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "true"
+    ports:
+      # Si el 8080 está ocupado, elige otro con AIRFLOW_PORT
+      - "127.0.0.1:${AIRFLOW_PORT:-8080}:8080"
+    volumes:
+      # El repositorio entero: el DAG, el código de la lección 14, el canon y el catálogo
+      - ../../../../..:/curso

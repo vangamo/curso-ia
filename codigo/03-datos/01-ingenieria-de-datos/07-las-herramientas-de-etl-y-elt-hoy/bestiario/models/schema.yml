@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_criaturas
+    description: "Una fila por criatura, con las columnas que usan los demás modelos."
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null
+      - name: region
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["islas-aureas", "fiordos-grises", "brumas-verdes", "branas",
+                         "bosques-de-abedul", "islas-del-alba", "tierra-entre-rios"]
+  - name: resumen_por_region
+    description: "Una fila por región, con el número de criaturas y su nivel de desafío."
+    columns:
+      - name: region
+        data_tests:
+          - unique
+          - not_null

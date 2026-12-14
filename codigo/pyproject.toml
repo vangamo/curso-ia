@@ -20,12 +20,28 @@ dependencies = [
     "pandas>=3.1",
     # Hardware (Parte II, Módulo 5)
     "psutil>=7.2",
+    # Ingeniería de datos (Parte III, Módulo 1)
+    "pyarrow>=26.0",
+    "duckdb>=2.0",
+    "prefect>=3.9",
+    "psycopg[binary]>=3.3",
+    "clickhouse-connect>=1.14",
 ]
 
 [dependency-groups]
 dev = [
     "jupyter>=1.1",
     "pytest>=9.0",
+]
+# dbt (Parte III, Módulo 1, lección 07). Aparte porque ocupa unos 350 MB y solo lo usa una
+# lección: se instala con "uv sync --group dbt" o se usa con "uv run --group dbt dbt ...".
+dbt = [
+    "dbt-duckdb>=1.11",
+]
+# Cliente de BigQuery (Parte III, Módulo 1, lección 11, camino B). Aparte porque solo lo usa ese
+# camino: se usa con "uv run --group bigquery ...".
+bigquery = [
+    "google-cloud-bigquery>=3.40",
 ]
 
 [build-system]
@@ -36,8 +52,9 @@ build-backend = "hatchling.build"
 packages = ["comun"]
 
 [tool.pytest.ini_options]
-addopts = "--import-mode=importlib -m 'not real'"
+addopts = "--import-mode=importlib -m 'not real and not servicio'"
 markers = [
     "real: llama a un proveedor de LLM real; se ejecuta con `uv run pytest -m real` y necesita una clave",
+    "servicio: necesita un servicio en marcha, como una base de datos en Docker; se ejecuta con `uv run pytest -m servicio`",
 ]
-testpaths = ["comun", "02-bases-tecnicas"]
+testpaths = ["comun", "02-bases-tecnicas", "03-datos"]

@@ -1,0 +1,33 @@
+# Identificador de Wikidata de cada criatura del canon de El Bestiario.
+#
+# Se eligieron a mano el 13-12-2026, comprobando que el elemento es la criatura de la
+# tradición correcta y no otra cosa con el mismo nombre. Buscar por nombre no basta: la
+# búsqueda de "cuélebre", por ejemplo, devuelve antes el elemento genérico "dragón" (Q7559).
+#
+# Si una criatura no tiene un elemento adecuado, deja su valor vacío (null): el pipeline
+# lo acepta y el informe de calidad lo avisa.
+#
+# Los datos de Wikidata tienen licencia CC0: se pueden usar sin atribución.
+
+anzu: Q614747        # Anzû; en Wikidata se llama "Zu" en inglés e "Imdugud" en castellano
+basilisco: Q152519
+bean-sidhe: Q273112  # banshee, el personaje del folclore irlandés (no el de los cómics)
+cuelebre: Q1146797
+draugr: Q1255927
+each-uisge: Q658849
+harpias: Q181360
+hidra: Q170379       # la Hidra de Lerna
+kappa: Q335140       # el yōkai (no la letra griega ni la marca de ropa)
+lamassu: Q616332
+leshy: Q1056876      # en Wikidata se llama "Lisovik" en castellano
+lindworm: Q287065
+musussu: Q595421
+nue: Q1165886
+ojancanu: Q3848808
+puca: Q2120968
+quimera: Q182790
+rusalkas: Q336237
+trasgu: Q3322013
+troles: Q12581       # el trol del folclore escandinavo (no el de internet, Q11281)
+tsuchigumo: Q2063089
+zmey: Q620939        # el dragón eslavo en general

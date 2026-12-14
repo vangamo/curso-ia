@@ -1,0 +1,32 @@
+# ClickHouse para el camino A de la lección 11 (Parte III, Módulo 1). Desde esta carpeta:
+#
+#   docker compose up -d       # arranca ClickHouse
+#   docker compose down        # lo para; los datos siguen en el volumen
+#   docker compose down -v     # lo para y borra también los datos
+
+name: bestiario-clickhouse
+
+services:
+  clickhouse:
+    # La versión de soporte largo (LTS) más reciente, con su etiqueta completa
+    image: clickhouse/clickhouse-server:26.8.64.6
+    environment:
+      # Usuario, contraseña y base de datos que se crean al arrancar.
+      # Una contraseña así solo vale porque el puerto se publica solo en tu equipo (127.0.0.1).
+      CLICKHOUSE_USER: bestiario
+      CLICKHOUSE_PASSWORD: bestiario
+      CLICKHOUSE_DB: bestiario
+    ports:
+      # La interfaz HTTP, que usan el cliente de Python y el navegador.
+      # Si el 8123 está ocupado, elige otro con CLICKHOUSE_PORT
+      - "127.0.0.1:${CLICKHOUSE_PORT:-8123}:8123"
+    volumes:
+      - datos:/var/lib/clickhouse
+    ulimits:
+      # ClickHouse abre muchos ficheros a la vez; la documentación oficial recomienda este límite
+      nofile:
+        soft: 262144
+        hard: 262144
+
+volumes:
+  datos:

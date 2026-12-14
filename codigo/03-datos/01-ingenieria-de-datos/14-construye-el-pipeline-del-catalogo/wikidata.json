@@ -1,0 +1,359 @@
+{
+  "fuente": "Wikidata, https://www.wikidata.org (API wbgetentities)",
+  "licencia": "CC0 1.0: dominio público, sin obligación de atribución",
+  "descargado": "2026-12-13",
+  "elementos": {
+    "Q1056876": {
+      "nombre": {
+        "en": "Leshy",
+        "es": "Lisovik"
+      },
+      "descripcion": {
+        "en": "forest spirit in Slavic mythology, tutelary deity"
+      },
+      "parte_de": [
+        "Q201571",
+        "Q5863468"
+      ],
+      "articulo_es": "Lisovik"
+    },
+    "Q1146797": {
+      "nombre": {
+        "en": "Cuélebre",
+        "es": "Cuélebre"
+      },
+      "descripcion": {
+        "en": "creature in Asturian and Cantabrian mythology",
+        "es": "criatura mitológica del noroeste de la península ibérica"
+      },
+      "parte_de": [
+        "Q3757257"
+      ],
+      "articulo_es": "Cuélebre"
+    },
+    "Q1165886": {
+      "nombre": {
+        "en": "Nue",
+        "es": "Nue"
+      },
+      "descripcion": {
+        "en": "legendary Japanese yōkai or mononoke",
+        "es": "criatura mitológica japonesa"
+      },
+      "parte_de": [],
+      "articulo_es": "Nue"
+    },
+    "Q1255927": {
+      "nombre": {
+        "en": "draugr",
+        "es": "Draugr"
+      },
+      "descripcion": {
+        "en": "undead creature from Norse mythology"
+      },
+      "parte_de": [
+        "Q128285"
+      ],
+      "articulo_es": "Draugr"
+    },
+    "Q12581": {
+      "nombre": {
+        "en": "troll",
+        "es": "trol"
+      },
+      "descripcion": {
+        "en": "supernatural being in Norse mythology and Scandinavian folklore",
+        "es": "miembro de una mítica raza antropomorfa del folclore escandinavo"
+      },
+      "parte_de": [
+        "Q3039796"
+      ],
+      "articulo_es": "Trol"
+    },
+    "Q152519": {
+      "nombre": {
+        "en": "basilisk",
+        "es": "basilisco"
+      },
+      "descripcion": {
+        "en": "legendary reptile in European mythology",
+        "es": "criatura mitológica griega"
+      },
+      "parte_de": [],
+      "articulo_es": "Basilisco (criatura mitológica)"
+    },
+    "Q170379": {
+      "nombre": {
+        "en": "Hydra",
+        "es": "Hidra de Lerna"
+      },
+      "descripcion": {
+        "en": "ancient serpent-like chthonic water monster, with reptilian traits, that possessed many heads, in Greek mythology",
+        "es": "serpiente monstruosa de la mitología griega"
+      },
+      "parte_de": [
+        "Q123419429",
+        "Q1401491"
+      ],
+      "articulo_es": "Hidra de Lerna"
+    },
+    "Q181360": {
+      "nombre": {
+        "en": "harpies",
+        "es": "arpías"
+      },
+      "descripcion": {
+        "en": "half-human and half-bird personification of storm winds from Greek and Roman mythology generally depicted as birds with the heads of maidens",
+        "es": "Ave fabulosa con cabeza de mujer que representaba los vientos tormentosos en la mitología griega y romana"
+      },
+      "parte_de": [],
+      "articulo_es": "Arpía"
+    },
+    "Q182790": {
+      "nombre": {
+        "en": "chimera",
+        "es": "quimera"
+      },
+      "descripcion": {
+        "en": "mythical or fictional animal with parts taken from various animals",
+        "es": "monstruo de la mitología griega"
+      },
+      "parte_de": [],
+      "articulo_es": "Quimera (mitología)"
+    },
+    "Q2063089": {
+      "nombre": {
+        "en": "tsuchigumo"
+      },
+      "descripcion": {
+        "en": "Japanese folklore creature"
+      },
+      "parte_de": [],
+      "articulo_es": null
+    },
+    "Q2120968": {
+      "nombre": {
+        "en": "Púca",
+        "es": "Púca"
+      },
+      "descripcion": {
+        "en": "Celtic mythological creature",
+        "es": "criatura mitológica"
+      },
+      "parte_de": [
+        "Q20594686",
+        "Q641031",
+        "Q55647961",
+        "Q1106575"
+      ],
+      "articulo_es": "Púca"
+    },
+    "Q273112": {
+      "nombre": {
+        "en": "banshee",
+        "es": "Banshee"
+      },
+      "descripcion": {
+        "en": "female spirit of death in Irish mythology",
+        "es": "personaje mitológico irlandés"
+      },
+      "parte_de": [
+        "Q1471505",
+        "Q2301005"
+      ],
+      "articulo_es": "Banshee"
+    },
+    "Q287065": {
+      "nombre": {
+        "en": "lindworm",
+        "es": "Lindworm"
+      },
+      "descripcion": {
+        "en": "dragon or serpent monster in Nordic mythology"
+      },
+      "parte_de": [
+        "Q128285"
+      ],
+      "articulo_es": "Lindworm"
+    },
+    "Q3322013": {
+      "nombre": {
+        "en": "Trasgu",
+        "es": "Trasgo"
+      },
+      "descripcion": {
+        "en": "mythological creature in northern Spain",
+        "es": "Ser mitológico propio del norte de España"
+      },
+      "parte_de": [
+        "Q3757257"
+      ],
+      "articulo_es": "Trasgo"
+    },
+    "Q335140": {
+      "nombre": {
+        "en": "kappa",
+        "es": "Kappa"
+      },
+      "descripcion": {
+        "en": "Japanese mythical creature",
+        "es": "variedad de yōkai o demonio perteneciente al folclore japonés que habita en los ríos o lagos"
+      },
+      "parte_de": [],
+      "articulo_es": "Kappa (mitología)"
+    },
+    "Q336237": {
+      "nombre": {
+        "en": "Rusalka",
+        "es": "Rusalka"
+      },
+      "descripcion": {
+        "en": "female spirit in Slavic mythology"
+      },
+      "parte_de": [
+        "Q12105592",
+        "Q201571",
+        "Q5863468"
+      ],
+      "articulo_es": "Rusalka"
+    },
+    "Q3848808": {
+      "nombre": {
+        "en": "Ojáncanu",
+        "es": "Ojáncanu"
+      },
+      "descripcion": {
+        "en": "giant in Cantabrian mythology",
+        "es": "personaje mitológico"
+      },
+      "parte_de": [],
+      "articulo_es": "Ojáncanu"
+    },
+    "Q595421": {
+      "nombre": {
+        "en": "Mušḫuššu",
+        "es": "Mušhuššu"
+      },
+      "descripcion": {
+        "en": "dragon like creature from Mesopotamian mythology"
+      },
+      "parte_de": [
+        "Q275051"
+      ],
+      "articulo_es": "Mušḫuššu"
+    },
+    "Q614747": {
+      "nombre": {
+        "en": "Zu",
+        "es": "Imdugud"
+      },
+      "descripcion": {
+        "en": "demon of Mesopatamian mythology, with the body of an eagle and the head of a lion"
+      },
+      "parte_de": [
+        "Q3859450"
+      ],
+      "articulo_es": "Imdugud"
+    },
+    "Q616332": {
+      "nombre": {
+        "en": "Lamassu",
+        "es": "lammasu"
+      },
+      "descripcion": {
+        "en": "tutelary spirit in Mesopotamian mythology Initially depicted as a goddess",
+        "es": "espíritu tutelar en la mitología mesopotámica"
+      },
+      "parte_de": [],
+      "articulo_es": "Lamassu"
+    },
+    "Q620939": {
+      "nombre": {
+        "en": "Slavic dragon",
+        "es": "dragón eslavo"
+      },
+      "descripcion": {
+        "en": "mythical character"
+      },
+      "parte_de": [
+        "Q201571",
+        "Q5863468"
+      ],
+      "articulo_es": "Dragón eslavo"
+    },
+    "Q658849": {
+      "nombre": {
+        "en": "Each-uisge",
+        "es": "Each-uisge"
+      },
+      "descripcion": {
+        "en": "Legendary horse creature",
+        "es": "espíritu acuático escocés mitológico"
+      },
+      "parte_de": [],
+      "articulo_es": "Each-uisge"
+    }
+  },
+  "relacionados": {
+    "Q1106575": {
+      "en": "Celtic mythology",
+      "es": "mitología celta"
+    },
+    "Q12105592": {
+      "en": "Nav'"
+    },
+    "Q123419429": {
+      "en": "Heracles and Lernaean Hydra"
+    },
+    "Q128285": {
+      "en": "Norse mythology",
+      "es": "mitología nórdica"
+    },
+    "Q1401491": {
+      "en": "dragons in Greek mythology",
+      "es": "dragones en la mitología griega"
+    },
+    "Q1471505": {
+      "en": "Irish mythology",
+      "es": "mitología irlandesa"
+    },
+    "Q201571": {
+      "en": "Slavic mythology",
+      "es": "mitología eslava"
+    },
+    "Q20594686": {
+      "en": "Welsh folklore"
+    },
+    "Q2301005": {
+      "en": "Mythological Cycle",
+      "es": "Ciclo mitológico"
+    },
+    "Q275051": {
+      "en": "Sumerian religion",
+      "es": "religión sumeria"
+    },
+    "Q3039796": {
+      "en": "Nordic folklore",
+      "es": "folclore nórdico"
+    },
+    "Q3757257": {
+      "en": "Asturian mythology",
+      "es": "mitología asturiana"
+    },
+    "Q3859450": {
+      "en": "Babylonian mythology",
+      "es": "mitología babilónica"
+    },
+    "Q55647961": {
+      "en": "Irish folklore"
+    },
+    "Q5863468": {
+      "en": "Russian folklore",
+      "es": "folclore ruso"
+    },
+    "Q641031": {
+      "en": "English folklore",
+      "es": "folclore inglés"
+    }
+  }
+}

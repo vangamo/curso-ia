@@ -1,0 +1,19 @@
+# Proyecto de dbt de la lección 07: transforma el catálogo de El Bestiario dentro de DuckDB.
+# Ejecútalo desde esta carpeta:
+#
+#   uv run --group dbt dbt build     # crea los modelos y pasa sus pruebas
+
+name: bestiario
+version: "1.0.0"
+profile: bestiario
+
+model-paths: ["models"]
+
+models:
+  bestiario:
+    # Cada modelo se guarda como una tabla de DuckDB
+    +materialized: table
+
+flags:
+  # dbt envía por defecto estadísticas de uso anónimas a dbt Labs. Aquí se desactivan.
+  send_anonymous_usage_stats: false

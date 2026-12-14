@@ -1,0 +1,8 @@
+# Dónde guarda dbt sus tablas: una base de DuckDB en esta carpeta (no se sube a Git).
+bestiario:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: bestiario.duckdb
+      threads: 1

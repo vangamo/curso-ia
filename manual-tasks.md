@@ -1012,3 +1012,86 @@ esquemas" del `piloto.md` de este change. Cada imagen va en la carpeta `img/` de
 - [ ] `02-05-11` Revisar "¿Cabe este modelo en tu equipo?" y anotar tus comentarios
 - [ ] `02-05-12` Revisar "Repaso" y anotar tus comentarios
 - [ ] Punto de control del Módulo 5 (Hardware y arquitectura): anotar las decisiones en `piloto.md`
+
+# Parte III, Módulo 1: Ingeniería de datos
+
+Change: `openspec/changes/desarrollar-p3-m1-ingenieria-de-datos/` (su `piloto.md`). Los identificadores
+son `03-01-LL`. Solo lo lee el Lector A. Antes de entregar una lección con código, comprueba que
+`uv run pytest` pasa desde `codigo/`.
+
+## Parte III, Módulo 1: ilustración y esquemas de pantalla
+
+Mismo procedimiento que en la Parte II, con la ficha de "Fichas de la ilustración y los esquemas" del
+`piloto.md` de este change. Cada imagen va en la carpeta `img/` del módulo. Los esquemas de pantalla
+de las lecciones de herramientas (07, 10, 11 y 13) se añadirán aquí si alguna lección los necesita.
+
+- [ ] `03-01-03` Dibujar y exportar la ilustración `img/03-filas-y-columnas.excalidraw` y `.svg`
+- [ ] `03-01-03` Anotar el tiempo de dibujo en su ficha de `piloto.md`
+
+## Parte III, Módulo 1: prácticas y herramientas en tu equipo
+
+- [ ] `03-01-11` Hacer los dos caminos de "Un warehouse columnar": ClickHouse en Docker y el *sandbox* de BigQuery, y anotar en `piloto.md` qué falló o costó
+- [ ] `03-01-15` Hacer los dos caminos de "Orquesta tu pipeline": Prefect y Airflow, y anotar en `piloto.md` qué falló o costó
+- [ ] Revisar las tablas de herramientas de las lecciones 07, 10, 11 y 13 (licencias, planes y precios) en sus fuentes oficiales y anotar la fecha en `piloto.md`
+
+## Parte III, Módulo 1: entregar las lecciones a los lectores
+
+### Lector A
+
+- [ ] `03-01-01` Entregar "Los datos de un sistema de IA" al Lector A
+- [ ] `03-01-02` Entregar "Formatos de texto: CSV, JSON, YAML y TOML" al Lector A
+- [ ] `03-01-03` Entregar "Formatos columnares: Parquet" al Lector A
+- [ ] `03-01-04` Entregar "SQL para consultar datos" al Lector A
+- [ ] `03-01-05` Entregar "Extraer datos de fuentes abiertas" al Lector A
+- [ ] `03-01-06` Entregar "ETL y ELT" al Lector A
+- [ ] `03-01-07` Entregar "Las herramientas de ETL y ELT hoy" al Lector A
+- [ ] `03-01-08` Entregar "Calidad del dato" al Lector A
+- [ ] `03-01-09` Entregar "Data lake, data warehouse y lakehouse" al Lector A
+- [ ] `03-01-10` Entregar "Los data warehouses hoy" al Lector A
+- [ ] `03-01-11` Entregar "Un warehouse columnar: ClickHouse o BigQuery" al Lector A
+- [ ] `03-01-12` Entregar "Pipelines y orquestación" al Lector A
+- [ ] `03-01-13` Entregar "Los orquestadores de hoy" al Lector A
+- [ ] `03-01-14` Entregar "Construye el pipeline del catálogo" al Lector A
+- [ ] `03-01-15` Entregar "Orquesta tu pipeline: Prefect o Airflow" al Lector A
+- [ ] `03-01-16` Entregar "Repaso" al Lector A
+
+## Parte III, Módulo 1: recoger los formularios de los lectores
+
+### Lector A
+
+- [ ] `03-01-01` Recoger el formulario del Lector A sobre "Los datos de un sistema de IA" y pasarlo a `piloto.md`
+- [ ] `03-01-02` Recoger el formulario del Lector A sobre "Formatos de texto: CSV, JSON, YAML y TOML" y pasarlo a `piloto.md`
+- [ ] `03-01-03` Recoger el formulario del Lector A sobre "Formatos columnares: Parquet" y pasarlo a `piloto.md`
+- [ ] `03-01-04` Recoger el formulario del Lector A sobre "SQL para consultar datos" y pasarlo a `piloto.md`
+- [ ] `03-01-05` Recoger el formulario del Lector A sobre "Extraer datos de fuentes abiertas" y pasarlo a `piloto.md`
+- [ ] `03-01-06` Recoger el formulario del Lector A sobre "ETL y ELT" y pasarlo a `piloto.md`
+- [ ] `03-01-07` Recoger el formulario del Lector A sobre "Las herramientas de ETL y ELT hoy" y pasarlo a `piloto.md`
+- [ ] `03-01-08` Recoger el formulario del Lector A sobre "Calidad del dato" y pasarlo a `piloto.md`
+- [ ] `03-01-09` Recoger el formulario del Lector A sobre "Data lake, data warehouse y lakehouse" y pasarlo a `piloto.md`
+- [ ] `03-01-10` Recoger el formulario del Lector A sobre "Los data warehouses hoy" y pasarlo a `piloto.md`
+- [ ] `03-01-11` Recoger el formulario del Lector A sobre "Un warehouse columnar: ClickHouse o BigQuery" y pasarlo a `piloto.md`
+- [ ] `03-01-12` Recoger el formulario del Lector A sobre "Pipelines y orquestación" y pasarlo a `piloto.md`
+- [ ] `03-01-13` Recoger el formulario del Lector A sobre "Los orquestadores de hoy" y pasarlo a `piloto.md`
+- [ ] `03-01-14` Recoger el formulario del Lector A sobre "Construye el pipeline del catálogo" y pasarlo a `piloto.md`
+- [ ] `03-01-15` Recoger el formulario del Lector A sobre "Orquesta tu pipeline: Prefect o Airflow" y pasarlo a `piloto.md`
+- [ ] `03-01-16` Recoger el formulario del Lector A sobre "Repaso" y pasarlo a `piloto.md`
+
+## Parte III, Módulo 1: revisión del autor
+
+- [ ] `03-01-01` Revisar "Los datos de un sistema de IA" y anotar tus comentarios
+- [ ] `03-01-02` Revisar "Formatos de texto: CSV, JSON, YAML y TOML" y anotar tus comentarios
+- [ ] `03-01-03` Revisar "Formatos columnares: Parquet" y anotar tus comentarios
+- [ ] `03-01-04` Revisar "SQL para consultar datos" y anotar tus comentarios
+- [ ] `03-01-05` Revisar "Extraer datos de fuentes abiertas" y anotar tus comentarios
+- [ ] `03-01-06` Revisar "ETL y ELT" y anotar tus comentarios
+- [ ] `03-01-07` Revisar "Las herramientas de ETL y ELT hoy" y anotar tus comentarios
+- [ ] `03-01-08` Revisar "Calidad del dato" y anotar tus comentarios
+- [ ] `03-01-09` Revisar "Data lake, data warehouse y lakehouse" y anotar tus comentarios
+- [ ] `03-01-10` Revisar "Los data warehouses hoy" y anotar tus comentarios
+- [ ] `03-01-11` Revisar "Un warehouse columnar: ClickHouse o BigQuery" y anotar tus comentarios
+- [ ] `03-01-12` Revisar "Pipelines y orquestación" y anotar tus comentarios
+- [ ] `03-01-13` Revisar "Los orquestadores de hoy" y anotar tus comentarios
+- [ ] `03-01-14` Revisar "Construye el pipeline del catálogo" y anotar tus comentarios
+- [ ] `03-01-15` Revisar "Orquesta tu pipeline: Prefect o Airflow" y anotar tus comentarios
+- [ ] `03-01-16` Revisar "Repaso" y anotar tus comentarios
+- [ ] Punto de control del Módulo 1 (Ingeniería de datos): anotar las decisiones en `piloto.md`

@@ -95,7 +95,7 @@ Pides al modo agente de un *chatbot*: "Con las 22 fichas de criatura que te adju
 cálculo con una fila por criatura y una columna por cada campo de la ficha, y añade una gráfica del
 nivel de desafío por región". El agente lee las fichas en su ordenador virtual, escribe un pequeño
 programa para pasarlas a una tabla, crea la hoja y la gráfica, comprueba que hay 22 filas y te entrega el
-archivo. Es, en pequeño, lo que harás con código en la [Parte III](../../03-datos/README.md).
+archivo. Es, en pequeño, lo que harás con código en la [Parte III](../../03-datos/01-ingenieria-de-datos/14-construye-el-pipeline-del-catalogo.md).
 
 ### En el mundo real
 

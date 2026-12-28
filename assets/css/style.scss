@@ -39,3 +39,11 @@ th {
 th, td {
   text-wrap: balance;
 }
+
+code.highlighter-rouge {
+  background: rgba(165, 211, 255, 0.1);
+  border: 1px solid rgba(165, 211, 255, 0.5);
+  padding: 0px 0.5em;
+  color: rgb(165, 211, 255);
+  border-radius: 0.25em;
+}

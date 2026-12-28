@@ -1,4 +1,4 @@
-# Curso de inteligencia artificial
+# De qué va este curso de inteligencia artificial
 
 De usar la IA a construir, desplegar y gobernar sistemas de IA.
 

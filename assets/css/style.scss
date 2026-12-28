@@ -3,5 +3,21 @@
 
 @import "{{ site.theme }}";
 
-$body-background: #0e1e30;
-$header: #ff5c00;
+$custom-body-background: #0e1e30;
+$custom-highlight: #ff5c00;
+
+body {
+  background: $custom-body-background;
+}
+
+header {
+  border-color: $custom-highlight;
+}
+
+header h1 {
+  color: $custom-highlight;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: $custom-highlight;
+}

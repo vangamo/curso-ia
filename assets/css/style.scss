@@ -3,8 +3,8 @@
 
 @import "{{ site.theme }}";
 
-$custom-body-background: #0e1e30;
-$custom-highlight: #ff5c00;
+$custom-body-background: oklab(0.24 -0.01 -0.04);
+$custom-highlight: oklab(0.68 0.16 0.14); /* oklab(0.67 0.15 0.13); */
 
 body {
   background: $custom-body-background;

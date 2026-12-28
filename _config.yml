@@ -1,0 +1,5 @@
+remote_theme: pages-themes/hacker@v0.2.0
+plugins:
+- jekyll-remote-theme # add this line to the plugins list if you already have one
+title: Curso de cero a 100 AI engineer
+description: Aprende desde los fundamentos y la programación a hacer fine-tunning y comparar el rendimiento de modelos LLM

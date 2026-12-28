@@ -18,6 +18,10 @@ header h1 {
   color: $custom-highlight;
 }
 
+header h1::before {
+  content: '';
+}
+
 h1, h2, h3, h4, h5, h6 {
   color: $custom-highlight;
   text-wrap: balance;
@@ -28,5 +32,5 @@ th {
 }
 
 th, td {
-      text-wrap: balance;
+  text-wrap: balance;
 }
